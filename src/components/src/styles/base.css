@@ -1,0 +1,291 @@
+/* std-ui base styles: native elements (button, input, dialog, tabs, tree...) styled from the tokens in `tokens.css`.
+   Scoped to `.ui-root`: put that class on your app element (dialogs and panels add it themselves), so the styles never
+   leak into other content on the page. Everything is inside the `ui-base` layer, so unlayered app CSS always wins.
+   Variants are plain classes: `.primary`, `.accent`, `.danger`, `.text`, `.icon`, `.chip`, `.callout`, `.spinner`. */
+@layer ui-base {
+	.ui-root {
+		font-family: var(--ui-font);
+		font-size: var(--ui-font-size);
+		line-height: var(--ui-line-height);
+		color: var(--ui-on-surface);
+		background: var(--ui-surface);
+	}
+
+	.ui-root :focus-visible {
+		outline: 2px solid var(--ui-focus);
+		outline-offset: 2px;
+	}
+
+	/* button */
+	.ui-root button,
+	.ui-root a.button {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		gap: var(--ui-space-2);
+		min-height: var(--ui-touch);
+		padding: 0 var(--ui-space-4);
+		font: inherit;
+		color: var(--ui-primary);
+		background: transparent;
+		border: 1px solid var(--ui-divider);
+		border-radius: var(--ui-radius-s);
+		letter-spacing: 0.0892857143em; /* MDC button */
+		cursor: pointer;
+		text-decoration: none;
+		transition: background-color var(--ui-duration);
+	}
+	.ui-root button:hover:not(:disabled) { background: color-mix(in srgb, var(--ui-primary) 10%, transparent); }
+	.ui-root button:disabled { opacity: 0.4; cursor: not-allowed; }
+	.ui-root button.primary { color: var(--ui-on-primary); background: var(--ui-primary); border-color: transparent; }
+	.ui-root button.primary:hover:not(:disabled) { background: color-mix(in srgb, var(--ui-primary) 90%, var(--ui-on-primary)); }
+	.ui-root button.primary:hover:not(:disabled) { box-shadow: var(--ui-shadow-2); }
+	.ui-root button.danger:hover:not(:disabled) { background: color-mix(in srgb, var(--ui-error) 90%, var(--ui-on-error)); box-shadow: var(--ui-shadow-2); }
+	.ui-root button.danger { color: var(--ui-on-error); background: var(--ui-error); border-color: transparent; }
+	.ui-root button.text { border-color: transparent; }
+	.ui-root button.tonal { color: var(--ui-primary); background: color-mix(in srgb, var(--ui-primary) 14%, var(--ui-surface-2)); border-color: transparent; }
+	.ui-root button.tonal:hover:not(:disabled) { background: color-mix(in srgb, var(--ui-primary) 22%, var(--ui-surface-2)); }
+	.ui-root button.accent { color: var(--ui-on-accent); background: var(--ui-accent); border-color: transparent; }
+	.ui-root button.accent:hover:not(:disabled) { background: color-mix(in srgb, var(--ui-accent) 90%, var(--ui-on-accent)); box-shadow: var(--ui-shadow-2); }
+
+	/* text input */
+	.ui-root label { display: grid; gap: var(--ui-space-1); font-size: 0.875rem; color: var(--ui-on-surface-muted); }
+	.ui-root input:not([type='checkbox'], [type='radio'], [type='color'], [type='range']),
+	.ui-root textarea,
+	.ui-root select {
+		min-height: var(--ui-touch);
+		padding: 0 var(--ui-space-3);
+		font: inherit;
+		color: var(--ui-on-surface);
+		background: transparent;
+		border: 1px solid var(--ui-outline);
+		border-radius: var(--ui-radius-s);
+	}
+	.ui-root textarea { padding-block: var(--ui-space-2); }
+	.ui-root input:hover, .ui-root textarea:hover { border-color: var(--ui-on-surface-muted); }
+	.ui-root :is(input, textarea, select):user-invalid,
+	.ui-root :is(input, textarea, select)[aria-invalid='true'] { border-color: var(--ui-error); }
+	.ui-root .hint { font-size: 0.8125rem; color: var(--ui-on-surface-muted); }
+	.ui-root .hint.error { color: var(--ui-error); }
+
+	/* icon button: a round touch target for a native <a> or <button> with the `icon` class (see <ui-icon-button>).
+	   One rule for both elements so a link and a button cannot drift apart. */
+	.ui-root :is(a, button).icon {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		width: var(--ui-touch);
+		height: var(--ui-touch);
+		padding: 0;
+		color: var(--ui-primary);
+		border: 1px solid transparent;
+		border-radius: 50%;
+		transition: background-color var(--ui-duration);
+	}
+	.ui-root :is(a, button).icon svg { width: 1.25rem; height: 1.25rem; }
+	/* destructive action: error colour instead of primary */
+	.ui-root :is(a, button).icon.icon-danger { color: var(--ui-error); }
+	.ui-root a.icon:hover { background: var(--ui-divider); }
+
+	/* spinner and callout */
+	.ui-root .spinner {
+		display: inline-block;
+		width: 1.75rem;
+		height: 1.75rem;
+		border: 3px solid var(--ui-divider);
+		border-top-color: var(--ui-primary);
+		border-radius: 50%;
+		animation: ui-spin 0.8s linear infinite;
+	}
+	/* page-level loading: centered horizontally, with room above */
+	.ui-root .spinner.center { display: block; margin: 20vh auto 0; }
+	@keyframes ui-spin { to { transform: rotate(360deg); } }
+	@media (prefers-reduced-motion: reduce) { .ui-root .spinner { animation-duration: 3s; } }
+	.ui-root .callout {
+		padding: var(--ui-space-3) var(--ui-space-4);
+		background: var(--ui-surface-2);
+		border-inline-start: 4px solid var(--ui-accent);
+		border-radius: var(--ui-radius-s);
+		box-shadow: var(--ui-shadow-2);
+	}
+	.ui-root .callout.warning { border-inline-start-color: var(--ui-warning); }
+	.ui-root .callout.danger { border-inline-start-color: var(--ui-error); }
+
+	/* chip (a tag; use <a> for a link chip, <button> for a toggle) */
+	.ui-root .chip {
+		display: inline-flex;
+		align-items: center;
+		min-height: 1.75rem;
+		padding: 0 var(--ui-space-3);
+		font-size: var(--ui-font-size-small);
+		color: var(--ui-on-surface);
+		background: var(--ui-divider);
+		border: 0;
+		border-radius: var(--ui-radius-full);
+		text-decoration: none;
+	}
+	.ui-root button.chip { min-height: 1.75rem; border-radius: var(--ui-radius-full); }
+	.ui-root .chip[aria-pressed='true'],
+	.ui-root button.chip[aria-pressed='true']:hover:not(:disabled) { color: var(--ui-on-primary); background: var(--ui-primary); }
+	.ui-root button.chip[aria-pressed='true']:hover:not(:disabled) { background: color-mix(in srgb, var(--ui-primary) 78%, var(--ui-on-primary)); }
+	.ui-root button.chip[aria-pressed='false']:hover:not(:disabled) { background: color-mix(in srgb, var(--ui-primary) 15%, var(--ui-surface-2)); }
+
+	/* card */
+	.ui-root .card {
+		padding: var(--ui-space-4);
+		background: var(--ui-surface-2);
+		border-radius: var(--ui-radius-m);
+		box-shadow: var(--ui-shadow-2);
+	}
+
+	/* dialog: native <dialog>, opened with showModal() (focus trap, Escape and the backdrop come from the browser) */
+	dialog.ui-dialog {
+		min-width: min(90vw, 20rem);
+		max-width: min(90vw, 32rem);
+		padding: var(--ui-space-6);
+		font-family: var(--ui-font);
+		color: var(--ui-on-surface);
+		background: var(--ui-surface-2);
+		border: 0;
+		border-radius: var(--ui-radius-m);
+		box-shadow: var(--ui-shadow-24);
+	}
+	dialog.ui-dialog::backdrop { background: var(--ui-scrim); }
+	/* scrolling inside a dialog (or at its end) never moves the page behind it; `native-dialog.ts` also locks the page itself */
+	dialog.ui-dialog, dialog.ui-dialog * { overscroll-behavior: contain; }
+	dialog.ui-dialog > h2 { margin: 0 0 var(--ui-space-3); font-size: 1.25rem; }
+	dialog.ui-dialog > p { margin: 0 0 var(--ui-space-6); }
+	dialog.ui-busy { display: flex; align-items: center; gap: var(--ui-space-3); }
+	dialog.ui-busy:not([open]) { display: none; }
+	dialog.ui-modal { width: min(96vw, 72rem); max-width: none; min-height: min(80vh, 56rem); max-height: 90vh; padding: 0; overflow: auto; }
+	dialog.ui-modal > header { display: flex; align-items: center; justify-content: space-between; padding: var(--ui-space-2) var(--ui-space-2) 0 var(--ui-space-6); }
+	dialog.ui-modal > header > h2 { margin: 0; font-size: 1.25rem; }
+	dialog.ui-modal > div { padding: var(--ui-space-4) var(--ui-space-6) var(--ui-space-6); }
+
+	/* side menu: a list of links */
+	nav.menu-nav { display: flex; flex-direction: column; }
+	nav.menu-nav a { display: flex; align-items: center; gap: var(--ui-space-3); padding: var(--ui-space-3) var(--ui-space-2); color: inherit; text-decoration: none; border-radius: var(--ui-radius-s); }
+	nav.menu-nav a:hover { background: var(--ui-divider); }
+	nav.menu-nav .menu-icon { display: inline-flex; flex: none; }
+	nav.menu-nav .menu-icon svg { width: 1.25rem; height: 1.25rem; }
+	nav.menu-nav a[aria-current='page'] { color: var(--ui-primary); font-weight: 500; background: var(--ui-surface-2); }
+
+	/* tabs (<ui-tabs>) */
+	.ui-root ui-tabs { display: flex; gap: var(--ui-space-1); border-bottom: 1px solid var(--ui-divider); overflow-x: auto; }
+	.ui-root ui-tabs > [role='tab'] {
+		min-height: var(--ui-touch);
+		border: 0;
+		border-bottom: 2px solid transparent;
+		border-radius: 0;
+		color: var(--ui-on-surface-muted);
+	}
+	.ui-root ui-tabs > [role='tab'][aria-selected='true'] { color: var(--ui-primary); border-bottom-color: var(--ui-primary); }
+
+	/* tree: nested <details>; see tree.ts for the keys */
+	.ui-root ul.tree, .ui-root ul.tree ul { margin: 0; padding: 0; list-style: none; }
+	.ui-root ul.tree ul { padding-inline-start: var(--ui-space-4); }
+	.ui-root ul.tree summary,
+	.ui-root ul.tree a[role='treeitem'],
+	.ui-root ul.tree .leaf {
+		display: flex;
+		align-items: center;
+		gap: var(--ui-space-2);
+		min-height: 2rem;
+		padding: 0 var(--ui-space-2);
+		color: inherit;
+		text-decoration: none;
+		border-radius: var(--ui-radius-s);
+		cursor: pointer;
+	}
+	.ui-root ul.tree summary:hover, .ui-root ul.tree a[role='treeitem']:hover, .ui-root ul.tree .leaf:hover { background: var(--ui-surface-2); }
+	/* The tree does not use the browser's own <details> look: no border or padding, our own chevron. */
+	.ui-root ul.tree details { padding: 0; margin: 0; background: none; border: 0; border-radius: 0; }
+	.ui-root ul.tree li { margin: 0; padding: 0; }
+	.ui-root ul.tree summary { justify-content: flex-start; list-style: none; padding-block: 0; margin: 0; }
+	dialog .ui-root { background: transparent; } /* inside a panel or modal the surface is the dialog's */
+	.ui-root ul.tree summary::after { content: none; display: none; }
+	.ui-root ul.tree summary::-webkit-details-marker { display: none; }
+	.ui-root ul.tree summary::before { content: '\25B8'; width: 1em; transition: transform var(--ui-duration); }
+	.ui-root ul.tree details[open] > summary::before { transform: rotate(90deg); }
+	.ui-root ul.tree a[role='treeitem'], .ui-root ul.tree .leaf { padding-inline-start: calc(var(--ui-space-2) + 1em + var(--ui-space-2)); }
+	.ui-root ul.tree [aria-current='page'] { color: var(--ui-primary); font-weight: 600; }
+
+	/* panels: bottom sheet and side drawer. The dialog itself is the full-size hit area for the backdrop click. */
+	dialog.ui-panel { position: fixed; margin: 0; padding: 0; border-radius: 0; background: transparent; box-shadow: none; max-width: none; }
+	dialog.ui-panel > div { padding: var(--ui-space-4); background: var(--ui-surface-2); box-shadow: var(--ui-shadow-24); overflow: auto; overscroll-behavior: contain; }
+	/* a modal panel is open: the page behind must not scroll when the panel reaches its end */
+	html { scrollbar-gutter: stable; } /* keeps the scrollbar's width reserved, so the page does not shift when it is hidden */
+	html:has(dialog.ui-panel[open]) { overflow: hidden; }
+	dialog.ui-panel.bottom { inset: auto 0 0 0; width: min(100%, 60rem); margin: 0 auto; max-height: 80vh; }
+	dialog.ui-panel.bottom > div { max-height: 80vh; box-sizing: border-box; border-radius: var(--ui-radius-m) var(--ui-radius-m) 0 0; }
+	dialog.ui-panel.start { inset: 0 auto 0 0; width: min(85vw, 20rem); height: 100%; max-height: none; }
+	dialog.ui-panel.end { inset: 0 0 0 auto; width: min(85vw, 20rem); height: 100%; max-height: none; }
+	dialog.ui-panel.start > div, dialog.ui-panel.end > div { height: 100%; box-sizing: border-box; }
+	dialog.ui-panel[open] { animation: ui-slide var(--ui-duration) ease-out; }
+	@keyframes ui-slide { from { transform: translateY(1.5rem); opacity: 0; } }
+	dialog.ui-panel.start[open] { animation-name: ui-slide-x; }
+	@keyframes ui-slide-x { from { transform: translateX(-1.5rem); opacity: 0; } }
+	dialog.ui-panel.end[open] { animation-name: ui-slide-x-end; }
+	@keyframes ui-slide-x-end { from { transform: translateX(1.5rem); opacity: 0; } }
+	@media (prefers-reduced-motion: reduce) { dialog.ui-panel[open] { animation: none; } }
+
+	/* snackbar stack: a manual popover pinned to the bottom centre */
+	.ui-snackbar-stack {
+		inset: auto 0 var(--ui-space-4) 0;
+		margin: 0 auto;
+		width: max-content;
+		max-width: 90vw;
+		padding: 0;
+		background: transparent;
+		border: 0;
+		overflow: visible;
+	}
+	/* inside a dialog: a zero-height strip stuck to the bottom of the visible box, the messages grow upward from it */
+	.ui-snackbar-stack.in-dialog { position: sticky; bottom: var(--ui-space-3); display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: var(--ui-space-2); height: 0; width: auto; max-width: none; margin: 0 var(--ui-space-3); padding: 0; z-index: 1; overflow: visible; }
+	.ui-snackbar-stack:popover-open { display: grid; gap: var(--ui-space-2); }
+	.ui-snackbar {
+		display: flex;
+		align-items: center;
+		gap: var(--ui-space-3);
+		padding: var(--ui-space-2) var(--ui-space-4);
+		color: var(--ui-snackbar-on);
+		background: var(--ui-snackbar-bg);
+		border-radius: var(--ui-radius-s);
+		box-shadow: var(--ui-shadow-24); /* a light bar needs the lift to stand off the page */
+	}
+	.ui-snackbar.danger { color: var(--ui-on-error); background: var(--ui-error); }
+	/* countdown snackbar: a ring that empties over the time, the number inside, and a cancel ✕ */
+	.ui-countdown { position: relative; display: inline-grid; place-items: center; width: 2rem; height: 2rem; flex: none; }
+	.ui-countdown > * { grid-area: 1 / 1; }
+	.ui-countdown-ring { width: 100%; height: 100%; transform: rotate(-90deg); fill: none; stroke-width: 3; }
+	.ui-countdown-ring .track { stroke: var(--ui-divider); }
+	.ui-countdown-ring .bar {
+		stroke: var(--ui-snackbar-action);
+		stroke-linecap: round;
+		stroke-dashoffset: 0;
+		animation: ui-ring var(--ui-countdown-ms, 6s) linear forwards;
+	}
+	.ui-snackbar.paused .ui-countdown-ring .bar { animation-play-state: paused; }
+	@keyframes ui-ring { to { stroke-dashoffset: 87.9645943; } } /* 2 * pi * r, r = 14 */
+	.ui-countdown-number { font-size: 0.875rem; font-weight: 500; font-variant-numeric: tabular-nums; }
+	.ui-snackbar .ui-countdown-cancel { min-width: 2rem; padding: 0; border-radius: 50%; color: var(--ui-snackbar-on); }
+	@media (prefers-reduced-motion: reduce) { .ui-countdown-ring .bar { animation: none; } }
+	/* optional quiet timeout line: 2px along the bottom edge, low opacity, shrinks to the left over the duration */
+	.ui-snackbar.timed { position: relative; overflow: hidden; }
+	.ui-snackbar-timeout {
+		position: absolute;
+		inset: auto 0 0 0;
+		height: 2px;
+		background: currentColor;
+		opacity: 0.3;
+		transform-origin: left;
+		animation: ui-timeout var(--ui-timeout-ms, 4s) linear forwards;
+	}
+	@keyframes ui-timeout { to { transform: scaleX(0); } }
+	@media (prefers-reduced-motion: reduce) { .ui-snackbar-timeout { animation: none; } }
+	.ui-snackbar button.text.ui-snackbar-close { min-width: 2rem; padding: 0; border-radius: 50%; color: inherit; margin-inline-end: calc(var(--ui-space-2) - var(--ui-space-4)); } /* right gap = top gap */
+	.ui-snackbar.success { border-inline-start: 4px solid var(--ui-accent); }
+	.ui-snackbar button.text { min-height: 2rem; color: var(--ui-snackbar-action); font-weight: 500; }
+
+	dialog.ui-dialog > footer { display: flex; justify-content: flex-end; gap: var(--ui-space-2); }
+}

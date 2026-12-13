@@ -1,16 +1,14 @@
-// Light/dark theme: stored choice, else the OS preference. Applied as `data-theme` on <html> (tokens in std-theme.css).
-const KEY = 'std-ui-demo-theme';
+// Light/dark theme for the demo shell. It is the `@std-ui/components` theme module (the demo dogfoods it), so the
+// components page and the shell share one `data-theme`: tokens in std-theme.css and in the component tokens both follow it.
+import { initTheme as initComponentsTheme, setTheme, theme } from '@std-ui/components/theme';
+
 export type ThemeMode = 'light' | 'dark';
 
-export const currentTheme = (): ThemeMode => (document.documentElement.dataset.theme as ThemeMode | undefined) ?? 'light';
+export const currentTheme = (): ThemeMode => theme.peek();
 
-export const applyTheme = (mode: ThemeMode): void => {
-	document.documentElement.dataset.theme = mode;
-	try { localStorage.setItem(KEY, mode); } catch { /* storage unavailable */ }
-};
+export const applyTheme = (mode: ThemeMode): void => setTheme(mode);
 
+/** Restores the stored choice (else the OS preference) and keeps `data-theme` on <html> in step. */
 export const initTheme = (): void => {
-	let mode: ThemeMode | null = null;
-	try { mode = localStorage.getItem(KEY) as ThemeMode | null; } catch { /* storage unavailable */ }
-	document.documentElement.dataset.theme = mode ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+	initComponentsTheme({ storageKey: 'std-ui-demo-theme' });
 };

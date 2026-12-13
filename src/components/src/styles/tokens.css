@@ -1,0 +1,66 @@
+/* std-ui design tokens: the colours, spacing, shape, type and elevation every component is styled from.
+
+   Plain CSS custom properties on `:root`, inside the `ui-tokens` cascade layer so an app can override any of them
+   with an ordinary (unlayered) rule:  :root { --ui-primary: light-dark(#0b57d0, #a8c7fa); }
+
+   COLOUR: the default theme is "indigo ink and teal": calm, low-chroma surfaces with a slight blue cast so long reading
+   does not glare; indigo is the one primary action colour, teal the accent (secondary actions, snackbar action,
+   selection marks), red is only for errors. Every role is a `light-dark(light, dark)` pair; `color-scheme` follows
+   `data-theme` on <html> (see `theme.ts`), and is `light dark` (the OS decides) until that attribute is set.
+   Text/background pairs meet WCAG AA (text 4.5:1, borders and focus ring 3:1); re-check them if you change a colour.
+
+   SHAPE, TYPE, ELEVATION: 4px radius on controls and 8px on surfaces, round chips, a Roboto-first font stack, body 18px / 28px, Material elevations 2
+   and 24. Rem values assume the browser default of 16px (1rem = 16px), so 18px is 1.125rem.
+
+   Naming: `--ui-<role>` for colours, `--ui-on-<role>` for the colour of content drawn on that role. */
+@layer ui-tokens {
+	:root {
+		color-scheme: light dark;
+
+		/* colour roles: light-dark(light, dark) */
+		--ui-primary: light-dark(#3949ab, #aab4f5); /* indigo 600 / indigo 200: buttons, links, selected tab */
+		--ui-on-primary: light-dark(#ffffff, #10196b);
+		--ui-accent: light-dark(#00695c, #4db6ac); /* teal 800 / teal 300 */
+		--ui-on-accent: light-dark(#ffffff, #00201c);
+		--ui-surface: light-dark(#f7f8fc, #12141d); /* page */
+		--ui-surface-2: light-dark(#ffffff, #1c1f2b); /* cards, dialogs, sheets */
+		--ui-on-surface: light-dark(#1a1c25, #e7e9f3);
+		--ui-on-surface-muted: light-dark(#575c70, #a4a9bf); /* summaries, hints, labels */
+		--ui-outline: light-dark(#767b90, #7a8097); /* input borders, 3:1 on surface-2 */
+		--ui-divider: light-dark(#e1e3ec, #2c3042); /* separators, chip fill; decoration only */
+		--ui-error: light-dark(#b3261e, #f2b8b5);
+		--ui-on-error: light-dark(#ffffff, #601410);
+		--ui-warning: light-dark(#8a5300, #ffb74d); /* callout edge, 3:1 against the surfaces */
+		--ui-focus: light-dark(#3949ab, #aab4f5); /* focus ring, same hue as primary */
+		--ui-scrim: rgb(10 12 25 / 0.5); /* behind dialogs */
+		--ui-snackbar-bg: light-dark(#e3e6f7, #2c3042); /* follows the theme: pale indigo / raised dark indigo */
+		--ui-snackbar-on: light-dark(#1a1c25, #e7e9f3);
+		--ui-snackbar-action: light-dark(#00695c, #80cbc4); /* teal */
+
+		/* space and shape: 4px radius for controls, 8px for surfaces, chips are fully round */
+		--ui-space-1: 0.25rem;
+		--ui-space-2: 0.5rem;
+		--ui-space-3: 0.75rem;
+		--ui-space-4: 1rem;
+		--ui-space-6: 1.5rem;
+		--ui-radius-s: 4px; /* controls: buttons, inputs, tabs */
+		--ui-radius-m: 8px; /* surfaces: cards, dialogs, sheets */
+		--ui-radius-full: 16px;
+
+		/* type: body 18px / 28px */
+		--ui-font: Roboto, 'Helvetica Neue Light', 'Helvetica Neue', Helvetica, Arial, 'Lucida Grande', sans-serif;
+		--ui-font-code: ui-monospace, 'Cascadia Mono', Consolas, 'Droid Sans Mono', 'DejaVu Sans Mono', Menlo, monospace;
+		--ui-font-size: 1.125rem;
+		--ui-line-height: 1.5556;
+		--ui-font-size-small: 0.875rem;
+		--ui-touch: 2.75rem; /* minimum touch target (44px) */
+
+		/* Material elevation 2 (cards, hover on raised buttons) and 24 (dialogs, sheets) */
+		--ui-shadow-2: 0 3px 1px -2px rgb(0 0 0 / 0.2), 0 2px 2px 0 rgb(0 0 0 / 0.14), 0 1px 5px 0 rgb(0 0 0 / 0.12);
+		--ui-shadow-24: 0 11px 15px -7px rgb(0 0 0 / 0.2), 0 24px 38px 3px rgb(0 0 0 / 0.14), 0 9px 46px 8px rgb(0 0 0 / 0.12);
+		--ui-duration: 150ms;
+	}
+
+	:root[data-theme='light'] { color-scheme: light; }
+	:root[data-theme='dark'] { color-scheme: dark; }
+}

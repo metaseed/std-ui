@@ -33,7 +33,7 @@ const keepLibrarySideEffects = (): Plugin => ({
 	name: 'keep-library-side-effects',
 	apply: 'build',
 	transform(code, id) {
-		if (/[\\/]src[\\/](core|ext|router)[\\/]src[\\/]/.test(id) && !id.endsWith('.test.ts')) {
+		if (/[\\/]src[\\/](core|ext|router|components)[\\/]src[\\/]/.test(id) && !id.endsWith('.test.ts')) {
 			return { code, map: null, moduleSideEffects: true };
 		}
 		return null;
@@ -46,6 +46,10 @@ export default defineConfig({
 		alias: {
 			'@std-ui/core': fileURLToPath(new URL('../src/core/src/index.ts', import.meta.url)),
 			'@std-ui/ext': fileURLToPath(new URL('../src/ext/src/index.ts', import.meta.url)),
+			// A directory, so both the root entry and sub-entries (@std-ui/components/theme) resolve; the css files first (first match wins).
+			'@std-ui/components/tokens.css': fileURLToPath(new URL('../src/components/src/styles/tokens.css', import.meta.url)),
+			'@std-ui/components/base.css': fileURLToPath(new URL('../src/components/src/styles/base.css', import.meta.url)),
+			'@std-ui/components': fileURLToPath(new URL('../src/components/src', import.meta.url)),
 			'@std-ui/router/testing': fileURLToPath(new URL('../src/router/src/dev/index.ts', import.meta.url)),
 			'@std-ui/router': fileURLToPath(new URL('../src/router/src/index.ts', import.meta.url)),
 		},

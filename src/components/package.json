@@ -1,0 +1,50 @@
+{
+	"name": "@std-ui/components",
+	"version": "0.1.0",
+	"description": "Themeable UI components for std-ui: dialogs, snackbar, tabs, splitter, inputs, buttons, design tokens and light/dark theme switching.",
+	"type": "module",
+	"license": "MIT",
+	"main": "./dist/esm/index.js",
+	"module": "./dist/esm/index.js",
+	"types": "./dist/esm/index.d.ts",
+	"exports": {
+		".": {
+			"types": "./dist/esm/index.d.ts",
+			"import": "./dist/esm/index.js",
+			"default": "./dist/esm/index.js"
+		},
+		"./tokens.css": "./dist/esm/styles/tokens.css",
+		"./base.css": "./dist/esm/styles/base.css",
+		"./package.json": "./package.json",
+		"./*": {
+			"types": "./dist/esm/*/index.d.ts",
+			"import": "./dist/esm/*/index.js",
+			"default": "./dist/esm/*/index.js"
+		}
+	},
+	"files": [
+		"dist",
+		"README.md"
+	],
+	"engines": {
+		"node": ">=18"
+	},
+	"scripts": {
+		"clean": "node -e \"require('fs').rmSync('dist', { recursive: true, force: true })\"",
+		"build": "npm run clean && tsc -p tsconfig.build.json && node scripts/copy-css.mjs",
+		"prepublishOnly": "npm run build",
+		"test": "vitest run --root ../.. --config vitest.config.ts src/components/",
+		"typecheck": "tsc --noEmit -p ../../tsconfig.json"
+	},
+	"peerDependencies": {
+		"@std-ui/core": "^0.1.0",
+		"@std-ui/ext": "^0.1.0"
+	},
+	"devDependencies": {
+		"typescript": "^7.0.2",
+		"vitest": "^5.1.0"
+	},
+	"publishConfig": {
+		"access": "public"
+	}
+}

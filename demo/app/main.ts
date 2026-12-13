@@ -1,5 +1,8 @@
 // The demo app: one `<std-router>`, one `<std-route>` per demo, loaded on demand.
-import { css, t, tag, UIElement } from '@std-ui/core';import '@std-ui/router'; // defines <std-router>, <std-route>, <std-outlet>
+import '@std-ui/components/tokens.css';
+import '@std-ui/components/base.css';
+import { css, t, tag, UIElement } from '@std-ui/core';
+import '@std-ui/router'; // defines <std-router>, <std-route>, <std-outlet>
 import type { StdRoute, StdRouter } from '@std-ui/router';
 import './demo-heading.js';
 import './demo-nav.js';
@@ -54,6 +57,7 @@ export class DemoApp extends UIElement {
 					<std-route path="/structure" element="demo-structure-page" title="structure - std-ui"></std-route>
 					<std-route path="/router" element="demo-router-page" title="router - std-ui"></std-route>
 					<std-route path="/integration" element="demo-integration-page" title="integration - std-ui"></std-route>
+					<std-route path="/components" element="demo-components-page" title="components - std-ui"></std-route>
 					<std-route path="/size-map" element="demo-size-map-page" title="size map - std-ui"></std-route>
 					<std-route path="*" element="demo-not-found" title="Not found - std-ui"></std-route>
 				</std-router>

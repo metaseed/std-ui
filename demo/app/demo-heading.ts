@@ -1,30 +1,20 @@
 import { css, t, tag, UIElement } from '@std-ui/core';
-import { store } from '@std-ui/ext';
-import { applyTheme, currentTheme } from './theme.js';
+import '@std-ui/components/theme-toggle';
 import { pageOf } from './pages.js';
 import { routerOf } from './router-of.js';
 
-/** Heading of the current demo page. */
+/** Heading of the current demo page, with the theme toggle. */
 @tag('demo-heading')
 export class DemoHeading extends UIElement {
-	readonly #theme = store<string>(currentTheme());
 	static override styles = css`
 		.demo-app-bar {
+			position: relative;
 			background: var(--std-sys-color-surface-container);
 			box-shadow: var(--std-elevation-1);
 			padding: 1.25rem 1.5rem 1rem;
 		}
 
-		.demo-app-bar { position: relative; }
-
-		.demo-theme-toggle {
-			position: absolute; top: 1rem; right: 1.25rem;
-			padding: 0.4rem 0.9rem; border-radius: 999px; cursor: pointer;
-			border: 1px solid var(--std-sys-color-outline); background: transparent; color: var(--std-sys-color-on-surface);
-			font: 500 0.8125rem/1 Roboto, sans-serif;
-		}
-
-		.demo-theme-toggle:hover { background: color-mix(in srgb, var(--std-sys-color-primary) 12%, transparent); }
+		.demo-app-bar ui-theme-toggle button { position: absolute; top: 0.75rem; right: 1rem; }
 
 		.demo-app-bar h1 {
 			margin: 0 0 0.25rem;
@@ -45,8 +35,7 @@ export class DemoHeading extends UIElement {
 	protected override template() {
 		return () => {
 			const page = pageOf(routerOf(this).location.get().pathname);
-			return t`<header class="demo-app-bar"><button type="button" class="demo-theme-toggle" aria-label="Switch to ${this.#theme.get() === 'dark' ? 'light' : 'dark'} theme" @click=${() => { const next = this.#theme.peek() === 'dark' ? 'light' : 'dark'; applyTheme(next); this.#theme.set(next); }}>${this.#theme.get() === 'dark' ? 'Light' : 'Dark'} theme</button><h1>${page?.heading ?? 'std-ui'}</h1><p class="lead">${page?.lead ?? ''}</p></header>`;
+			return t`<header class="demo-app-bar"><ui-theme-toggle label="Change theme"></ui-theme-toggle><h1>${page?.heading ?? 'std-ui'}</h1><p class="lead">${page?.lead ?? ''}</p></header>`;
 		};
 	}
 }
-

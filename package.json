@@ -5,10 +5,11 @@
 	"workspaces": [
 		"src/core",
 		"src/ext",
-		"src/router"
+		"src/router",
+		"src/components"
 	],
 	"scripts": {
-		"build": "npm run build -w @std-ui/core && npm run build -w @std-ui/ext && npm run build -w @std-ui/router",
+		"build": "npm run build -w @std-ui/core && npm run build -w @std-ui/ext && npm run build -w @std-ui/router && npm run build -w @std-ui/components",
 		"size": "npm run build && node scripts/size-report.mjs && node scripts/size-map.mjs",
 		"size:update": "node scripts/size-report.mjs && node scripts/size-map.mjs",
 		"demo": "vite --config demo/vite.config.ts",

@@ -80,60 +80,10 @@ code-preview > * code {
 	margin-top: 0.75rem;
 }
 
-/* Filled button (MD3). */
-button,
-.demo-filled-button {
-	font: inherit;
-	font-weight: 500;
-	font-size: 0.875rem;
-	letter-spacing: 0.02em;
-	padding: 0.625rem 1.5rem;
-	border: none;
-	border-radius: var(--std-shape-corner-full);
-	background: var(--std-sys-color-primary);
-	color: var(--std-sys-color-on-primary);
-	cursor: pointer;
-	transition: background 150ms ease, box-shadow 150ms ease;
-}
-
-button:hover:not(:disabled),
-.demo-filled-button:hover:not(:disabled) {
-	box-shadow: var(--std-elevation-1);
-	filter: brightness(1.05);
-}
-
-button:disabled,
-.demo-filled-button:disabled {
-	opacity: 0.38;
-	cursor: not-allowed;
-	box-shadow: none;
-}
-
-/* Tonal / secondary actions: add class on secondary buttons in templates. */
-button.tonal,
-.demo-tonal-button {
-	background: var(--std-sys-color-secondary-container);
-	color: var(--std-sys-color-on-secondary-container);
-}
-
-button.text,
-.demo-text-button {
-	background: transparent;
-	color: var(--std-sys-color-primary);
-	padding: 0.625rem 0.75rem;
-}
-
-button.text:hover:not(:disabled),
-.demo-text-button:hover:not(:disabled) {
-	background: color-mix(in srgb, var(--std-sys-color-primary) 8%, transparent);
-	box-shadow: none;
-	filter: none;
-}
-
-button.filled,
-.demo-filled-button.primary {
-	background: var(--std-sys-color-primary);
-	color: var(--std-sys-color-on-primary);
+/* Buttons, tonal/text variants and links come from @std-ui/components (base.css, inside .ui-root). */
+demo-app {
+	--ui-font-size: 1rem;
+	--ui-line-height: 1.5;
 }
 
 .demo-outlined-field {

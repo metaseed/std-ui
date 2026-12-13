@@ -67,6 +67,11 @@ export const PAGES: readonly Page[] = [
 		sections: [['signup', 'Sign-up form'], ['directory', 'People directory']],
 	},
 	{
+		path: '/components', label: 'components', element: 'demo-components-page', load: () => import('../pages/components/index.js'),
+		heading: 'components', lead: '@std-ui/components: themeable UI components, design tokens and light/dark switching, ready to use with std-ui.',
+		sections: [['theme', 'Theme'], ['buttons', 'Buttons'], ['form', 'Form'], ['dialogs', 'Dialogs'], ['snackbar', 'Snackbar'], ['navigation', 'Navigation'], ['layout', 'Layout'], ['fixed', 'Fixed']],
+	},
+	{
 		path: '/size-map', label: 'size', element: 'demo-size-map-page', load: () => import('../pages/size-map/index.js'),
 		heading: 'size map', lead: 'Where the bytes live: browser bundle totals and an ESM treemap (gzip per module).',
 		sections: [['bundles', 'Bundles'], ['treemap', 'Treemap']],

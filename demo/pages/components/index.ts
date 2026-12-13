@@ -1,0 +1,9 @@
+import './sections/theme-section.js';
+import './sections/buttons-section.js';
+import './sections/form-section.js';
+import './sections/dialogs-section.js';
+import './sections/snackbar-section.js';
+import './sections/navigation-section.js';
+import './sections/layout-section.js';
+import './sections/fixed-section.js';
+import './page.js';
