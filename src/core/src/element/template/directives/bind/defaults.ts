@@ -1,4 +1,4 @@
-import { isSignalLike } from '../../../../reactive/signal/index.js';
+import { isSignalLike, peekSignal } from '../../../../reactive/signal/index.js';
 import { kebab } from '../../../../util.js';
 // Element-aware defaults for `bind()`: which event, how to compare, how to coerce. Everything here
 // is a pure function of (element, property), so `resolve.ts` can stay a simple "options ?? default".
@@ -27,7 +27,8 @@ export function describeTarget(element: Element, property: string): string {
 
 export function readProperty(element: Element, property: string): unknown {
 	const value = (element as unknown as Record<string, unknown>)[property];
-	return isSignalLike(value) ? value.get() : value;
+	// peek: reading the child's own signal must not subscribe the parent's render (it then writes it back).
+	return isSignalLike(value) ? peekSignal(value) : value;
 }
 
 /** Native control events when applicable; otherwise `${kebab(property)}-change`. */

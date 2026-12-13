@@ -109,7 +109,7 @@ export class UiSplitter extends UIElement {
 
 	protected override connect(): void {
 		if (this.hasAttribute('position')) this.effect(() => { this.position = this.positionAttr.get(); });
-		this.position = this.#position.get(); // sync the custom property
+		this.position = this.#position.peek();
 	}
 
 	protected override template() {

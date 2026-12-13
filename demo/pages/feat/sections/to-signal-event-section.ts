@@ -1,17 +1,17 @@
-// DOM events as signals: `fromEventState` reads on subscribe and on each event, `fromEvent` emits the event itself.
+// DOM events as signals: `fromEvent` emits the event itself; with `read` it holds `read(target)`, evaluated on subscribe and after each event.
 import { t, tag, UIElement } from '@std-ui/core';
-import { fromEvent, fromEventState, toSignal, type ToSignal } from '@std-ui/ext';
+import { fromEvent, type ToSignal } from '@std-ui/ext';
 
 @tag('demo-feat-to-signal-event')
 export class DemoFeatToSignalEvent extends UIElement {
-	#width?: ToSignal<number | undefined>;
+	#width?: ToSignal<number>;
 	#click?: ToSignal<MouseEvent | null>;
 
 	// `connect()` is untracked and re-runs on reconnect, so subscribe here and dispose via `onDisconnect()`.
 	protected override connect(): void {
-		const width = this.#width = toSignal(fromEventState(window, 'resize', () => window.innerWidth));
+		const width = this.#width = fromEvent(window, 'resize', { read: (w) => w.innerWidth });
 		this.onDisconnect(() => width.dispose());
-		const click = this.#click = toSignal(fromEvent<MouseEvent>(this, 'click'), { initialValue: null });
+		const click = this.#click = fromEvent<MouseEvent, null>(this, 'click', { initialValue: null });
 		this.onDisconnect(() => click.dispose());
 	}
 
@@ -36,9 +36,9 @@ export class DemoFeatToSignalEventSection extends UIElement {
 				<section id="to-signal-event">
 					<h2>DOM events to signals</h2>
 					<p class="desc">
-						<code>fromEventState</code> turns an event into a <code>Subscribable</code> that also reads once on
-						subscribe, so the width is right before any resize. <code>fromEvent</code> emits the event itself,
-						so it needs an <code>initialValue</code>. Removing the element detaches both listeners.
+						<code>fromEvent(target, type, { read })</code> holds <code>read(target)</code>, evaluated on subscribe
+						and after each event, so the width is right before any resize. Without <code>read</code> it holds
+						the event itself, so it needs an <code>initialValue</code>. Removing the element detaches both listeners.
 					</p>
 					<demo-feat-to-signal-event class="demo-block"></demo-feat-to-signal-event>
 				</section>

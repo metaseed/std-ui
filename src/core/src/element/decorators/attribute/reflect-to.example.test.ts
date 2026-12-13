@@ -16,8 +16,8 @@ describe('@attribute({ reflectTo }) ', () => {
 			reflectTo: {
 				'data-open': true, // field converter: true -> data-open="", false -> no attribute
 				'aria-expanded': String, // built-in String: "true" / "false"
-				'data-state': v => (v ? 'open' : 'closed'),
-				hidden: v => (v ? null : ''), // null removes the attribute
+				'data-state': (v: unknown) => (v ? 'open' : 'closed'),
+				hidden: (v: unknown) => (v ? null : ''), // null removes the attribute
 			},
 		})
 		readonly open = state(false);

@@ -259,6 +259,11 @@ export abstract class UIElement extends HTMLElement {
 	// Browser lifecycle entry points — `private` so TS subclasses cannot override; extend `connect` / `disconnect` / `template` / `firstUpdated` / `updated` instead.
 	/** Connected to the document (static HTML, parent markup, re-insert after remove). */
 	private connectedCallback(): void {
+		// Untracked: insertion can happen inside a parent's render effect, which must not subscribe to signals read here.
+		subtle.untrack(() => this.#connectedUntracked());
+	}
+
+	#connectedUntracked(): void {
 		this.#runCleanupHooks(HookPhase.beforeConnect);
 
 		// Runs after the hooks above so descendants appended here (in `connect()`) can consume synchronously.
@@ -319,6 +324,10 @@ export abstract class UIElement extends HTMLElement {
 
 	/** Removed from the document; disposes the render effect and any `effect()`s set up in `connect()`. */
 	private disconnectedCallback(): void {
+		subtle.untrack(() => this.#disconnectedUntracked());
+	}
+
+	#disconnectedUntracked(): void {
 		// Teardown mirrors setup in reverse: stop reactivity first, so nothing the steps below do
 		// (e.g. a `disconnect()` that writes a signal) can schedule a render on a half-torn-down element.
 		this.#connected = false;
@@ -340,6 +349,7 @@ export abstract class UIElement extends HTMLElement {
 	 * same value back is a no-op, since `signal.set` only notifies on an actual change.
 	 */
 	private attributeChangedCallback(name: string, oldValue: string | null, newValue: string | null): void {
-		this.#runHooks(HookPhase.attributeChanged, name, oldValue, newValue);
+		// Untracked: an attribute can be set from inside a parent's render effect (static or bound attribute).
+		subtle.untrack(() => this.#runHooks(HookPhase.attributeChanged, name, oldValue, newValue));
 	}
 }

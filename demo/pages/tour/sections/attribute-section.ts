@@ -34,7 +34,7 @@ export class DemoAttributeSection extends UIElement {
 		reflect: true,
 		reflectTo: {
 			'aria-expanded': String,
-			'data-state': v => (v ? 'open' : 'closed'),
+			'data-state': (v: unknown) => (v ? 'open' : 'closed'),
 		},
 	}) readonly open = store(false);
 
