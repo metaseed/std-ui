@@ -32,8 +32,26 @@ Put it in the splitter with `slot="divider-end"`. A chevron button that hides an
 
 ## `<ui-splitter-scroll-sync>`
 
-Put it in the splitter with `slot="divider"`. A toggle that only holds the on/off state: `synced` (signal, off by
-default). Whoever syncs the scrolling reads it or listens for `ui-splitter-scroll-sync` (bubbles; `detail` is the new
-value).
+Put it in the splitter with `slot="divider"`. A toggle: while `synced` (signal, off by default) is on, scrolling one pane
+scrolls the other to the same proportion. By default the scrolling elements are the splitter's two panes, so they must scroll themselves (`overflow: auto`).
+Set `link` to use other elements, or your own position mapping:
+
+```ts
+toggle.link = () => ({
+	a: editor.scrollDOM, b: preview,              // what scrolls, if not the panes
+	toB: (a) => previewTopFor(a.scrollTop),       // optional: any option of linkScroll()
+	toA: (b) => editorTopFor(b.scrollTop),
+});
+```
+
+`link` is read each time the toggle turns on (return `undefined` to fall back to the panes); assigning it while on
+re-links at once, and `toggle.link = undefined` unlinks. See [`linkScroll()`](../scroll-link/README.md) for the options.
+
+| Attribute / member | Description |
+| --- | --- |
+| `synced` | Signal, on/off. |
+| `link` | Optional function returning `{ a, b, ...linkScroll options }`: the elements to scroll and how to map them. Default: the two panes. |
+| `manual` | Only hold the state; move nothing (sync entirely your own way). |
+| `ui-splitter-scroll-sync` event | Bubbles when the user toggles it; `detail` is the new `synced` value. |
 
 Colours and focus ring come from the [tokens](../styles/README.md).

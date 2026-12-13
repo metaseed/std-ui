@@ -89,6 +89,55 @@ describe('<ui-splitter-scroll-sync>', () => {
 		expect(button.getAttribute('aria-pressed')).toBe('false');
 		splitter.remove();
 	});
+
+	it('mirrors the scroll position by proportion while synced, unless manual', async () => {
+		const splitter = make('<ui-splitter-scroll-sync slot="divider"></ui-splitter-scroll-sync><div slot="start">1</div><div>2</div>');
+		const link = splitter.querySelector<UiSplitterScrollSync>('ui-splitter-scroll-sync')!;
+		const a = splitter.querySelector<HTMLElement>('[slot=start]');
+		const b = splitter.querySelector<HTMLElement>(':scope > div:not([slot]):not([role])');
+		// jsdom does no layout: fake the scroll geometry and record scrollTo
+		for (const [el, height] of [[a!, 300], [b!, 500]] as const) {
+			Object.defineProperty(el, 'scrollHeight', { value: height });
+			Object.defineProperty(el, 'clientHeight', { value: 100 });
+			el.scrollTo = ((o: ScrollToOptions) => { el.scrollTop = o.top!; }) as typeof el.scrollTo;
+		}
+		a!.scrollTop = 100; // half of 200
+		a!.dispatchEvent(new Event('scroll'));
+		expect(b!.scrollTop).toBe(0); // not synced yet
+		link.synced.set(true);
+		await new Promise((r) => setTimeout(r, 0)); // the effect links the panes
+		a!.dispatchEvent(new Event('scroll'));
+		expect(b!.scrollTop).toBe(200); // half of 400
+		link.manual.set(true);
+		await new Promise((r) => setTimeout(r, 0));
+		a!.scrollTop = 200;
+		a!.dispatchEvent(new Event('scroll'));
+		expect(b!.scrollTop).toBe(200);
+		splitter.remove();
+	});
+});
+
+describe('<ui-splitter-scroll-sync> link', () => {
+	it('scrolls the targets it is given, with their mapping, instead of the panes; re-links when assigned while on', async () => {
+		const splitter = make('<ui-splitter-scroll-sync slot="divider"></ui-splitter-scroll-sync><div slot="start">1</div><div>2</div>');
+		const toggle = splitter.querySelector<UiSplitterScrollSync>('ui-splitter-scroll-sync')!;
+		const mk = () => {
+			const el = document.createElement('div');
+			el.scrollTo = ((o: ScrollToOptions) => { el.scrollTop = o.top!; }) as typeof el.scrollTo;
+			return el;
+		};
+		const [x, y] = [mk(), mk()];
+		toggle.synced.set(true);
+		toggle.link = () => ({ a: x, b: y, toB: (a) => a.scrollTop * 2 });
+		x.scrollTop = 10;
+		x.dispatchEvent(new Event('scroll'));
+		expect(y.scrollTop).toBe(20);
+		toggle.link = undefined; // back to the panes: x no longer drives anything
+		x.scrollTop = 30;
+		x.dispatchEvent(new Event('scroll'));
+		expect(y.scrollTop).toBe(20);
+		splitter.remove();
+	});
 });
 
 describe('<ui-splitter-collapse>', () => {

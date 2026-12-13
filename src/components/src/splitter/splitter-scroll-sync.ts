@@ -1,10 +1,19 @@
-// `<ui-splitter-scroll-sync>`: a toggle for syncing the scrolling of the two panes, meant for the divider of an
-// `<ui-splitter>` (put it in the splitter with `slot="divider"`). It only holds the on/off state; whoever syncs the
-// scrolling reads `synced` or listens for `ui-splitter-scroll-sync` (bubbles, detail = the new `synced` value).
+// `<ui-splitter-scroll-sync>`: a toggle on the divider of an `<ui-splitter>` (put it in the splitter with
+// `slot="divider"`). While `synced` is on, scrolling one pane scrolls the other to the same proportion. The panes are
+// the splitter's children that scroll themselves (`overflow: auto`). The toggle also fires `ui-splitter-scroll-sync`
+// (bubbles, detail = the new `synced` value). Set `link` to scroll other elements, or with your own mapping, instead;
+// with `manual` it only holds the state and you sync yourself.
 //
 //   <ui-splitter><ui-splitter-scroll-sync slot="divider"></ui-splitter-scroll-sync><div slot="start">…</div><div>…</div></ui-splitter>
-import { css, state, t, tag, UIElement } from '@std-ui/core';
+import { attribute, css, state, t, tag, UIElement } from '@std-ui/core';
+import { linkScroll, type LinkScrollOptions } from '../scroll-link/scroll-link.js';
 import { dividerButtonStyles } from './divider-button.js';
+
+/** The two scroll targets of a toggle, and how to map between them. */
+export interface ScrollTargets extends LinkScrollOptions {
+	a: HTMLElement;
+	b: HTMLElement;
+}
 
 @tag('ui-splitter-scroll-sync')
 export class UiSplitterScrollSync extends UIElement {
@@ -19,7 +28,51 @@ export class UiSplitterScrollSync extends UIElement {
 
 	/** Whether the panes scroll together; off by default. */
 	readonly synced = state(false);
+	/** Only hold the state, do not mirror the scrolling (for panes that scroll something nested, or custom logic). */
+	@attribute({ type: Boolean }) readonly manual = state(false);
 
+	/**
+	 * What to link while on: `{ a, b }` plus any `linkScroll` option (`toA`, `toB`, ...). Return `undefined` to fall back
+	 * to the splitter's two panes. Read each time the toggle turns on; assigning it while on re-links at once.
+	 */
+	get link(): (() => ScrollTargets | undefined) | undefined {
+		return this.#linkSource;
+	}
+	set link(source: (() => ScrollTargets | undefined) | undefined) {
+		this.#linkSource = source;
+		this.#refresh();
+	}
+
+	#linkSource: (() => ScrollTargets | undefined) | undefined;
+	#stop: (() => void) | undefined;
+
+	protected override connect(): void {
+		// Link while on. The effect tracks the two signals only; the rest is read with peek.
+		this.effect(() => {
+			this.synced.get();
+			this.manual.get();
+			this.#refresh();
+		});
+	}
+
+	protected override disconnect(): void {
+		this.#stop?.();
+		this.#stop = undefined;
+	}
+
+	#refresh(): void {
+		this.#stop?.();
+		this.#stop = undefined;
+		if (this.isConnected && this.synced.peek() && !this.manual.peek()) this.#stop = this.#start();
+	}
+
+	#start(): (() => void) | undefined {
+		const custom = this.#linkSource?.();
+		if (custom) return linkScroll(custom.a, custom.b, custom);
+		// Default: the splitter's own scrolling panes, its children other than the divider (which holds this toggle).
+		const panes = [...(this.closest('ui-splitter')?.children ?? [])].filter((c): c is HTMLElement => !c.contains(this) && !c.getAttribute('slot')?.startsWith('divider'));
+		return panes.length === 2 ? linkScroll(panes[0]!, panes[1]!) : undefined;
+	}
 	protected override template() {
 		return () => {
 			const on = this.synced.get();

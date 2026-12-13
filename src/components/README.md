@@ -61,6 +61,7 @@ Each has its own README with attributes, events, CSS properties and examples.
 | | [`<ui-popover>`](src/popover/README.md) | Panel under a header button |
 | | [overlay host, scroll lock](src/overlay-host/README.md) | Building blocks for custom modals |
 | Layout | [`<ui-splitter>`](src/splitter/README.md) | Resizable two-pane layout (+ collapse, scroll-sync buttons) |
+| | [`linkScroll()`](src/scroll-link/README.md) | Keeps two scrolling elements at the same place (proportional or your own mapping) |
 | Feedback | [`<ui-pull-refresh>`](src/pull-refresh/README.md) | Pull-to-refresh on touch |
 | | [`<ui-reading-progress>`](src/reading-progress/README.md) | Reading progress bar |
 | Design | [tokens and base styles](src/styles/README.md) | Colours, spacing, type, helper classes |

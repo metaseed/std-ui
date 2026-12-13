@@ -22,5 +22,6 @@ export * from './popover/index.js';
 export * from './undoable/index.js';
 export * from './overlay-host/index.js';
 export * from './splitter/index.js';
+export * from './scroll-link/index.js';
 export * from './pull-refresh/index.js';
 export * from './reading-progress/index.js';
