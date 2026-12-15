@@ -69,4 +69,3 @@ Add your own tokens in your own namespace (`--app-*`) rather than `--ui-*`.
 | `.spinner`, `.spinner.center` | loading indicator |
 | `ul.tree` | nested `<details>` tree (see [tree](../tree/README.md)) |
 | `ui-tabs` | tab strip (see [tabs](../tabs/README.md)) |
-| `nav.menu-nav` | vertical list of links for a side menu |
