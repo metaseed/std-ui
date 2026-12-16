@@ -6,7 +6,7 @@
 //
 //   const ok = await confirm('Delete it?', { variant: 'danger' });
 //   const sheet = panel(node, 'Tags', 'end');   await sheet.closed;
-import { t, tag, UIElement } from '@std-ui/core';
+import { render, t, tag, UIElement, type Rendered, type TemplateResult } from '@std-ui/core';
 import { query } from '@std-ui/ext';
 import '../icon-button/icon-button.js';
 import { registerOverlayHost } from '../overlay-host/overlay-host.js';
@@ -45,8 +45,9 @@ export class UiDialog extends UIElement {
 	placement: Placement = 'bottom';
 	/** Accessible name of the close button of a modal. */
 	closeLabel = 'Close';
-	/** Moved into the body of a `panel` or `modal`. */
-	content: Node | string = '';
+	/** Moved into the body of a `panel` or `modal`; a template (`t\`...\``) is rendered there. */
+	content: Node | string | TemplateResult = '';
+	#rendered?: Rendered;
 
 	/** For `message`: `true` when the user pressed a button whose value is `true`; Escape and `close()` count as "no". */
 	accepted = false;
@@ -99,7 +100,11 @@ export class UiDialog extends UIElement {
 		const dialog = this.dialogEl;
 		if (this.#opened || !dialog) return;
 		this.#opened = true;
-		this.bodyEl?.append(this.content);
+		const content = this.content;
+		if (this.bodyEl) {
+			if (typeof content === 'object' && 'strings' in content) this.#rendered = render(content, this.bodyEl, { host: this });
+			else this.bodyEl.append(content);
+		}
 		this.#locked = true;
 		lockPageScroll();
 		dialog.showModal();
@@ -109,6 +114,8 @@ export class UiDialog extends UIElement {
 
 	/** Gives back what an open dialog holds: the page's scrolling and the overlay host (before the element goes away). */
 	#release(): void {
+		this.#rendered?.dispose();
+		this.#rendered = undefined;
 		this.#unhost?.();
 		this.#unhost = undefined;
 		if (this.#locked) {
@@ -163,19 +170,19 @@ export async function alert(message: string, title = ''): Promise<void> {
 }
 
 /** A panel on a native <dialog>: `placement` `bottom` is the bottom sheet, `start` the side drawer on the left, `end` on the right. */
-export function panel(content: Node | string, label = '', placement: Placement = 'bottom'): Sheet {
+export function panel(content: Node | string | TemplateResult, label = '', placement: Placement = 'bottom'): Sheet {
 	const el = show({ kind: 'panel', heading: label, placement, content });
 	return { closed: el.closed, close: () => el.close() };
 }
 
 /** A centred modal with a title and a close button; `content` is moved into it. */
-export function modal(content: Node | string, title: string, { closeLabel = 'Close' }: { closeLabel?: string } = {}): Sheet {
+export function modal(content: Node | string | TemplateResult, title: string, { closeLabel = 'Close' }: { closeLabel?: string } = {}): Sheet {
 	const el = show({ kind: 'modal', heading: title, content, closeLabel });
 	return { closed: el.closed, close: () => el.close() };
 }
 
 /** A panel sliding up from the bottom (a bottom sheet). */
-export const bottomSheet = (content: Node | string, label = ''): Sheet => panel(content, label, 'bottom');
+export const bottomSheet = (content: Node | string | TemplateResult, label = ''): Sheet => panel(content, label, 'bottom');
 
 /** A blocking spinner with a message (no Escape, no backdrop click). Call the result to dismiss. */
 export function busy(message = ''): () => void {

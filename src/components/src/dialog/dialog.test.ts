@@ -1,3 +1,4 @@
+import { t } from '@std-ui/core';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { alert, busy, confirm, modal, panel } from './dialog.js';
 
@@ -101,5 +102,15 @@ describe('panel / modal / busy', () => {
 		expect(dialog()!.textContent).toContain('Saving');
 		done();
 		expect(document.querySelector('ui-dialog')).toBeNull();
+	});
+});
+
+describe('modal with a template', () => {
+	it('renders the template into the body', async () => {
+		const sheet = modal(t`<p class="mine">Hi ${'there'}</p>`, 'Title');
+		await flush();
+		expect(document.querySelector('ui-dialog .mine')?.textContent).toBe('Hi there');
+		sheet.close();
+		await sheet.closed;
 	});
 });

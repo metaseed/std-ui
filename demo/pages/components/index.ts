@@ -4,6 +4,7 @@ import './sections/form-section.js';
 import './sections/dialogs-section.js';
 import './sections/snackbar-section.js';
 import './sections/navigation-section.js';
+import './sections/accordion-section.js';
 import './sections/menu-section.js';
 import './sections/layout-section.js';
 import './sections/fixed-section.js';

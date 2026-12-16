@@ -17,7 +17,7 @@ t`<ui-dropdown label="File actions" .items=${items} @ui-select=${(e) => run(e.de
 | `show(at?)` / `hide()` | Open (focusing the first, or with `'last'` the last item) / close and return focus to the opener. |
 | `ui-select` event | From the menu, passed through. The dropdown closes after it. |
 
-The element in the `trigger` slot is the opener and gets `aria-haspopup` and `aria-expanded`.
+The element in the `trigger` slot is the opener and gets `aria-haspopup` and `aria-expanded`. When it is a [`<ui-icon-button>`](../icon-button/README.md), the opener is the button inside it: `<ui-icon-button slot="trigger" icon="more-vert" label="Actions"><button type="button"></button></ui-icon-button>`.
 
 | Key | Where | Effect |
 | --- | --- | --- |

@@ -164,16 +164,29 @@
 
 
 	/* tabs (<ui-tabs>) */
-	.ui-root ui-tabs { display: flex; gap: var(--ui-space-1); border-bottom: 1px solid var(--ui-divider); overflow-x: auto; }
-	.ui-root ui-tabs > [role='tab'] {
+	ui-tabs { display: flex; gap: var(--ui-space-1); border-bottom: 1px solid var(--ui-divider); overflow-x: auto; }
+	ui-tabs > [role='tab'] {
 		min-height: var(--ui-touch);
 		border: 0;
 		border-bottom: 2px solid transparent;
 		border-radius: 0;
 		color: var(--ui-on-surface-muted);
 	}
-	.ui-root ui-tabs > [role='tab'][aria-selected='true'] { color: var(--ui-primary); border-bottom-color: var(--ui-primary); }
+	ui-tabs > [role='tab'][aria-selected='true'] { color: var(--ui-primary); border-bottom-color: var(--ui-primary); }
 
+	/* accordion: <ui-accordion-item>, a section that folds; the chevron sits at the right end of the heading: down when closed, up when open */
+	ui-accordion-item { display: block; }
+	ui-accordion-item > details.ui-accordion-item { padding: 0; margin: 0; background: none; border: 0; border-radius: 0; }
+	ui-accordion-item > details.ui-accordion-item > summary { display: flex; align-items: center; justify-content: space-between; gap: var(--ui-space-2); cursor: pointer; list-style: none; padding: 0; }
+	ui-accordion-item > details.ui-accordion-item > summary::-webkit-details-marker { display: none; }
+	ui-accordion-item > details.ui-accordion-item > summary::after { content: ''; flex: none; width: 0.5rem; height: 0.5rem; margin-inline-end: var(--ui-space-2); border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg) translate(-2px, -2px); transition: transform var(--ui-duration); }
+	ui-accordion-item > details.ui-accordion-item[open] > summary::after { transform: rotate(-135deg) translate(-2px, -2px); }
+	ui-accordion-item > details.ui-accordion-item > .ui-accordion-item-body { padding-top: var(--ui-accordion-item-gap, var(--ui-space-2)); }
+	@media (prefers-reduced-motion: reduce) { ui-accordion-item > details.ui-accordion-item > summary::after { transition: none; } }
+	/* inside a group the items are rows: space around the heading and a divider between them */
+	ui-accordion > ui-accordion-item > details.ui-accordion-item > summary { padding-block: var(--ui-space-2); }
+	ui-accordion > ui-accordion-item + ui-accordion-item { border-top: 1px solid var(--ui-divider); }
+	ui-accordion > ui-accordion-item > details.ui-accordion-item > .ui-accordion-item-body { padding-bottom: var(--ui-space-2); }
 	/* tree: nested <details>; see tree.ts for the keys */
 	.ui-root ul.tree, .ui-root ul.tree ul { margin: 0; padding: 0; list-style: none; }
 	.ui-root ul.tree ul { padding-inline-start: var(--ui-space-4); }

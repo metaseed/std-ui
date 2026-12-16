@@ -54,7 +54,9 @@ export class UiDropdown extends UIElement {
 	#wasOpen = false;
 
 	get #trigger(): HTMLElement | null {
-		return this.querySelector<HTMLElement>(':scope > [slot="trigger"]');
+		const slotted = this.querySelector<HTMLElement>(':scope > [slot="trigger"]');
+		// a <ui-icon-button> is a wrapper: the opener is the button or link inside it
+		return slotted?.localName === 'ui-icon-button' ? (slotted.querySelector<HTMLElement>('button, a') ?? slotted) : slotted;
 	}
 
 	#setOpen(open: boolean, returnFocus = false): void {

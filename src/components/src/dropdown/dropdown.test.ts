@@ -25,6 +25,18 @@ const settle = async (dd: UiDropdown) => {
 };
 
 describe('<ui-dropdown>', () => {
+	it('uses the button inside a <ui-icon-button> trigger as the opener', async () => {
+		const dd = document.createElement('ui-dropdown') as UiDropdown;
+		dd.items = [{ id: 'a', label: 'Alpha' }];
+		dd.innerHTML = '<ui-icon-button slot="trigger" icon="menu" label="More"><button type="button"></button></ui-icon-button>';
+		document.body.append(dd);
+		await dd.updateComplete;
+		const btn = dd.querySelector('button')!;
+		btn.click();
+		await settle(dd);
+		expect(btn.getAttribute('aria-expanded')).toBe('true');
+		expect(dd.querySelector('ui-icon-button')!.hasAttribute('aria-expanded')).toBe(false);
+	});
 	it('opens on click, sets aria on the opener, and focuses the first item', async () => {
 		const { dd, btn } = await make();
 		expect(menu(dd)).toBeNull();

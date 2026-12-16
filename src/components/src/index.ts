@@ -20,6 +20,7 @@ export * from './dropdown/index.js';
 export * from './bottom-nav/index.js';
 export * from './dialog/index.js';
 export * from './drawer/index.js';
+export * from './accordion/index.js';
 export * from './snackbar/index.js';
 export * from './popover/index.js';
 export * from './undoable/index.js';
