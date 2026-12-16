@@ -175,6 +175,8 @@
 	ui-tabs > [role='tab'][aria-selected='true'] { color: var(--ui-primary); border-bottom-color: var(--ui-primary); }
 
 	/* accordion: <ui-accordion-item>, a section that folds; the chevron sits at the right end of the heading: down when closed, up when open */
+	/* Not scoped to `.ui-root`: a component tag is its own scope, so these work anywhere. They target `details.ui-accordion-item`
+	   (the class the component puts on its <details>) to stay more specific than the generic `.ui-root details` / `summary` rules. */
 	ui-accordion-item { display: block; }
 	ui-accordion-item > details.ui-accordion-item { padding: 0; margin: 0; background: none; border: 0; border-radius: 0; }
 	ui-accordion-item > details.ui-accordion-item > summary { display: flex; align-items: center; justify-content: space-between; gap: var(--ui-space-2); cursor: pointer; list-style: none; padding: 0; }
