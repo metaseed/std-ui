@@ -1,6 +1,6 @@
 // `<ui-accordion>` (a group: one section open at a time) and `<ui-accordion-item>` (one section that folds, also on its own).
-import { bind, state, t, tag, UIElement } from '@std-ui/core';
-import '@std-ui/components/accordion';
+import { bind, state, t, tag, UIElement } from '@std-ui-kit/core';
+import '@std-ui-kit/components/accordion';
 
 @tag('demo-components-accordion-section')
 export class DemoComponentsAccordionSection extends UIElement {

@@ -1,7 +1,7 @@
 // Shared interpretation of `@event.modifier` names: used by the modifier-aware binding
 // and by the `@event()` decorator, so both understand exactly the same modifiers.
 
-import type { Modifier } from '@std-ui/core';
+import type { Modifier } from '@std-ui-kit/core';
 
 import { DEV } from '../../../../dev/flag.js';
 

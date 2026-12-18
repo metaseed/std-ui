@@ -1,9 +1,9 @@
 // `<ui-menu>` in its two modes: `nav` (a list of links with a submenu) and `menu` (an action menu in `<ui-dropdown>`).
 // `items` takes an array or a signal: the dropdown's list is a `computed`, so the checkbox item follows its state.
-import { computed, state, t, tag, UIElement } from '@std-ui/core';
-import { registerIcons, strokeIcon, type MenuItem, type MenuSelectDetail } from '@std-ui/components';
-import '@std-ui/components/menu';
-import '@std-ui/components/dropdown';
+import { computed, state, t, tag, UIElement } from '@std-ui-kit/core';
+import { registerIcons, strokeIcon, type MenuItem, type MenuSelectDetail } from '@std-ui-kit/components';
+import '@std-ui-kit/components/menu';
+import '@std-ui-kit/components/dropdown';
 
 registerIcons({
 	file: strokeIcon('<path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/>'),

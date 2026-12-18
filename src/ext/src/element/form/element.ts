@@ -1,4 +1,4 @@
-import { UIElement } from '@std-ui/core';
+import { UIElement } from '@std-ui-kit/core';
 import { setFlag } from './flags.js';
 import type { ValidationError } from '../../reactive/features/check/index.js';
 

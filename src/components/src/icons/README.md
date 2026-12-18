@@ -3,8 +3,8 @@
 A small built-in icon set as inline SVG (24x24, `currentColor`). No request, no icon font.
 
 ```ts
-import { svgIcon, registerIcons } from '@std-ui/components/icons';
-import { unsafeHtml, t } from '@std-ui/core';
+import { svgIcon, registerIcons } from '@std-ui-kit/components/icons';
+import { unsafeHtml, t } from '@std-ui-kit/core';
 
 t`<span>${unsafeHtml(svgIcon('trash'))}</span>`;
 
@@ -29,7 +29,7 @@ helpers, or pass any complete `<svg>` string:
 
 ```ts
 // my-app/icons.ts: import it (for its side effect) in each module that names one of these
-import { filledIcon, registerIcons, strokeIcon } from '@std-ui/components';
+import { filledIcon, registerIcons, strokeIcon } from '@std-ui-kit/components';
 
 registerIcons({
 	flask: strokeIcon('<path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/>'), // inner markup, stroked

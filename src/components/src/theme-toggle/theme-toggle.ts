@@ -2,7 +2,7 @@
 // theme is applied and the moon while the dark one is. Needs `base.css` inside `.ui-root`, and `initTheme()` at startup.
 //
 //   <ui-theme-toggle label="Change theme"></ui-theme-toggle>
-import { attribute, css, state, t, tag, UIElement, unsafeHtml } from '@std-ui/core';
+import { attribute, css, state, t, tag, UIElement, unsafeHtml } from '@std-ui-kit/core';
 import { svgIcon } from '../icons/icons.js';
 import { theme, toggleTheme } from '../theme/theme.js';
 

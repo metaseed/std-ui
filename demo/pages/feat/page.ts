@@ -1,5 +1,5 @@
 // Body of the feat demo: each section wrapped in `<code-preview>`.
-import { t, tag, UIElement } from '@std-ui/core';
+import { t, tag, UIElement } from '@std-ui-kit/core';
 import '../../shared/code-preview.js';
 import clock from './sections/clock-section.ts?raw';
 import decorator from './sections/decorator-section.ts?raw';

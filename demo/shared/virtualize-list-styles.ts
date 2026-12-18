@@ -1,4 +1,4 @@
-import { css } from '@std-ui/core';
+import { css } from '@std-ui-kit/core';
 
 /** Scroller + row styles shared by every demo that renders a virtualized list (virtualize and integration pages). */
 export const virtualizeListStyles = css`

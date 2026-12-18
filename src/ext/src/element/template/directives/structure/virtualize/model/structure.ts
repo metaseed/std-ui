@@ -1,4 +1,4 @@
-import { RowOpType, type RowOp } from '@std-ui/core';
+import { RowOpType, type RowOp } from '@std-ui-kit/core';
 import { rowCount, type RowModel } from './layout.js';
 
 type IsHeader = (item: any, index: number) => boolean | number;

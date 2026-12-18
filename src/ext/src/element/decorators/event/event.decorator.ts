@@ -12,7 +12,7 @@
 // The attach form's event takes the template syntax (`keydown.ctrl+s`, `input.debounce:300`), so ext's
 // event extensions work there too. Binding an attached method in a template as well is a DEV error.
 
-import { addClassHooks, createClassRegistry, EVENT_OPTIONS, type UIElement, type UIElementHooks } from '@std-ui/core';
+import { addClassHooks, createClassRegistry, EVENT_OPTIONS, type UIElement, type UIElementHooks } from '@std-ui-kit/core';
 
 import { DEV } from '../../../dev/flag.js';
 import { markAutoAttached, ModifierEventPart } from '../../template/custom-attributes/event/event.custom-attribute.js';

@@ -4,7 +4,7 @@ Pull-to-refresh by touch for the page it is in. It draws nothing itself: while c
 the page moves the content down and shows a round indicator; a release past the threshold fires `refresh`.
 
 ```ts
-import type { PullRefreshEvent } from '@std-ui/components/pull-refresh';
+import type { PullRefreshEvent } from '@std-ui-kit/components/pull-refresh';
 
 t`<ui-pull-refresh @refresh=${(e: PullRefreshEvent) => e.detail.wait(list.reload())}></ui-pull-refresh>`
 ```

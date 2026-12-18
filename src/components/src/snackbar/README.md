@@ -3,7 +3,7 @@
 Short messages in a stack at the bottom centre, built on the `popover` attribute (top layer, no z-index fights).
 
 ```ts
-import { snackbar } from '@std-ui/components/snackbar';
+import { snackbar } from '@std-ui-kit/components/snackbar';
 
 snackbar('Saved', { variant: 'success' });
 snackbar('Item deleted', { action: { label: 'Undo', run: undo }, duration: 8000 });

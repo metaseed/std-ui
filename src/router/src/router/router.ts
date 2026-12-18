@@ -1,4 +1,4 @@
-import type { Computed, State } from '@std-ui/core';
+import type { Computed, State } from '@std-ui-kit/core';
 import { withPrecommit } from '../shim/precommit-shim.js';
 import type { NavigateEventLike, NavigationLike } from '../navigation/types.js';
 import type {
@@ -65,7 +65,7 @@ export class Router {
 
 	constructor(options: RouterOptions = {}) {
 		const nav = options.navigation ?? (globalThis as { navigation?: NavigationLike }).navigation;
-		if (!nav) throw new Error('@std-ui/router requires the Navigation API (window.navigation).');
+		if (!nav) throw new Error('@std-ui-kit/router requires the Navigation API (window.navigation).');
 		this.#nav = withPrecommit(nav);
 		this.#base = new BasePath(options.base);
 		this.#table = new RouteTable(options.routes ?? [], () => this.#invalidate());

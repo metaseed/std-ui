@@ -1,6 +1,6 @@
 // Demonstrates: `map` over a keyed store: rows keep their DOM when the list changes order.
-import { css, map, tag, t, UIElement } from '@std-ui/core';
-import { store } from '@std-ui/ext';
+import { css, map, tag, t, UIElement } from '@std-ui-kit/core';
+import { store } from '@std-ui-kit/ext';
 
 type Chore = { id: string; label: string };
 

@@ -9,8 +9,8 @@
 // The slotted content is yours (buttons, links, a menu card): style it with plain CSS or `base.css` inside `.ui-root`.
 // Clicking inside the content, clicking outside it, or pressing Escape closes it; `open` (reflected) opens and closes it
 // from code. Position with `--ui-float-right` / `--ui-float-bottom`; pick the glyphs with `icon` / `icon-open`.
-import { attribute, css, state, t, tag, UIElement, unsafeHtml } from '@std-ui/core';
-import { event, ListenOn } from '@std-ui/ext';
+import { attribute, css, state, t, tag, UIElement, unsafeHtml } from '@std-ui-kit/core';
+import { event, ListenOn } from '@std-ui-kit/ext';
 import { svgIcon } from '../icons/icons.js';
 
 @tag('ui-float-button')

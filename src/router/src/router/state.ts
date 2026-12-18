@@ -1,4 +1,4 @@
-import { computed, state, type Computed, type State } from '@std-ui/core';
+import { computed, state, type Computed, type State } from '@std-ui-kit/core';
 import { warnNotFound } from '../dev/warn.js';
 import type { RouteDef, RouteLocation, RouteMatch, RouterStatus } from '../types.js';
 import type { GoPlan } from './plan.js';

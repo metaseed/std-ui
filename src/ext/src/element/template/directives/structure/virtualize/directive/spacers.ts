@@ -1,4 +1,4 @@
-import { computed, ref, t, type SignalLike, type RefCallback } from '@std-ui/core';
+import { computed, ref, t, type SignalLike, type RefCallback } from '@std-ui-kit/core';
 import { measureRows } from './measure.directive.js';
 import type { Virtualizer } from '../virtualizer.js';
 import { DEV } from '../../../../../../dev/flag.js';

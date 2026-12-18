@@ -1,6 +1,6 @@
 // Dialogs on the native <dialog>: `alert`, `confirm`, `panel` (bottom sheet / drawers), `modal`, `busy`.
-import { state, t, tag, UIElement } from '@std-ui/core';
-import { alert, busy, confirm, modal, panel } from '@std-ui/components/dialog';
+import { state, t, tag, UIElement } from '@std-ui-kit/core';
+import { alert, busy, confirm, modal, panel } from '@std-ui-kit/components/dialog';
 
 function content(text: string, onClose: () => void): HTMLElement {
 	const body = document.createElement('div');

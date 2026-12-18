@@ -1,7 +1,7 @@
 // Demonstrates: `@attribute()` (attribute <-> property sync, with `reflect: true` and `reflectTo`) vs. a plain `store()` field
 // (store-backed, no attribute at all).
-import { tag, t, UIElement, attribute, css } from '@std-ui/core';
-import { store } from '@std-ui/ext';
+import { tag, t, UIElement, attribute, css } from '@std-ui-kit/core';
+import { store } from '@std-ui-kit/ext';
 
 @tag('demo-attribute-section')
 export class DemoAttributeSection extends UIElement {

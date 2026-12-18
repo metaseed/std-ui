@@ -9,8 +9,8 @@
 // The timer pauses while the pointer or focus is on the bar, and the action runs at once if the page is hidden or
 // closed meanwhile (the user did ask for it). Exactly one of `onExpire` / `onCancel` is called, once.
 
-import { state, t, tag, UIElement } from '@std-ui/core';
-import { event, ListenOn } from '@std-ui/ext';
+import { state, t, tag, UIElement } from '@std-ui-kit/core';
+import { event, ListenOn } from '@std-ui-kit/ext';
 import { onOverlayHostChange, topOverlayHost } from '../overlay-host/overlay-host.js';
 
 export interface SnackbarCountdown {

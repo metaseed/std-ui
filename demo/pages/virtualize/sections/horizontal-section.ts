@@ -1,6 +1,6 @@
 // Horizontal scroll: a carousel of 2,000 cards. Starring a card edits one row; adding at the start keeps the view in place.
-import { computed, tag, t, UIElement } from '@std-ui/core';
-import { store, virtualize, virtualizer } from '@std-ui/ext';
+import { computed, tag, t, UIElement } from '@std-ui-kit/core';
+import { store, virtualize, virtualizer } from '@std-ui-kit/ext';
 import { virtualizeListStyles } from '../../../shared/virtualize-list-styles.js';
 
 const TOPICS = ['Aurora', 'Basalt', 'Cobalt', 'Dune', 'Ember', 'Fjord', 'Glacier', 'Harbor'];

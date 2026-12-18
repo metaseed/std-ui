@@ -4,7 +4,7 @@ Renders the branch of the first predicate that accepts a value, for ranges, obje
 behaviour (signals, cache, which function to pick) is in the [structure README](../README.md).
 
 ```ts
-import { t, match } from '@std-ui/core';
+import { t, match } from '@std-ui-kit/core';
 
 t`${match(this.score, [
   [s => s >= 90, () => t`<p>A</p>`],

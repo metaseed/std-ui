@@ -1,7 +1,7 @@
 // map over a keyed `store` array: a reorder moves each row's DOM, so text typed in a row stays with its row, and the row
 // function runs once per new row, not on every change.
-import { bind, map, state, t, tag, UIElement } from '@std-ui/core';
-import { store } from '@std-ui/ext';
+import { bind, map, state, t, tag, UIElement } from '@std-ui-kit/core';
+import { store } from '@std-ui-kit/ext';
 
 interface Todo {
 	id: number;

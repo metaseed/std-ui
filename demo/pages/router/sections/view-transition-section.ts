@@ -1,9 +1,9 @@
 // Router `viewTransition`: each commit runs inside document.startViewTransition.
-import { css, t, tag, UIElement } from '@std-ui/core';
-import { store } from '@std-ui/ext';
-import '@std-ui/router';
-import { createRouter } from '@std-ui/router';
-import { createMemoryNavigation } from '@std-ui/router/testing';
+import { css, t, tag, UIElement } from '@std-ui-kit/core';
+import { store } from '@std-ui-kit/ext';
+import '@std-ui-kit/router';
+import { createRouter } from '@std-ui-kit/router';
+import { createMemoryNavigation } from '@std-ui-kit/router/testing';
 import { demoRoutes } from './pages.js';
 import transitionStyles from './view-transition-section.css.js';
 

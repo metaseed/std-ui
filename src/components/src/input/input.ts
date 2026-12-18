@@ -9,8 +9,8 @@
 //
 // Light DOM (styled by `styles/base.css` inside `.ui-root`). `value` is a signal-valued property: `bind` reads it and calls
 // `.set()` on it, and listens for `value-change`. The error text replaces the hint once the user has left the field.
-import { attribute, state, t, tag, UIElement } from '@std-ui/core';
-import { event, ListenOn, query, type ValidationError } from '@std-ui/ext';
+import { attribute, state, t, tag, UIElement } from '@std-ui-kit/core';
+import { event, ListenOn, query, type ValidationError } from '@std-ui-kit/ext';
 
 /** One message for the errors of all bound properties (de-duplicated, in order). */
 export function mergeErrors(byProperty: ReadonlyMap<string, readonly ValidationError[]>): string {

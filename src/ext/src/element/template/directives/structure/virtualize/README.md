@@ -5,8 +5,8 @@ visible and how much room the others take, and renders nothing. `map` renders th
 list for you. Internals: [`design.md`](./design.md).
 
 ```ts
-import { t } from '@std-ui/core';
-import { store, virtualize, virtualizer } from '@std-ui/ext';
+import { t } from '@std-ui-kit/core';
+import { store, virtualize, virtualizer } from '@std-ui-kit/ext';
 
 // Created once, as fields. A keyed store array gives each row an identity, so a row keeps its DOM while it stays in range.
 readonly photos = store(initial, { key: (p: Photo) => p.id });
@@ -146,8 +146,8 @@ neighbouring row. A percentage gap is not supported.
 Variable sizes, pinned day headers, live edits and `scrollTo`, in one element.
 
 ```ts
-import { computed, css, ref, t, tag, UIElement } from '@std-ui/core';
-import { measure, store, virtualize, virtualizer } from '@std-ui/ext';
+import { computed, css, ref, t, tag, UIElement } from '@std-ui-kit/core';
+import { measure, store, virtualize, virtualizer } from '@std-ui-kit/ext';
 
 interface Entry { id: number; header: boolean; text: string }
 
@@ -216,8 +216,8 @@ What each part does:
 rows, and `map` for the rows.
 
 ```ts
-import { computed, css, map, ref, state, t, tag, UIElement } from '@std-ui/core';
-import { store, virtualizer } from '@std-ui/ext';
+import { computed, css, map, ref, state, t, tag, UIElement } from '@std-ui-kit/core';
+import { store, virtualizer } from '@std-ui-kit/ext';
 
 interface Player { id: number; name: string; score: number }
 

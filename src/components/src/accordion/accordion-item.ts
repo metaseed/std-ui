@@ -7,7 +7,7 @@
 //
 // `isOpen` is a signal (attribute `open`, reflected): `bind()` makes it two-way (event `is-open-change`). Light DOM; styles
 // are in `base.css` (put `ui-root` on the app element).
-import { attribute, slot, slotted, state, t, tag, UIElement } from '@std-ui/core';
+import { attribute, slot, slotted, state, t, tag, UIElement } from '@std-ui-kit/core';
 
 @tag('ui-accordion-item')
 @slotted()

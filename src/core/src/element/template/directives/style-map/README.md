@@ -3,7 +3,7 @@
 Sets inline style properties through `el.style` instead of rebuilding the whole `style` attribute each render.
 
 ```ts
-import { t, styleMap } from '@std-ui/core';
+import { t, styleMap } from '@std-ui-kit/core';
 
 t`<div style="${styleMap({ color: 'red', fontSize: active ? '16px' : null })}"></div>`;
 t`<div style="${styleMap({ '--accent': color })}border: 2px solid #ddd;"></div>`; // mixed with static CSS

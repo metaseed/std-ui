@@ -1,6 +1,6 @@
 // Variable row heights + nested sticky section headers (`isHeader` returning a level).
-import { tag, t, UIElement } from '@std-ui/core';
-import { measure, store, virtualize, virtualizer } from '@std-ui/ext';
+import { tag, t, UIElement } from '@std-ui-kit/core';
+import { measure, store, virtualize, virtualizer } from '@std-ui-kit/ext';
 import { virtualizeListStyles } from '../../../shared/virtualize-list-styles.js';
 
 const PARTS = ['Alpha', 'Beta', 'Gamma', 'Delta'];

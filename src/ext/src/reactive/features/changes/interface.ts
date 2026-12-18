@@ -1,4 +1,4 @@
-import type { Computed, WritableSignal } from '@std-ui/core';
+import type { Computed, WritableSignal } from '@std-ui-kit/core';
 import type { WithFeature } from '../feature.js';
 
 /** Change-tracking members (`dirty`, `initial`, `reset`), grouped under `node.changes`. */

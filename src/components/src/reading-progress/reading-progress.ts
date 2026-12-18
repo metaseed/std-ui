@@ -3,7 +3,7 @@
 //
 //   <ui-reading-progress></ui-reading-progress>                          the window
 //   <ui-reading-progress target="#article"></ui-reading-progress>        a scrollable element (CSS selector)
-import { attribute, css, state, t, tag, UIElement } from '@std-ui/core';
+import { attribute, css, state, t, tag, UIElement } from '@std-ui-kit/core';
 
 /** Percentage read, clamped to 0-100; content that does not scroll counts as 0. */
 export function readingPercent(scrollTop: number, maxScrollTop: number): number {

@@ -1,6 +1,6 @@
-import { computed, css, t, tag, UIElement } from '@std-ui/core';
-import '@std-ui/components/nav-bar';
-import type { UiNavBar } from '@std-ui/components/nav-bar';
+import { computed, css, t, tag, UIElement } from '@std-ui-kit/core';
+import '@std-ui-kit/components/nav-bar';
+import type { UiNavBar } from '@std-ui-kit/components/nav-bar';
 import { PAGES, pageOf } from './pages.js';
 import { routerOf } from './router-of.js';
 

@@ -1,4 +1,4 @@
-import type { Computed, SignalLike, State } from '@std-ui/core';
+import type { Computed, SignalLike, State } from '@std-ui-kit/core';
 import type { WithFeature } from '../feature.js';
 import type { PathError, ValidationError } from '../../validation/errors.js';
 

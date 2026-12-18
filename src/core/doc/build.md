@@ -44,7 +44,7 @@ Use **ES module** when:
 - You use an import map, or load std-ui alongside other ES modules.
 - You want to avoid adding a global.
 
-Use **neither** (install from npm) when you have a bundler (Vite, webpack, esbuild). Import `@std-ui/core` directly: the per-module ESM in `dist/` tree-shakes better than either pre-bundled file.
+Use **neither** (install from npm) when you have a bundler (Vite, webpack, esbuild). Import `@std-ui-kit/core` directly: the per-module ESM in `dist/` tree-shakes better than either pre-bundled file.
 
 Examples:
 

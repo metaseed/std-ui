@@ -1,5 +1,5 @@
 // The same counter dressed up as a clock: the logic is still one signal, the look is scoped CSS.
-import { css, state, t, tag, UIElement } from '@std-ui/core';
+import { css, state, t, tag, UIElement } from '@std-ui-kit/core';
 
 const STEPS = 12;
 const mood = (n: number) => (n === 0 ? 'Tap + to start the clock' : n < STEPS ? 'Tick, tick' : n < 3 * STEPS ? 'Time flies' : 'Timeless');

@@ -8,7 +8,7 @@
 // way: it is true when the node or any descendant is touched (`touched.own` is the node's own flag,
 // `touchAll()` marks a whole subtree, e.g. on submit).
 
-import { computed, state, type SignalLike } from '@std-ui/core';
+import { computed, state, type SignalLike } from '@std-ui-kit/core';
 import { childEntries, extendTree, trackStructure } from '../../store/node.js';
 import type { Flag, FormUi, WithFormUi } from './interface.js';
 

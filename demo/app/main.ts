@@ -1,9 +1,9 @@
 // The demo app: one `<std-router>`, one `<std-route>` per demo, loaded on demand.
-import '@std-ui/components/tokens.css';
-import '@std-ui/components/base.css';
-import { css, t, tag, UIElement } from '@std-ui/core';
-import '@std-ui/router'; // defines <std-router>, <std-route>, <std-outlet>
-import type { StdRoute, StdRouter } from '@std-ui/router';
+import '@std-ui-kit/components/tokens.css';
+import '@std-ui-kit/components/base.css';
+import { css, t, tag, UIElement } from '@std-ui-kit/core';
+import '@std-ui-kit/router'; // defines <std-router>, <std-route>, <std-outlet>
+import type { StdRoute, StdRouter } from '@std-ui-kit/router';
 import './demo-heading.js';
 import './demo-nav.js';
 import './demo-not-found.js';

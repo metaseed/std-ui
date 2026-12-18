@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { effect } from '@std-ui/core';
+import { effect } from '@std-ui-kit/core';
 import { flushEffects } from '../../../../core/src/reactive/effect/test-helpers.js';
-import { state } from '@std-ui/core';
+import { state } from '@std-ui-kit/core';
 import { store } from './main.js';
 
 describe('state: circular plain data', () => {

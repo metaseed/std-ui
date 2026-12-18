@@ -3,7 +3,7 @@
 // Each kind (provided, consumed) is a `ClassRegistry` (`std-ui's class-registry`): `@provide` / `@consume` record
 // into the class's decorator metadata, `defineContext(Class, { provide, consume })` into the class's own metadata object.
 
-import { createClassRegistry } from '@std-ui/core';
+import { createClassRegistry } from '@std-ui-kit/core';
 import type { ContextKey } from './key.js';
 
 /** A field that provides or consumes a context: `host[key]` is the store / the read value for `contextKey`. */

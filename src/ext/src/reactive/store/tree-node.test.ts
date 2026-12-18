@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { computed, state } from '@std-ui/core';
+import { computed, state } from '@std-ui-kit/core';
 import { store } from './main.js';
 import { isTreeNode } from './node.js';
 

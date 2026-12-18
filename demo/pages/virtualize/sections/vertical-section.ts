@@ -1,6 +1,6 @@
 // Fixed-height vertical list (~10k rows) + scrollTo, and a keyed store: rows keep their DOM when the list is reordered.
-import { tag, t, UIElement } from '@std-ui/core';
-import { store, virtualize, virtualizer } from '@std-ui/ext';
+import { tag, t, UIElement } from '@std-ui-kit/core';
+import { store, virtualize, virtualizer } from '@std-ui-kit/ext';
 import { virtualizeListStyles } from '../../../shared/virtualize-list-styles.js';
 
 @tag('demo-virtualize-vertical')

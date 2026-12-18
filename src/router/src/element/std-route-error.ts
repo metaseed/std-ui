@@ -1,4 +1,4 @@
-import { css, state, t, tag, UIElement } from '@std-ui/core';
+import { css, state, t, tag, UIElement } from '@std-ui-kit/core';
 import { DEV } from '../dev/flag.js';
 import type { RouteDef } from '../types.js';
 

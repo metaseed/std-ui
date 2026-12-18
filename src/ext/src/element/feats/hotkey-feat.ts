@@ -4,7 +4,7 @@
 //     readonly #hotkeys = new HotkeyFeat(this, { Escape: () => this.close() });
 //   }
 
-import { UIFeat, type UIElement } from '@std-ui/core';
+import { UIFeat, type UIElement } from '@std-ui-kit/core';
 
 export type HotkeyMap = Record<string, (event: KeyboardEvent) => void>;
 

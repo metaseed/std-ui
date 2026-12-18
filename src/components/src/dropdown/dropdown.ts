@@ -12,8 +12,8 @@
 // `items` is what `<ui-menu>` takes (an array or a signal of one). `isOpen` (attribute `open`) is a signal like the
 // popover's, so `bind()` makes it two-way (event `is-open-change`). `align="end"` lines the menu up with the right edge
 // of the opener. Place and size it with `--ui-dropdown-min-width`. Shadow DOM; colours from the `styles/tokens.css` variables.
-import { attribute, css, state, t, tag, UIElement } from '@std-ui/core';
-import { event, ListenOn } from '@std-ui/ext';
+import { attribute, css, state, t, tag, UIElement } from '@std-ui-kit/core';
+import { event, ListenOn } from '@std-ui-kit/ext';
 import '../menu/menu.js';
 import type { MenuSource } from '../menu/menu.js';
 

@@ -1,5 +1,5 @@
 // The round icon button the divider controls (`<ui-splitter-scroll-sync>`, `<ui-splitter-collapse>`) render.
-import { css } from '@std-ui/core';
+import { css } from '@std-ui-kit/core';
 
 export const dividerButtonStyles = css`
 	:host { display: block; }

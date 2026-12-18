@@ -80,7 +80,7 @@ code-preview > * code {
 	margin-top: 0.75rem;
 }
 
-/* Buttons, tonal/text variants and links come from @std-ui/components (base.css, inside .ui-root). */
+/* Buttons, tonal/text variants and links come from @std-ui-kit/components (base.css, inside .ui-root). */
 demo-app {
 	--ui-font-size: 1rem;
 	--ui-line-height: 1.5;

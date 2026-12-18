@@ -95,7 +95,7 @@ built as `'html'` and as `'svg'` produce different templates, because the parsed
 ## Usage
 
 ```ts
-import { t, svg, render } from '@std-ui/core';
+import { t, svg, render } from '@std-ui-kit/core';
 
 // Composing shapes: use `svg` for the fragments.
 const dot = (x: number) => svg`<circle r="20" cx="${x}" cy="40" />`;

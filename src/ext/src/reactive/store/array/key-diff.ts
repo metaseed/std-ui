@@ -1,4 +1,4 @@
-import { RowOpType, type RowOp } from '@std-ui/core';
+import { RowOpType, type RowOp } from '@std-ui-kit/core';
 
 /** Past this many ops one full diff in `map` is cheaper than replaying them (and the search below is O(n) per op). */
 const BUDGET = 64;

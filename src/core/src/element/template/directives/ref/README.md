@@ -4,7 +4,7 @@ Gives access to a rendered element, like a `ref`.
 Bind it on the element itself (no attribute name):
 
 ```ts
-import { t, ref, createRef } from '@std-ui/core';
+import { t, ref, createRef } from '@std-ui-kit/core';
 
 const input = createRef<HTMLInputElement>();
 t`<input ${ref(input)}>`;               // input.get() === the <input> after render
@@ -40,7 +40,7 @@ Design:
 - **Switching** a binding to a `Ref` or callback removes its element from the old `Refs`.
 - **Virtualized lists** hold only the mounted rows, not every item.
 - **Do not read it in `template()` of the host that renders the rows.** `ref` writes it during render, so the host would subscribe to a list it is still changing. Derive with `computed(() => rows.get().length)` and bind that, or read inside `effect()` / event handlers.
-- There is no selector query (`viewChildren('.x')`): `@query` / `@queryAll` (in `@std-ui/ext`) are the non-reactive form.
+- There is no selector query (`viewChildren('.x')`): `@query` / `@queryAll` (in `@std-ui-kit/ext`) are the non-reactive form.
 
 Demo: the **Refs** section of the tour page, [`demo/pages/tour/sections/refs-section.ts`](../../../../../../../demo/pages/tour/sections/refs-section.ts).
 

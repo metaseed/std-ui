@@ -1,4 +1,4 @@
-import { attribute, state, tag, UIElement } from '@std-ui/core';
+import { attribute, state, tag, UIElement } from '@std-ui-kit/core';
 import { Router, createRouter } from '../router/router.js';
 import type { AnnounceFn } from '../router/announcer.js';
 import type { NavigationLike } from '../navigation/types.js';

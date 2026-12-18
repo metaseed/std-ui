@@ -2,7 +2,7 @@
 // change patches that slot and `template()` is not re-run. Reading it (`${this.count.get()}`) makes the whole
 // template depend on it and re-run. The run counter below is itself a bare signal, so showing it does not
 // re-run the template (it would loop otherwise).
-import { computed, raw, state, t, tag, UIElement } from '@std-ui/core';
+import { computed, raw, state, t, tag, UIElement } from '@std-ui-kit/core';
 
 @tag('demo-feat-signal-binding-bare')
 export class DemoFeatSignalBindingBare extends UIElement {

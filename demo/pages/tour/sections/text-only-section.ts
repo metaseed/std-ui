@@ -1,8 +1,8 @@
 // Demonstrates: interpolation in text-only elements - `<title>`, `<textarea>`, `<style>` and `<script>` bodies.
 // The HTML parser reads these bodies as plain text, so every `${}` in one is joined with the static text
 // into a single string and set as the element's `textContent` (values are never parsed as markup).
-import { tag, t, UIElement } from '@std-ui/core';
-import { store } from '@std-ui/ext';
+import { tag, t, UIElement } from '@std-ui-kit/core';
+import { store } from '@std-ui-kit/ext';
 
 @tag('demo-text-only-section')
 export class DemoTextOnlySection extends UIElement {

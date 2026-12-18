@@ -5,7 +5,7 @@ Bridge **Observable-like** sources (`subscribe`) and **Promises** into a read-on
 Design notes: [`design.md`](./design.md).
 
 ```ts
-import { toSignal, t, tag, UIElement } from '@std-ui/core';
+import { toSignal, t, tag, UIElement } from '@std-ui-kit/core';
 import { interval } from 'rxjs'; // app dependency; std-ui does not bundle RxJS
 
 @tag('live-ticker')

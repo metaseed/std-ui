@@ -1,6 +1,6 @@
-// Light/dark theme for the demo shell. It is the `@std-ui/components` theme module (the demo dogfoods it), so the
+// Light/dark theme for the demo shell. It is the `@std-ui-kit/components` theme module (the demo dogfoods it), so the
 // components page and the shell share one `data-theme`: tokens in std-theme.css and in the component tokens both follow it.
-import { initTheme as initComponentsTheme, setTheme, theme } from '@std-ui/components/theme';
+import { initTheme as initComponentsTheme, setTheme, theme } from '@std-ui-kit/components/theme';
 
 export type ThemeMode = 'light' | 'dark';
 

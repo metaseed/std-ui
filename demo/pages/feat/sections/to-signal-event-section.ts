@@ -1,6 +1,6 @@
 // DOM events as signals: `fromEvent` emits the event itself; with `read` it holds `read(target)`, evaluated on subscribe and after each event.
-import { t, tag, UIElement } from '@std-ui/core';
-import { fromEvent, type ToSignal } from '@std-ui/ext';
+import { t, tag, UIElement } from '@std-ui-kit/core';
+import { fromEvent, type ToSignal } from '@std-ui-kit/ext';
 
 @tag('demo-feat-to-signal-event')
 export class DemoFeatToSignalEvent extends UIElement {

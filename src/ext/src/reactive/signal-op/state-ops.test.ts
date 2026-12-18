@@ -1,8 +1,8 @@
-import { state } from '@std-ui/core';
+import { state } from '@std-ui-kit/core';
 import { describe, expect, it } from 'vitest';
 import { latch } from './latch.js';
 import { pairwise, previous } from './previous.js';
-import { pipe } from '@std-ui/core';
+import { pipe } from '@std-ui-kit/core';
 import { sample } from './sample.js';
 import { scan } from './scan.js';
 

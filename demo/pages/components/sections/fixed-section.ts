@@ -1,9 +1,9 @@
 // Components that pin themselves to the viewport are added on demand here, so they do not cover the rest of the page.
-import { state, t, tag, UIElement } from '@std-ui/core';
-import '@std-ui/components/float-button';
-import '@std-ui/components/reading-progress';
-import '@std-ui/components/bottom-nav';
-import type { UiBottomNav } from '@std-ui/components/bottom-nav';
+import { state, t, tag, UIElement } from '@std-ui-kit/core';
+import '@std-ui-kit/components/float-button';
+import '@std-ui-kit/components/reading-progress';
+import '@std-ui-kit/components/bottom-nav';
+import type { UiBottomNav } from '@std-ui-kit/components/bottom-nav';
 
 @tag('demo-components-fixed-section')
 export class DemoComponentsFixedSection extends UIElement {

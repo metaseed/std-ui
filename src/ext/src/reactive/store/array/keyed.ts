@@ -1,6 +1,6 @@
 // The keyed side of `stateArray` (see `main.ts`): the key checks `set` / `push` / `splice` share, and `byKey`,
 // `upsert`, `upsertMany`, `removeKey`, `removeKeys` (the members of `KeyedStateArray`).
-import { computed, RowOpType, type Computed, type State } from '@std-ui/core';
+import { computed, RowOpType, type Computed, type State } from '@std-ui-kit/core';
 import { DEV } from '../../../dev/flag.js';
 import { assertNotNode, type ItemNode } from '../node.js';
 import type { ChangeLog } from './change-log.js';

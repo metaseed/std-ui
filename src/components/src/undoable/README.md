@@ -4,7 +4,7 @@
 when the countdown ends. Built on the [snackbar countdown](../snackbar/README.md).
 
 ```ts
-import { undoable } from '@std-ui/components/undoable';
+import { undoable } from '@std-ui-kit/components/undoable';
 
 undoable('Item deleted', {
 	seconds: 5,

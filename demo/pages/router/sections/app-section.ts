@@ -1,9 +1,9 @@
-import { createRef, css, ref, t, tag, UIElement } from '@std-ui/core';
-import { store } from '@std-ui/ext';
-import { createRouter, routeParam, searchParam } from '@std-ui/router';
-import '@std-ui/router'; // defines <std-router>, <std-route>, <std-outlet>
-import { createMemoryNavigation } from '@std-ui/router/testing';
-import type { RouteDef, Router, StdOutlet, StdRouter } from '@std-ui/router';
+import { createRef, css, ref, t, tag, UIElement } from '@std-ui-kit/core';
+import { store } from '@std-ui-kit/ext';
+import { createRouter, routeParam, searchParam } from '@std-ui-kit/router';
+import '@std-ui-kit/router'; // defines <std-router>, <std-route>, <std-outlet>
+import { createMemoryNavigation } from '@std-ui-kit/router/testing';
+import type { RouteDef, Router, StdOutlet, StdRouter } from '@std-ui-kit/router';
 
 // `router` is reactive, so templates re-render when <std-router> gets its .router assigned after connecting.
 const routerOf = (el: Element): Router => (el.closest('std-router') as StdRouter).router;

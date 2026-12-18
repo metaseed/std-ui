@@ -1,4 +1,4 @@
-import { state, type DepthAware, type SignalOptions, type State } from '@std-ui/core';
+import { state, type DepthAware, type SignalOptions, type State } from '@std-ui-kit/core';
 import { addWith, EQUALS, LEAF, markTreeNode, type Extendable } from './node.js';
 
 /**

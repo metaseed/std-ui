@@ -1,5 +1,5 @@
 // Body of the structure demo: each section wrapped in `<code-preview>`.
-import { t, tag, UIElement } from '@std-ui/core';
+import { t, tag, UIElement } from '@std-ui-kit/core';
 import '../../shared/code-preview.js';
 import ifElse from './sections/if-else-section.ts?raw';
 import list from './sections/list-section.ts?raw';

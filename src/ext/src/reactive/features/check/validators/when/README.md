@@ -3,7 +3,7 @@
 Runs validators only while a condition is true.
 
 ```ts
-import { when, required, minLength } from '@std-ui/ext';
+import { when, required, minLength } from '@std-ui-kit/ext';
 
 form.vat.check.validators.set([
 	required(),

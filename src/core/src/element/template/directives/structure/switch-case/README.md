@@ -4,7 +4,7 @@ Renders the case named by a value, like a `switch` with `case` and `default`. Sh
 function to pick) is in the [structure README](../README.md).
 
 ```ts
-import { t, switchCase } from '@std-ui/core';
+import { t, switchCase } from '@std-ui-kit/core';
 
 t`${switchCase(this.phase, {
   loading: () => t`<x-spinner></x-spinner>`,

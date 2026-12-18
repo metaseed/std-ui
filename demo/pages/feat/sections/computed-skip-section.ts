@@ -1,6 +1,6 @@
 // Computed early return: leaf -> mid (parity) -> parent (label) -> effect. When `mid` recomputes to the
 // same value, its version does not bump, so `parent` and the effect are skipped.
-import { computed, state, t, tag, UIElement } from '@std-ui/core';
+import { computed, state, t, tag, UIElement } from '@std-ui-kit/core';
 
 @tag('demo-feat-computed-skip')
 export class DemoFeatComputedSkip extends UIElement {

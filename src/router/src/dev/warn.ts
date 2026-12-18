@@ -7,6 +7,6 @@ export function warnNotFound(pathname: string): void {
 	if (!DEV || warned.has(pathname)) return;
 	warned.add(pathname);
 	console.warn(
-		`@std-ui/router: no route matches "${pathname}". Add a route for it, or a catch-all (path="*") to handle not-found.`,
+		`@std-ui-kit/router: no route matches "${pathname}". Add a route for it, or a catch-all (path="*") to handle not-found.`,
 	);
 }

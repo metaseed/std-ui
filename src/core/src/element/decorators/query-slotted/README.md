@@ -57,7 +57,7 @@ labels!: Text[];
 A `<x-tabs>` component reads its own `<x-tab>` children to build a tab bar, and shows the selected one. The tabs are plain children written by the parent; the component never needs to know how many there are.
 
 ```ts
-import { t, tag, UIElement, state, querySlotted, slot, slotted } from '@std-ui/core';
+import { t, tag, UIElement, state, querySlotted, slot, slotted } from '@std-ui-kit/core';
 
 @tag('x-tabs')
 @slotted()
@@ -110,7 +110,7 @@ The same code works with `static shadowRootOptions` set: drop `@slotted()`, repl
 With a shadow root the template uses native `<slot>` elements, and `@querySlotted` reads what the browser assigned to them. Here a card hides its header and footer when nothing was slotted, and reports how many items it received.
 
 ```ts
-import { t, tag, UIElement, state, querySlotted } from '@std-ui/core';
+import { t, tag, UIElement, state, querySlotted } from '@std-ui-kit/core';
 
 @tag('x-card')
 class XCard extends UIElement {

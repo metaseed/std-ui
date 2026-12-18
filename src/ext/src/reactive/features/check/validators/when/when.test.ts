@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
-import { state } from '@std-ui/core';
+import { state } from '@std-ui-kit/core';
 import { store } from '../../../../store/index.js';
 import { check } from '../../main.js';
 import { asyncValidator } from '../async/main.js';

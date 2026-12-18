@@ -1,8 +1,8 @@
 // Demonstrates: event extensions (`@input.debounce:300`, `@keyup.ctrl+enter.ctrl+y`).
-import { tag, t, UIElement } from '@std-ui/core';
-import { store } from '@std-ui/ext';
+import { tag, t, UIElement } from '@std-ui-kit/core';
+import { store } from '@std-ui-kit/ext';
 // Registers the `@event.modifier` binding and its extensions.
-import '@std-ui/ext';
+import '@std-ui-kit/ext';
 
 @tag('demo-event-extensions-section')
 export class DemoEventExtensionsSection extends UIElement {

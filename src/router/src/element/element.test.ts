@@ -3,7 +3,7 @@ import { createMemoryNavigation } from '../dev/index.js';
 import './index.js';
 import { routeParam, searchParam } from './param-decorators.js';
 import type { StdRouter } from './std-router.js';
-import { tag, UIElement } from '@std-ui/core';
+import { tag, UIElement } from '@std-ui-kit/core';
 
 @tag('rt-user-page')
 class UserPage extends UIElement {

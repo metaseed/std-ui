@@ -7,7 +7,7 @@ Broader API context: [`../signal/state.md`](../signal/state.md). Implementation:
 Writing to signals you also read: [`effect-cycles.md`](./effect-cycles.md). How it is implemented: [`design.md`](./design.md).
 
 ```ts
-import { effect, state } from '@std-ui/core';
+import { effect, state } from '@std-ui-kit/core';
 
 const count = state(0);
 

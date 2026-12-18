@@ -9,7 +9,7 @@ std-ui's `decorators/design.md`.
 | File | Owns |
 |---|---|
 | [`key.ts`](./key.ts) | `ContextKey<T>`, `createContextKey()` - the branded, identity-compared, type-carrying key both sides link through. |
-| [`metadata.ts`](./metadata.ts) | `ProvidedContextDef` / `ConsumedContextDef` and the `providedContexts` / `consumedContexts` registries (`ClassRegistry`, see `createClassRegistry` from `@std-ui/core`). |
+| [`metadata.ts`](./metadata.ts) | `ProvidedContextDef` / `ConsumedContextDef` and the `providedContexts` / `consumedContexts` registries (`ClassRegistry`, see `createClassRegistry` from `@std-ui-kit/core`). |
 | [`request-event.ts`](./request-event.ts) | `ContextRequestEvent`, `CONTEXT_REQUEST_EVENT` - the bubbling DOM event the two sides use to find each other. |
 | [`provide.decorator.ts`](./provide.decorator.ts) | `@provide(key)` - registers a provider def. |
 | [`consume.decorator.ts`](./consume.decorator.ts) | `@consume(key)` - registers a consumer def. |

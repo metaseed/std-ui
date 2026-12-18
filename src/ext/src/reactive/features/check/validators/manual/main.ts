@@ -1,4 +1,4 @@
-import { state } from '@std-ui/core';
+import { state } from '@std-ui-kit/core';
 import { deepEqual } from '../../../../store/node.js';
 import { flags } from '../../../../validation/flags.js';
 import type { Validator } from '../../interface.js';

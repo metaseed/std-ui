@@ -2,7 +2,7 @@ import { defineConfig } from 'vite';
 import { esbuildTs } from '../../scripts/esbuild-ts.ts';
 import { resolve } from 'node:path';
 
-// `@std-ui/core` is a peer: kept external (import map for ESM, `StdUI` global for IIFE).
+// `@std-ui-kit/core` is a peer: kept external (import map for ESM, `StdUI` global for IIFE).
 export default defineConfig({
 	plugins: [esbuildTs()],
 	build: {
@@ -17,8 +17,8 @@ export default defineConfig({
 			fileName: (format) => (format === 'es' ? 'std-ui-router.min.js' : 'std-ui-router.iife.min.js'),
 		},
 		rollupOptions: {
-			external: ['@std-ui/core'],
-			output: { globals: { '@std-ui/core': 'StdUI' } },
+			external: ['@std-ui-kit/core'],
+			output: { globals: { '@std-ui-kit/core': 'StdUI' } },
 		},
 	},
 });

@@ -1,7 +1,7 @@
-// Theme: `setTheme` / `theme` / `themeChoice` from `@std-ui/components/theme`, and the design tokens they switch.
+// Theme: `setTheme` / `theme` / `themeChoice` from `@std-ui-kit/components/theme`, and the design tokens they switch.
 // Every colour is a `light-dark()` pair, so flipping `data-theme` on <html> restyles everything at once.
-import { t, tag, UIElement } from '@std-ui/core';
-import { setTheme, theme, themeChoice, toggleTheme } from '@std-ui/components/theme';
+import { t, tag, UIElement } from '@std-ui-kit/core';
+import { setTheme, theme, themeChoice, toggleTheme } from '@std-ui-kit/components/theme';
 
 const SWATCHES = ['primary', 'accent', 'surface', 'surface-2', 'on-surface', 'on-surface-muted', 'outline', 'divider', 'error', 'warning'];
 

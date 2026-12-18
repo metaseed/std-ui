@@ -1,7 +1,7 @@
 // `virtualize` inside a real <table>: put it in the <tbody> and it renders <tr><td colspan> spacers itself, with the
 // column count read from the header row. No itemSize, so the wrapped notes are measured.
-import { css, t, tag, UIElement } from '@std-ui/core';
-import { store, virtualize, virtualizer } from '@std-ui/ext';
+import { css, t, tag, UIElement } from '@std-ui-kit/core';
+import { store, virtualize, virtualizer } from '@std-ui-kit/ext';
 import { virtualizeListStyles } from '../../../shared/virtualize-list-styles.js';
 
 @tag('demo-virtualize-table')

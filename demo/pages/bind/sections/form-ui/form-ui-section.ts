@@ -3,9 +3,9 @@
 //   - `flag()` reads the resolved value, `flag.own` writes this node's own flag
 //   - readonly / disabled: set when the node or any ancestor is; touched(): when the node or any descendant is
 //   - mark a whole subtree with `touchAll()`
-import { bind, css, t, tag, UIElement } from '@std-ui/core';
-import { store } from '@std-ui/ext';
-import { check, flags, formBind, formUi } from '@std-ui/ext';
+import { bind, css, t, tag, UIElement } from '@std-ui-kit/core';
+import { store } from '@std-ui-kit/ext';
+import { check, flags, formBind, formUi } from '@std-ui-kit/ext';
 
 const form = store({
 	account: { email: 'ada@example.com', name: 'Ada' },

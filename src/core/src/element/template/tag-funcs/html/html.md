@@ -101,9 +101,9 @@ Unknown modifiers have no effect; in dev builds a one-time `console.warn` names 
 the modifier. Modifiers on a binding kind that takes none (`?hidden.foo`, `.value.bar`, plain
 attributes) are ignored the same way.
 
-### `class.` and `style.` entries (`@std-ui/ext`)
+### `class.` and `style.` entries (`@std-ui-kit/ext`)
 
-These two bindings come from `@std-ui/ext`: `import '@std-ui/ext'` registers them (before the templates that use them are first built).
+These two bindings come from `@std-ui-kit/ext`: `import '@std-ui-kit/ext'` registers them (before the templates that use them are first built).
 
 `class.name=${bool}` toggles a single class and `style.prop=${value}` sets a single style
 property, without touching the rest of `class`/`style`.

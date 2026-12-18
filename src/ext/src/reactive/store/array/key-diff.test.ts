@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { RowOpType, type RowOp } from '@std-ui/core';
+import { RowOpType, type RowOp } from '@std-ui-kit/core';
 import { diffByKey } from './key-diff.js';
 
 interface Row { id: number; v?: string }

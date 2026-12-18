@@ -1,7 +1,7 @@
 # `changes` — dirty tracking and `reset()`
 
 Change tracking for stores, next to `check` and `formUi`. A plain `store()` has none;
-`store(...).with(changes)` (`import { changes } from '@std-ui/ext'`) adds `node.changes` to every node.
+`store(...).with(changes)` (`import { changes } from '@std-ui-kit/ext'`) adds `node.changes` to every node.
 It is not part of the data: a deep read never contains it.
 
 `changes(node)` needs a **writable** signal (`WritableSignal`: has `get()` and `set()`): a store node or a
@@ -16,7 +16,7 @@ back. A plain signal gets `node.changes` for itself only (no descendants).
 
 ```ts
 import { store } from '../../index.js';
-import { changes } from '@std-ui/ext';
+import { changes } from '@std-ui-kit/ext';
 
 const form = store({ user: { name: 'a' }, tags: ['x'] }).with(changes);
 form.user.name.set('b');

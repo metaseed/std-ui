@@ -1,11 +1,11 @@
-# `@std-ui/ext` custom attributes
+# `@std-ui-kit/ext` custom attributes
 
-Extra template bindings built only on `@std-ui/core`'s public custom-attribute API
-(`registerCustomAttribute`). Importing `@std-ui/ext` registers all of them.
+Extra template bindings built only on `@std-ui-kit/core`'s public custom-attribute API
+(`registerCustomAttribute`). Importing `@std-ui-kit/ext` registers all of them.
 
 ```ts
-import '@std-ui/ext';
-import { t } from '@std-ui/core';
+import '@std-ui-kit/ext';
+import { t } from '@std-ui-kit/core';
 
 t`<button
   class.active=${isActive}

@@ -9,7 +9,7 @@
 
 import { DEV } from '../../../dev/flag.js';
 import { warnOnce } from '../../../element/template/custom-attributes/event/event-modifiers.js';
-import { computed, markSignal, state, type Computed, type DepthAware, type DepthOptions, type State } from '@std-ui/core';
+import { computed, markSignal, state, type Computed, type DepthAware, type DepthOptions, type State } from '@std-ui-kit/core';
 import {
 	addWith,
 	assertAcyclic,

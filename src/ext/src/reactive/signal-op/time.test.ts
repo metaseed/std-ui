@@ -1,8 +1,8 @@
-import { state } from '@std-ui/core';
+import { state } from '@std-ui-kit/core';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { debounced } from './debounced.js';
 import { delayed } from './delayed.js';
-import { pipe } from '@std-ui/core';
+import { pipe } from '@std-ui-kit/core';
 import { throttled } from './throttled.js';
 
 // Effect re-runs are microtask-batched; fake timers leave microtasks alone.

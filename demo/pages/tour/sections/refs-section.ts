@@ -1,6 +1,6 @@
 // Demonstrates: `createRef` (one element) and `createRefs` (every row of a `map`, in document order).
-import { computed, createRef, createRefs, map, ref, t, tag, UIElement } from '@std-ui/core';
-import { store } from '@std-ui/ext';
+import { computed, createRef, createRefs, map, ref, t, tag, UIElement } from '@std-ui-kit/core';
+import { store } from '@std-ui-kit/ext';
 
 type Chore = { id: string; label: string };
 

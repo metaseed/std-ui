@@ -1,4 +1,4 @@
-import type { UIElement } from '@std-ui/core';
+import type { UIElement } from '@std-ui-kit/core';
 import { assertPlainField } from './assert-plain-field.js';
 import { queryElements, type QueryOptions } from './query-functions.js';
 

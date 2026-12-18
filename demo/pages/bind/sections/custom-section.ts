@@ -1,6 +1,6 @@
 // Custom element property + default `level-change` event.
-import { bind, t, tag, UIElement } from '@std-ui/core';
-import { store } from '@std-ui/ext';
+import { bind, t, tag, UIElement } from '@std-ui-kit/core';
+import { store } from '@std-ui-kit/ext';
 import './knob-control.js';
 import './signal-knob-control.js';
 

@@ -7,7 +7,7 @@
 //   setTheme('dark');            // 'light' | 'dark' | 'system' (follow the OS), saved for the next visit
 //   theme.get();                 // 'light' | 'dark', what is applied right now (reactive)
 //   themeChoice.get();           // 'light' | 'dark' | 'system', what the user picked (reactive)
-import { computed, effect, state } from '@std-ui/core';
+import { computed, effect, state } from '@std-ui-kit/core';
 import { isDark } from '../media/media.js';
 
 export type ThemeChoice = 'system' | 'light' | 'dark';

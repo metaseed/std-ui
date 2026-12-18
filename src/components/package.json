@@ -1,5 +1,5 @@
 {
-	"name": "@std-ui/components",
+	"name": "@std-ui-kit/components",
 	"version": "0.1.0",
 	"description": "Themeable UI components for std-ui: dialogs, snackbar, tabs, splitter, inputs, buttons, design tokens and light/dark theme switching.",
 	"type": "module",
@@ -37,8 +37,8 @@
 		"typecheck": "tsc --noEmit -p ../../tsconfig.json"
 	},
 	"peerDependencies": {
-		"@std-ui/core": "^0.1.0",
-		"@std-ui/ext": "^0.1.0"
+		"@std-ui-kit/core": "^0.1.0",
+		"@std-ui-kit/ext": "^0.1.0"
 	},
 	"devDependencies": {
 		"typescript": "^7.0.2",

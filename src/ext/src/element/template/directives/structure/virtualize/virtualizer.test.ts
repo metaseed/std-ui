@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { computed, map, ref, render, state, t } from '@std-ui/core';
+import { computed, map, ref, render, state, t } from '@std-ui-kit/core';
 import { store } from '../../../../../reactive/store/index.js';
 import { virtualizer } from './virtualizer.js';
 import { slice } from './slice.js';

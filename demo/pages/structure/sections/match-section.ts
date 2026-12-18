@@ -1,6 +1,6 @@
 // match picks the first predicate that is true. Moving the score inside one range keeps the same branch, so the
 // branch function does not run again.
-import { match, state, t, tag, UIElement } from '@std-ui/core';
+import { match, state, t, tag, UIElement } from '@std-ui-kit/core';
 
 @tag('demo-structure-match')
 export class DemoStructureMatch extends UIElement {

@@ -1,7 +1,7 @@
 // `snackbar()` messages, and the countdown pattern (nothing happens until the counter ends; the cross cancels).
-import { state, t, tag, UIElement } from '@std-ui/core';
-import { snackbar } from '@std-ui/components/snackbar';
-import { undoable } from '@std-ui/components/undoable';
+import { state, t, tag, UIElement } from '@std-ui-kit/core';
+import { snackbar } from '@std-ui-kit/components/snackbar';
+import { undoable } from '@std-ui-kit/components/undoable';
 
 @tag('demo-components-snackbar-section')
 export class DemoComponentsSnackbarSection extends UIElement {

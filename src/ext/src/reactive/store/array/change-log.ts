@@ -1,4 +1,4 @@
-import { RowOpType, type RowChangeReader, type RowOp } from '@std-ui/core';
+import { RowOpType, type RowChangeReader, type RowOp } from '@std-ui-kit/core';
 
 const MIN_LIMIT = 32;
 

@@ -3,7 +3,7 @@
 A CSS media query as a signal.
 
 ```ts
-import { mediaQuery, isHandset, isDark } from '@std-ui/components/media';
+import { mediaQuery, isHandset, isDark } from '@std-ui-kit/components/media';
 
 const wide = mediaQuery('(min-width: 1024px)');
 t`${wide.get() ? t`<side-menu></side-menu>` : null}`;

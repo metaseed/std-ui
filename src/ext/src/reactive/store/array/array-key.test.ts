@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { map, render, state, t } from '@std-ui/core';
+import { map, render, state, t } from '@std-ui-kit/core';
 import { flushEffects as whenFlushed } from '../../../../../core/src/reactive/effect/test-helpers.js';
 import type { ItemNode as ItemNodeLike } from '../node.js';
 import { stateArray } from './main.js';

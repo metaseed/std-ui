@@ -1,4 +1,4 @@
-import { computed, state, subtle, type SignalOptions } from '@std-ui/core';
+import { computed, state, subtle, type SignalOptions } from '@std-ui-kit/core';
 import { createSourceCheck } from './status.js';
 import { toSignalParams } from './to-signal-params.js';
 import { toSubscribable } from './subscribable.js';

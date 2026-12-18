@@ -8,7 +8,7 @@
 //   - pending: `check.pending.own` (async validators) → `:state(pending)` / `[data-pending]` and `aria-busy`
 //   - effective readonly / disabled → the element (property, attribute and aria)
 
-import { bind, createBind, effect, type BindPlugin, type BindPluginContext } from '@std-ui/core';
+import { bind, createBind, effect, type BindPlugin, type BindPluginContext } from '@std-ui-kit/core';
 import { setFlag } from '../../../form/flags.js';
 import type { FormUi } from '../../../../reactive/features/form-ui/index.js';
 import { flags, type ValidationError } from '../../../../reactive/features/check/index.js';

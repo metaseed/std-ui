@@ -8,7 +8,7 @@ Built-in **property directive** for `.name=${bind(...)}` bindings. Combines:
 Roughly “Angular two-way on one property,” with `live`-style behavior on the down direction only.
 
 ```ts
-import { t, bind, store, tag, UIElement } from '@std-ui/core';
+import { t, bind, store, tag, UIElement } from '@std-ui-kit/core';
 
 @tag('search-field')
 class SearchField extends UIElement {
@@ -30,7 +30,7 @@ Design notes: [`design.md`](./design.md).
 Fields are writable stores — pass the field itself to `bind()`, not a read (`this.email.get()`). Display and logic still use `()` / `.set()` everywhere else. There is no `@store()` decorator; declare plain fields with `store(...)`.
 
 ```ts
-import { t, bind, store, tag, UIElement } from '@std-ui/core';
+import { t, bind, store, tag, UIElement } from '@std-ui-kit/core';
 
 @tag('signup-field')
 class SignupField extends UIElement {
@@ -144,7 +144,7 @@ Do **not** bind `@input` / `@change` on the same property when using `bind()` �
 
 ## Validation, touched, readonly, disabled: `formBind()`
 
-`bind()` is a pure value binding. For forms use `formBind()` from `@std-ui/ext`: the same API, plus
+`bind()` is a pure value binding. For forms use `formBind()` from `@std-ui-kit/ext`: the same API, plus
 - the state's `check` errors → the element's constraint validation (`setCustomValidity` / `setErrors`);
 - `focusout` / `invalid` → `formUi.touched`, shown as `:state(touched)` / `[touched]`;
 - the state's effective `formUi.readonly` / `disabled` → `readOnly` / `disabled` and `aria-*`.

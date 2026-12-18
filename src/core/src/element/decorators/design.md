@@ -75,7 +75,7 @@ not done: it would reach native classes such as `HTMLElement`.
 | `@consume(key)` | records `{ key, contextKey }` | nothing until connect, when the property is defined |
 Decorated fields are plain (no `accessor`). A field with no initializer (`!:`) needs
 `useDefineForClassFields: true` so the toolchain doesn't erase the field and its decorator - this
-applies to `@consume` (and the `@query*` decorators of `@std-ui/ext`), not to `@attribute` / `@provide` (their fields always have an
+applies to `@consume` (and the `@query*` decorators of `@std-ui-kit/ext`), not to `@attribute` / `@provide` (their fields always have an
 initializer).
 
 ## Lifecycle summary

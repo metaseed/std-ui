@@ -1,4 +1,4 @@
-import { css, t, tag, UIElement } from '@std-ui/core';
+import { css, t, tag, UIElement } from '@std-ui-kit/core';
 import { SIZE_DATA } from '../data.js';
 import '../treemap-map.js';
 

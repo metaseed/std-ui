@@ -6,8 +6,8 @@
 //
 //   const ok = await confirm('Delete it?', { variant: 'danger' });
 //   const sheet = panel(node, 'Tags', 'end');   await sheet.closed;
-import { render, t, tag, UIElement, type Rendered, type TemplateResult } from '@std-ui/core';
-import { query } from '@std-ui/ext';
+import { render, t, tag, UIElement, type Rendered, type TemplateResult } from '@std-ui-kit/core';
+import { query } from '@std-ui-kit/ext';
 import '../icon-button/icon-button.js';
 import { registerOverlayHost } from '../overlay-host/overlay-host.js';
 import { lockPageScroll, unlockPageScroll } from '../overlay-host/scroll-lock.js';

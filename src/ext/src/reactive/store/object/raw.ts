@@ -1,7 +1,7 @@
 // An object whose members are bare values, built by `store(record, { depth: 0, structure: true })`: no node per
 // member, so `obj.key` is the value itself and any edit notifies the object.
 
-import { computed, markSignal, state, type DepthAware, type DepthOptions, type State } from '@std-ui/core';
+import { computed, markSignal, state, type DepthAware, type DepthOptions, type State } from '@std-ui-kit/core';
 import { addWith, assertNotNode, depthRead, markTreeNode, RAW, type Extendable } from '../node.js';
 import { RAW_OBJECT_API as OBJECT_API } from './main.js';
 

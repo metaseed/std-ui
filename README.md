@@ -41,7 +41,7 @@ The core is small on purpose, and almost everything else is an add-on built on t
 - **Class registries** (`createClassRegistry`) and **metadata** (`ownMetadata`): build your own decorators.
 - **Store extensions** (`extendTree`, `.with(...)`): add features such as change tracking to every node in a store.
 
-`@std-ui/ext` is the proof. Context, change tracking and forms are built only on these public APIs, and `@std-ui/core` has no knowledge of them. You can write yours the same way.
+`@std-ui-kit/ext` is the proof. Context, change tracking and forms are built only on these public APIs, and `@std-ui-kit/core` has no knowledge of them. You can write yours the same way.
 
 ## Why std-ui?
 
@@ -51,13 +51,13 @@ The core is small on purpose, and almost everything else is an add-on built on t
 - **Reactive stores.** Wrap plain objects and arrays in `store(...)` to get deeply reactive, typed stores.
 - **Type-safe by design.** Fields are the store itself (`Store<number>`), so there are no decorator type lies and IntelliSense just works.
 - **Fully extensible.** Hooks, registries and tree extensions let you add your own features.
-- **Opt-in extras.** Context, change tracking and forms live in `@std-ui/ext`. The core knows nothing about them, so you pay only for what you import.
+- **Opt-in extras.** Context, change tracking and forms live in `@std-ui-kit/ext`. The core knows nothing about them, so you pay only for what you import.
 
 ## A taste
 
 ```ts
-import { UIElement, tag, attribute, store, t, css } from '@std-ui/core';
-import { provide, consume, createContextKey } from '@std-ui/ext';
+import { UIElement, tag, attribute, store, t, css } from '@std-ui-kit/core';
+import { provide, consume, createContextKey } from '@std-ui-kit/ext';
 
 interface Theme { mode: 'light' | 'dark'; }
 const ThemeKey = createContextKey<Theme>('theme');
@@ -106,8 +106,8 @@ defineElement('counter-button', defineAttributes(CounterButton, { count: { type:
 A form-associated element in a few lines: validation feeds the native constraint API (`checkValidity()`, `:invalid`, blocking form submit).
 
 ```ts
-import { tag, store, t } from '@std-ui/core';
-import { FormElement, check, required, minLength, asyncValidator, flags } from '@std-ui/ext';
+import { tag, store, t } from '@std-ui-kit/core';
+import { FormElement, check, required, minLength, asyncValidator, flags } from '@std-ui-kit/ext';
 
 @tag('name-input')
 class NameInput extends FormElement {
@@ -146,8 +146,8 @@ Validators are plain functions, so writing your own is one line. Built-ins use t
 ## Track changes in one line
 
 ```ts
-import { store, effect } from '@std-ui/core';
-import { changes } from '@std-ui/ext';
+import { store, effect } from '@std-ui-kit/core';
+import { changes } from '@std-ui-kit/ext';
 
 const form = store({ name: '', tags: [] as string[] }).with(changes);
 
@@ -166,8 +166,8 @@ Every node in the tree, including members added later, gets `dirty`, `initial` a
 
 | Package | What you get |
 |---|---|
-| [`@std-ui/core`](./core/README.md) | Signals, reactive stores, HTML/CSS templates, `classMap` / `styleMap` directives, `UIElement`, `@attribute`, `defineElement` |
-| [`@std-ui/ext`](./ext/README.md) | Context (`@provide` / `@consume`), change tracking, form helpers, built only on std-ui's public extension points |
+| [`@std-ui-kit/core`](./core/README.md) | Signals, reactive stores, HTML/CSS templates, `classMap` / `styleMap` directives, `UIElement`, `@attribute`, `defineElement` |
+| [`@std-ui-kit/ext`](./ext/README.md) | Context (`@provide` / `@consume`), change tracking, form helpers, built only on std-ui's public extension points |
 
 ## Bundle size
 

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { Signal } from 'signal-polyfill';
-import { computed, state } from '@std-ui/core';
+import { computed, state } from '@std-ui-kit/core';
 import { check, flags } from './index.js';
 
 // `check` on plain signals (`state()`, `computed()`, a raw `Signal.State`), not store nodes.

@@ -7,7 +7,7 @@ export default defineConfig({
 	oxc: false,
 	plugins: [esbuildTs()],
 	resolve: {
-		alias: { '@std-ui/core': fileURLToPath(new URL('./src/core/src/index.ts', import.meta.url)) },
+		alias: { '@std-ui-kit/core': fileURLToPath(new URL('./src/core/src/index.ts', import.meta.url)) },
 	},
 	test: {
 		environment: 'jsdom',

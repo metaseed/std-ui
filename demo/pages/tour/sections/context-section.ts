@@ -1,8 +1,8 @@
 // Demonstrates: `createContextKey`, `@provide(key)` / `@consume(key)` (read) —
 // a descendant reads an ancestor's reactive value with no prop-drilling.
-import { tag, t, UIElement } from '@std-ui/core';
-import { store } from '@std-ui/ext';
-import { consume, provide, createContextKey } from '@std-ui/ext';
+import { tag, t, UIElement } from '@std-ui-kit/core';
+import { store } from '@std-ui-kit/ext';
+import { consume, provide, createContextKey } from '@std-ui-kit/ext';
 
 interface Theme { mode: 'light' | 'dark'; }
 const ThemeKey = createContextKey<Theme>('demo-theme');

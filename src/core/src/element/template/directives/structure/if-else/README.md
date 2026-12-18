@@ -4,7 +4,7 @@ Renders one of two branches by truthiness. Shared behaviour (signals, cache, whi
 [structure README](../README.md).
 
 ```ts
-import { t, ifElse } from '@std-ui/core';
+import { t, ifElse } from '@std-ui-kit/core';
 
 t`${ifElse(this.loggedIn, () => t`<x-home></x-home>`, () => t`<x-login></x-login>`)}`;
 

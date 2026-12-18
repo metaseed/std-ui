@@ -1,6 +1,6 @@
 // Shadow-DOM slots: native `<slot>` + `@querySlotted` (delegates to `slot.assignedNodes()`).
-import { t, tag, UIElement, querySlotted } from '@std-ui/core';
-import { store } from '@std-ui/ext';
+import { t, tag, UIElement, querySlotted } from '@std-ui-kit/core';
+import { store } from '@std-ui-kit/ext';
 
 @tag('demo-shadow-card')
 export class DemoShadowCard extends UIElement {

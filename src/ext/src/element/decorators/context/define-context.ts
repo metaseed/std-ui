@@ -7,7 +7,7 @@
 // defineContext(Child, { consume: { theme: ThemeKey } });
 // ``
 
-import { addClassHooks, ownMetadata, type SignalLike, type WritableSignal } from '@std-ui/core';
+import { addClassHooks, ownMetadata, type SignalLike, type WritableSignal } from '@std-ui-kit/core';
 import type { ContextKey } from './key.js';
 import { consumedContexts, providedContexts } from './metadata.js';
 import { consumeHooks } from './wire-consume.js';

@@ -1,4 +1,4 @@
-/* Std theme: the demo's `--std-sys-color-*` roles are aliases of the @std-ui/components tokens (`--ui-*`), so the shell,
+/* Std theme: the demo's `--std-sys-color-*` roles are aliases of the @std-ui-kit/components tokens (`--ui-*`), so the shell,
    the demo pages and the components share one palette and one light/dark switch (`data-theme` on <html>, see app/theme.ts).
    Add colours here only as aliases; change the palette itself by overriding `--ui-*` tokens. */
 :root {

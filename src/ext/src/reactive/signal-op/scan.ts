@@ -1,4 +1,4 @@
-import type { SignalLike } from '@std-ui/core';
+import type { SignalLike } from '@std-ui-kit/core';
 import { fromSignal, toDefinedSignal, type Op, type OpOptions } from './from-signal.js';
 
 /**

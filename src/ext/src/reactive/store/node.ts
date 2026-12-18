@@ -9,14 +9,14 @@ import {
 	type DepthAware,
 	type DepthOptions,
 	type PipeFrom,
-} from '@std-ui/core';
+} from '@std-ui-kit/core';
 import { DEV } from '../../dev/flag.js';
 
 /**
  * Tracked plain-value read of any signal: a tree node gets `get(options)`, a plain core / standard signal
  * (`state()`, `computed()`, `toSignal()`) only its `get()`. Default options: every level.
  */
-export { readSignal as readValue } from '@std-ui/core';
+export { readSignal as readValue } from '@std-ui-kit/core';
 
 const STRUCTURE: Readonly<DepthOptions> = Object.freeze({ structure: true });
 

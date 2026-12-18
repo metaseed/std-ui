@@ -3,7 +3,7 @@
 Built-in **custom attribute** (sigil `@`, wildcard name) that attaches an event listener to an element.
 
 ```ts
-import { t, withEventOptions } from '@std-ui/core';
+import { t, withEventOptions } from '@std-ui-kit/core';
 
 t`<button @click=${onClick}>Save</button>`;
 t`<button @click=${onceClick}>Once</button>`; // const onceClick = withEventOptions(onClick, { once: true })
@@ -34,7 +34,7 @@ t`<button @click=${this.onClick}>Once</button>`;
 ## Modifiers
 
 The core part does not interpret modifiers (`@click.prevent`, `.once`, ...); they warn in DEV.
-`@std-ui/ext` replaces this binding with one that handles them, using the protected hooks:
+`@std-ui-kit/ext` replaces this binding with one that handles them, using the protected hooks:
 
 - `resolveOptions(own)` — merge the handler's own `options` with part-level options.
 - `shouldHandle(event, listener)` — run side effects before the handler; return `false` to skip it.

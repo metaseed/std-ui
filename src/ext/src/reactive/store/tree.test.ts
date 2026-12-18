@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { effect } from '@std-ui/core';
+import { effect } from '@std-ui-kit/core';
 import { store } from './main.js';
 
 interface State {

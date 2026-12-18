@@ -5,7 +5,7 @@
 // the hook defines a getter on the instance that reads the router's signals, so effects and
 // templates that read the field re-run when the URL changes.
 
-import { addClassHooks, createClassRegistry, type UIElementHooks } from '@std-ui/core';
+import { addClassHooks, createClassRegistry, type UIElementHooks } from '@std-ui-kit/core';
 import { findSignalBackedRouter } from './dom.js';
 
 interface ParamFieldDef {

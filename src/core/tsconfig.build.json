@@ -1,4 +1,4 @@
-// Standalone build config for publishing `@std-ui/core` as its own package, separate from the
+// Standalone build config for publishing `@std-ui-kit/core` as its own package, separate from the
 // app-wide `tsconfig.json` (which uses `moduleResolution: "bundler"` for Vite/Vitest).
 // This config targets plain Node/ESM consumers: `module`/`moduleResolution: "NodeNext"`
 // requires the explicit `.js` extensions already used throughout `src/`'s imports,

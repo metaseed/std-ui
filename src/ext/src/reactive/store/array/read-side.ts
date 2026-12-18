@@ -1,5 +1,5 @@
 // The read side shared by stateArray and every array derived from one (ilter, 	oSorted, map).
-import { computed, markSignal, ROWS, type Computed } from '@std-ui/core';
+import { computed, markSignal, ROWS, type Computed } from '@std-ui-kit/core';
 import { depthRead, markTreeNode, readValue } from '../node.js';
 import type { ReadNode, ReadonlyStateArray } from './types.js';
 /** The node list a read side follows: a `State` (edited in place) for a `stateArray`, a `Computed` for a derived one. */

@@ -18,7 +18,7 @@ optimization the user turns on.
 - **With the plugin:** the compiler rewrites templates it can handle. Anything it can't handle is left
   as plain `t\`\``, and the runtime builds it as before. Compiled and uncompiled templates can be mixed
   freely in one app, even in one file.
-- **Core stays independent of the compiler.** `@std-ui/core` must not import `@std-ui/compiler`. The only
+- **Core stays independent of the compiler.** `@std-ui-kit/core` must not import `@std-ui-kit/compiler`. The only
   core change is a small, tree-shakeable entry that accepts a prebuilt template. Core must work and its
   tests must pass when that entry is never used.
 - **Same semantics either way.** Compiled output must behave identically to the runtime build. The
@@ -34,7 +34,7 @@ Add the plugin to the build config. Omit it and nothing changes.
 
 ```ts
 // vite.config.ts
-import { stdUiCompiler } from '@std-ui/compiler/vite';
+import { stdUiCompiler } from '@std-ui-kit/compiler/vite';
 
 export default defineConfig({
 	plugins: [esbuildTs(), stdUiCompiler({ exclude: ['**/legacy/**'] })],
@@ -50,7 +50,7 @@ export default defineConfig({
 ### Dynamic templates stay supported
 
 Enabling the compiler never removes the runtime builder. Compiling is an optimization, not a restriction.
-Some templates can't be compiled statically: a tag that isn't a plain `t`/`svg`/`math` from `@std-ui/core`,
+Some templates can't be compiled statically: a tag that isn't a plain `t`/`svg`/`math` from `@std-ui-kit/core`,
 a third-party library that ships `t\`\``, or a `strings` array built at runtime.
 
 | Option | Default | Behaviour |
@@ -105,7 +105,7 @@ Template ──cloneNode──► TreeWalker (nodeIndex -> Node) ──createPar
 | 5 | Dynamic templates when compiling | Decided: still supported by default. `strict` and `runtimeBuilder: false` are opt-in (see "Dynamic templates stay supported"). |
 | 6 | Build dependencies | Decided: `parse5` (normal) and `lightningcss` (optional peer), compiler package only (see "Build dependencies"). |
 | 7 | Prebuilt template cache key | Recommended, not yet confirmed: keep the compiled `strings` identity as the key, so `getTemplate` and `render()` need no change. |
-| 8 | Do `@std-ui/ext` and `@std-ui/router` ship precompiled? | Recommended, not yet confirmed: no, not in Phase 1. Published output would depend on the prebuilt format, which needs a version first. Decide once the format is stable. |
+| 8 | Do `@std-ui-kit/ext` and `@std-ui-kit/router` ship precompiled? | Recommended, not yet confirmed: no, not in Phase 1. Published output would depend on the prebuilt format, which needs a version first. Decide once the format is stable. |
 | 9 | Package location | Recommended, not yet confirmed: `src/compiler` as a fourth workspace next to `core`, `ext` and `router`. |
 | 10 | Phase 2 gating | Recommended, not yet confirmed: start Phase 2 only after benchmarking Phase 1. |
 | 11 | Phase 2b scope | Recommended, not yet confirmed: first version does static folding and minify. Defer `extractCss`. |
@@ -114,7 +114,7 @@ Rows 1, 3 and 7-11 are recommendations awaiting confirmation. Nothing is impleme
 
 ## Build dependencies (decided)
 
-Both belong to `@std-ui/compiler` only, never to `@std-ui/core`. They run at build time and never reach
+Both belong to `@std-ui-kit/compiler` only, never to `@std-ui-kit/core`. They run at build time and never reach
 shipped JavaScript. Users who don't add the plugin install neither.
 
 | Package | Used for | How it is declared |
@@ -128,8 +128,8 @@ dependency for tests and uses `parse5` internally.
 
 ## Phase 1: precompiled templates (no behaviour change)
 
-- New package `@std-ui/compiler` (`src/compiler`) with a pure `compile(source, id) -> { code, map }`.
-- Detect `t` / `svg` / `math` tagged templates imported from `@std-ui/core`, including aliases. A dynamic
+- New package `@std-ui-kit/compiler` (`src/compiler`) with a pure `compile(source, id) -> { code, map }`.
+- Detect `t` / `svg` / `math` tagged templates imported from `@std-ui-kit/core`, including aliases. A dynamic
   or unresolvable tag is left untouched.
 - Reuse the scanner. `markup-scanner.ts` and `raw-text.ts` are pure string logic. Make them importable
   from Node, and make `parseBinding` / `describeBinding` in `factory.ts` callable without touching
@@ -224,7 +224,7 @@ What to do instead:
 - Vite plugin with source maps, HMR (template edits re-render without a full reload), and build-time
   diagnostics. Reuse the `usageError` messages as build errors with file and line.
 - Keep DEV warnings such as `warnOnUndefinedElements` in the runtime, or move them to a lint where possible.
-- Dogfood in `demo/vite.config.ts` first, then the `build:bundle` and `build:release` configs of `@std-ui/core`.
+- Dogfood in `demo/vite.config.ts` first, then the `build:bundle` and `build:release` configs of `@std-ui-kit/core`.
 
 ## SSR (future, out of scope)
 
@@ -259,7 +259,7 @@ Constraints to keep SSR possible:
 - **Dynamic templates:** non-literal `strings` can't be compiled, so the runtime fallback stays supported.
 - **Extensibility:** `CustomAttribute` and `Directive` are runtime extension points. Only built-ins are
   specialized, everything else goes through the runtime path.
-- **Package layout:** compiled output must import from public entry points (`@std-ui/core`, `@std-ui/ext`),
+- **Package layout:** compiled output must import from public entry points (`@std-ui-kit/core`, `@std-ui-kit/ext`),
   not internal paths.
 
 ## Next step

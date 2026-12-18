@@ -6,7 +6,7 @@
 // The initial value of each node is its value when `changes()` is applied (for a member added
 // later: its value when it is created), so apply it before editing the state.
 
-import { computed, peekSignal, state, type WritableSignal } from '@std-ui/core';
+import { computed, peekSignal, state, type WritableSignal } from '@std-ui-kit/core';
 import { childEntries, deepEqual, EQUALS, extendTree, readValue, type ItemNode } from '../../store/node.js';
 import type { ChangeTracking, WithChanges } from './interface.js';
 

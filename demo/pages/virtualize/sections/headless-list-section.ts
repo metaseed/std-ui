@@ -1,6 +1,6 @@
 // Headless virtualizer + map: variable-height rows, your own spacers, rows that update on their own.
-import { computed, map, ref, t, tag, UIElement } from '@std-ui/core';
-import { measure, store, virtualizer } from '@std-ui/ext';
+import { computed, map, ref, t, tag, UIElement } from '@std-ui-kit/core';
+import { measure, store, virtualizer } from '@std-ui-kit/ext';
 import { virtualizeListStyles } from '../../../shared/virtualize-list-styles.js';
 
 const heightOf = (id: number) => 32 + (id % 4) * 16;

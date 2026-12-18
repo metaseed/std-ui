@@ -14,7 +14,7 @@ describe('ref directive', () => {
 		render(t`<input ${ref(input)} id="a">`, host);
 		expect(input.get()).toBe(host.querySelector('input'));
 		expect(host.querySelector('input')!.id).toBe('a');
-		expect(host.querySelector('input')!.getAttributeNames().some(n => n.startsWith('@std-ui/core'))).toBe(false);
+		expect(host.querySelector('input')!.getAttributeNames().some(n => n.startsWith('@std-ui-kit/core'))).toBe(false);
 	});
 
 	it('calls a callback with the element, then undefined on teardown', () => {

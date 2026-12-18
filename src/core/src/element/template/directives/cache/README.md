@@ -4,7 +4,7 @@ Keeps the DOM of templates that are switched out,
 Bind it in a child position:
 
 ```ts
-import { t, cache } from '@std-ui/core';
+import { t, cache } from '@std-ui-kit/core';
 
 t`${cache(loggedIn ? t`<x-home></x-home>` : t`<x-login></x-login>`)}`;
 ```

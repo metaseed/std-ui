@@ -1,4 +1,4 @@
-import { css } from '@std-ui/core';
+import { css } from '@std-ui-kit/core';
 
 // View-transition pseudo-elements hang off `:root`, outside any element scope, so these rules must live on
 // `document`. Adopted while the element is connected (see `connect`/`disconnect`).

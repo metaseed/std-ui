@@ -3,7 +3,7 @@
  * Run: npm test -- map-sort.example
  */
 import { describe, expect, it } from 'vitest';
-import { map, t, tag, UIElement } from '@std-ui/core';
+import { map, t, tag, UIElement } from '@std-ui-kit/core';
 import { store } from '../reactive/store/index.js';
 
 type Chore = { id: string; label: string };

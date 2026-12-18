@@ -3,7 +3,7 @@
 Keeps two scrolling elements at the same place: whichever the user scrolls drives the other.
 
 ```ts
-import { linkScroll } from '@std-ui/components/scroll-link';
+import { linkScroll } from '@std-ui-kit/components/scroll-link';
 
 const stop = linkScroll(paneA, paneB);                       // same proportion
 const stop2 = linkScroll(editorScroller, preview, {          // your own mapping

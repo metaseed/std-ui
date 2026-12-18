@@ -1,6 +1,6 @@
-// Body of the components demo: each section wrapped in `<code-preview>`. The sections import `@std-ui/components`
+// Body of the components demo: each section wrapped in `<code-preview>`. The sections import `@std-ui-kit/components`
 // (tokens and base styles are loaded by `index.ts`); the section files are the examples shown next to each demo.
-import { t, tag, UIElement } from '@std-ui/core';
+import { t, tag, UIElement } from '@std-ui-kit/core';
 import '../../shared/code-preview.js';
 import theme from './sections/theme-section.ts?raw';
 import buttons from './sections/buttons-section.ts?raw';

@@ -44,8 +44,8 @@ touched. To follow only the node's own flag, build your own plugin (below).
 are exported, so you can combine the form UI with your own plugins:
 
 ```ts
-import { createBind } from '@std-ui/core';
-import { formUiPlugin } from '@std-ui/ext';
+import { createBind } from '@std-ui-kit/core';
+import { formUiPlugin } from '@std-ui-kit/ext';
 
 const myBind = createBind([formUiPlugin, ({ element, source }) => { /* ... */ return () => { /* dispose */ }; }]);
 ```

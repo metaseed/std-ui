@@ -1,5 +1,5 @@
 // Body of the router demo: each section wrapped in `<code-preview>`.
-import { t, tag, UIElement } from '@std-ui/core';
+import { t, tag, UIElement } from '@std-ui-kit/core';
 import '../../shared/code-preview.js';
 import announcer from './sections/announcer-section.ts?raw';
 import full from './sections/app-section.ts?raw';

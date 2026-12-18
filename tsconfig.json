@@ -11,7 +11,7 @@
 		"lib": ["ES2022", "DOM", "DOM.Iterable"],
 		"moduleResolution": "bundler",
 		// Workspace-local resolution of the sibling packages (published consumers use node_modules).
-		"paths": { "@std-ui/components": ["./src/components/src/index.ts"], "@std-ui/components/*": ["./src/components/src/*/index.ts"], "@std-ui/core": ["./src/core/src/index.ts"], "@std-ui/ext": ["./src/ext/src/index.ts"], "@std-ui/router/testing": ["./src/router/src/dev/index.ts"], "@std-ui/router": ["./src/router/src/index.ts"] },
+		"paths": { "@std-ui-kit/components": ["./src/components/src/index.ts"], "@std-ui-kit/components/*": ["./src/components/src/*/index.ts"], "@std-ui-kit/core": ["./src/core/src/index.ts"], "@std-ui-kit/ext": ["./src/ext/src/index.ts"], "@std-ui-kit/router/testing": ["./src/router/src/dev/index.ts"], "@std-ui-kit/router": ["./src/router/src/index.ts"] },
 		"checkJs": true,
 		"allowJs": true,
 		"skipLibCheck": true,

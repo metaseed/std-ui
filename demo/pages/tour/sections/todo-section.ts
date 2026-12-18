@@ -1,8 +1,8 @@
 // Pulls several features together in one realistic component: `store()` with a plain-object
 // value (tree-backed, per-leaf reactivity), list rendering, `computed`, and event handlers.
-import { css, tag, t, UIElement } from '@std-ui/core';
-import { store } from '@std-ui/ext';
-import { computed } from '@std-ui/core';
+import { css, tag, t, UIElement } from '@std-ui-kit/core';
+import { store } from '@std-ui-kit/ext';
+import { computed } from '@std-ui-kit/core';
 
 interface Todo { id: number; text: string; done: boolean; }
 

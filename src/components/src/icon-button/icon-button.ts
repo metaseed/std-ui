@@ -8,7 +8,7 @@
 // `aria-label` and `title` for `label` (leave `label` off to set them on the element yourself). Light DOM,
 // `display: contents` so it does not take part in the layout. Keep the child empty: the svg is put into it.
 // The child is the element std-ui captured when this element connected (`@querySlotted`); it is not moved or replaced.
-import { attribute, css, querySlotted, state, tag, UIElement } from '@std-ui/core';
+import { attribute, css, querySlotted, state, tag, UIElement } from '@std-ui-kit/core';
 import { svgIcon } from '../icons/icons.js';
 
 @tag('ui-icon-button')

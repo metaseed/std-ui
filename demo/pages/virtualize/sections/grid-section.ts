@@ -1,6 +1,6 @@
 // Multi-lane grid (4 columns).
-import { tag, t, UIElement } from '@std-ui/core';
-import { store, virtualize, virtualizer } from '@std-ui/ext';
+import { tag, t, UIElement } from '@std-ui-kit/core';
+import { store, virtualize, virtualizer } from '@std-ui-kit/ext';
 import { virtualizeListStyles } from '../../../shared/virtualize-list-styles.js';
 
 @tag('demo-virtualize-grid')

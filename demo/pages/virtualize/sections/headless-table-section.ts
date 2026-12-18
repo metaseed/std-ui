@@ -1,7 +1,7 @@
 // Headless virtualizer on a real <table>: the padding is two <tr> rows driven by the same numbers, and each <tr> reports
 // its height with `measure` because wrapped notes make the rows differ.
-import { computed, css, map, ref, t, tag, UIElement } from '@std-ui/core';
-import { measure, store, virtualizer } from '@std-ui/ext';
+import { computed, css, map, ref, t, tag, UIElement } from '@std-ui-kit/core';
+import { measure, store, virtualizer } from '@std-ui-kit/ext';
 import { virtualizeListStyles } from '../../../shared/virtualize-list-styles.js';
 
 @tag('demo-virtualize-headless-table')

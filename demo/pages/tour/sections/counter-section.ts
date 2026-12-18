@@ -1,8 +1,8 @@
 // Demonstrates: `state`/`computed`, `UIElement.template()` re-rendering on signal change,
 // `@click` event binding, `?disabled` boolean-attribute binding.
-import { tag, t, UIElement } from '@std-ui/core';
-import { computed } from '@std-ui/core';
-import { store } from '@std-ui/ext';
+import { tag, t, UIElement } from '@std-ui-kit/core';
+import { computed } from '@std-ui-kit/core';
+import { store } from '@std-ui-kit/ext';
 
 const count = store(0);
 const label = computed(() => (count.get() < 2 ? 'click' : 'clicks'));

@@ -1,6 +1,6 @@
 # `@provide(key)` / `@consume(key)` — passing state down through descendants
 
-Lets a `UIElement` (from `@std-ui/core`) expose one of its stores to **any** descendant — not
+Lets a `UIElement` (from `@std-ui-kit/core`) expose one of its stores to **any** descendant — not
 just direct children — without threading it through attributes/properties of every intermediate
 element. Two halves:
 
@@ -14,8 +14,8 @@ Both halves are registered **per class** (decorator metadata, or `defineContext`
 nothing is registered per instance.
 
 ```ts
-import { tag, store, t, UIElement } from '@std-ui/core';
-import { provide, consume, createContextKey } from '@std-ui/ext';
+import { tag, store, t, UIElement } from '@std-ui-kit/core';
+import { provide, consume, createContextKey } from '@std-ui-kit/ext';
 
 interface Theme { mode: 'light' | 'dark'; }
 export const ThemeKey = createContextKey<Theme>('theme'); // identity both sides link through
@@ -48,8 +48,8 @@ fields, then register them in typed maps. Call `defineContext` **before** `defin
 (or `customElements.define`) so elements upgraded at define time already see the registrations.
 
 ```ts
-import { UIElement, defineElement, store, t } from '@std-ui/core';
-import { defineContext, createContextKey } from '@std-ui/ext';
+import { UIElement, defineElement, store, t } from '@std-ui-kit/core';
+import { defineContext, createContextKey } from '@std-ui-kit/ext';
 
 interface Theme { mode: 'light' | 'dark'; }
 const ThemeKey = createContextKey<Theme>('theme');
@@ -116,5 +116,5 @@ property/attribute set by the parent's `template()`.
 ## Related reading
 
 - [`./design.md`](./design.md) — resolution and "nearest provider wins" (written for the old decorator API; the protocol is unchanged).
-- [`@std-ui/core` state](../../../../core/src/decorators/state/README.md) — reactive store fields.
+- [`@std-ui-kit/core` state](../../../../core/src/decorators/state/README.md) — reactive store fields.
 - [`./consume.test.ts`](./consume.test.ts) — behavior tests.

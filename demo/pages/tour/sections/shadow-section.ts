@@ -1,6 +1,6 @@
 // Demonstrates: `static shadowRootOptions`, encapsulated styles, `@query()` against `renderRoot`.
-import { css, tag, t, UIElement } from '@std-ui/core';
-import { query, store } from '@std-ui/ext';
+import { css, tag, t, UIElement } from '@std-ui-kit/core';
+import { query, store } from '@std-ui-kit/ext';
 
 @tag('demo-shadow-chip')
 export class DemoShadowChip extends UIElement {

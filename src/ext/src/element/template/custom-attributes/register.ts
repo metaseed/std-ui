@@ -1,6 +1,6 @@
-// The only module in `@std-ui/ext` with an import-time side effect (listed in `package.json` `sideEffects`):
-// importing `@std-ui/ext` enables `class.x`, `style.x` and `@event.modifier` bindings.
-import { registerCustomAttribute } from '@std-ui/core';
+// The only module in `@std-ui-kit/ext` with an import-time side effect (listed in `package.json` `sideEffects`):
+// importing `@std-ui-kit/ext` enables `class.x`, `style.x` and `@event.modifier` bindings.
+import { registerCustomAttribute } from '@std-ui-kit/core';
 import { classAttributeExtension, styleAttributeExtension } from './class-style/class-style.custom-attribute.js';
 import { eventModifiersExtension } from './event/event.custom-attribute.js';
 

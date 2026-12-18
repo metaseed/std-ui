@@ -18,7 +18,7 @@ Implementation details: [`design.md`](./design.md).
 ## Standalone usage
 
 ```ts
-import { state } from '@std-ui/core';
+import { state } from '@std-ui-kit/core';
 import { effect } from '../../effect/index.js';
 import { stateArray } from './index.js';
 
