@@ -54,4 +54,4 @@ registration has to happen before it, and why neither form can add attributes af
 
 - [`../README.md`](../README.md) — all decorators and their decorator-free forms.
 - [`../attribute/README.md`](../attribute/README.md) — attributes, converters, reflection.
-- [`@std-ui-kit/ext` context](../../../../../ext/src/decorators/context/README.md) - `@provide` / `@consume` (add-on package).
+- [`@stdui-kit/ext` context](../../../../../ext/src/decorators/context/README.md) - `@provide` / `@consume` (add-on package).

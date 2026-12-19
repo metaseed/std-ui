@@ -12,7 +12,7 @@ type WithOptions = { [EVENT_OPTIONS]?: AddEventListenerOptions };
  *
  *  The options belong to the handler itself, so every binding of that same function gets them. If the handler is
  *  already tagged with different options, a thin wrapper is returned instead so the earlier bindings keep theirs.
- *  Prefer `@click.once=${...}` (with `@std-ui-kit/ext`) inside re-rendering templates. */
+ *  Prefer `@click.once=${...}` (with `@stdui-kit/ext`) inside re-rendering templates. */
 export function withEventOptions<H extends EventListenerOrEventListenerObject>(
 	handler: H,
 	options: AddEventListenerOptions,
@@ -49,7 +49,7 @@ const ListenerState = {
 } as const;
 type ListenerState = (typeof ListenerState)[keyof typeof ListenerState];
 
-/** `@event=${handler}`. Modifiers are not interpreted here (they warn in DEV); `@std-ui-kit/ext`
+/** `@event=${handler}`. Modifiers are not interpreted here (they warn in DEV); `@stdui-kit/ext`
  *  replaces this binding with one that handles `.capture`, `.once`, `.prevent`, etc. */
 export class EventPart implements Part, EventListenerObject {
 	readonly valueCount = 1;

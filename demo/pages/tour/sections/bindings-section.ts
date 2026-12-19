@@ -1,9 +1,9 @@
 // Demonstrates: event modifiers (`@click.once`, `.prevent`, `.stop`, `.self`, `.stop-immediate`)
 // and single-entry bindings (`class.name`, `style.prop`).
-import { tag, t, css, UIElement, withEventOptions } from '@std-ui-kit/core';
-import { store } from '@std-ui-kit/ext';
+import { tag, t, css, UIElement, withEventOptions } from '@stdui-kit/core';
+import { store } from '@stdui-kit/ext';
 // Registers the `class.name` / `style.prop` bindings used below.
-import '@std-ui-kit/ext';
+import '@stdui-kit/ext';
 
 @tag('demo-bindings-section')
 export class DemoBindingsSection extends UIElement {

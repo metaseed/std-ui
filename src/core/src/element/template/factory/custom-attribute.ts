@@ -4,10 +4,10 @@
 // and never decides what the pieces *mean*. An extension owns one `(sigil, name)` pair and gives the
 // parts their meaning: it validates the binding at build time and builds the `Part` at instantiate
 // time. `class.active` / `style.color` are extensions (see `std-ui-ext custom-attributes/class-style/class-style.custom-attribute.ts`); a package
-// like `@std-ui-kit/ext` can register more with `registerCustomAttribute()`.
+// like `@stdui-kit/ext` can register more with `registerCustomAttribute()`.
 //
 // Extensions must be registered before the templates that use them are first built (templates are
-// cached by their `strings`), typically via a side-effect import (e.g. importing `@std-ui-kit/ext`).
+// cached by their `strings`), typically via a side-effect import (e.g. importing `@stdui-kit/ext`).
 
 import type { Modifier, Part } from '../parts/index.js';
 

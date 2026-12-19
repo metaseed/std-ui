@@ -19,7 +19,7 @@ virtualize/
     virtualize.directive.ts  the common list: map(v.slice, row) between two spacers
     spacers.ts               Spacers: div / li / tr+td spacers and their styles, per virtualizer
     measure.directive.ts     measure(v, getIndex) and the row measuring of virtualize
-@std-ui-kit/core map       row identity, row effects, KeyedRows (DOM rows)
+@stdui-kit/core map       row identity, row effects, KeyedRows (DOM rows)
 ```
 
 `model/layout.ts` and `dom/axis.ts` know nothing of signals or templates. `Virtualizer` creates no elements and sets no styles;

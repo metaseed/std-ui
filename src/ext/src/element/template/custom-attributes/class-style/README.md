@@ -1,6 +1,6 @@
 # `class.name` / `style.prop`
 
-Toggle one class, or set one inline style property, straight from a template binding. Importing `@std-ui-kit/ext` registers both.
+Toggle one class, or set one inline style property, straight from a template binding. Importing `@stdui-kit/ext` registers both.
 
 ```ts
 t`<div class.active=${isActive} style.--accent=${color}></div>`;

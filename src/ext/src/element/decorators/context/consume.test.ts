@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { defineElement, tag, UIElement } from '@std-ui-kit/core';
+import { defineElement, tag, UIElement } from '@stdui-kit/core';
 import { store } from '../../../reactive/store/index.js';
 import { consume, createContextKey, defineContext, provide } from './index.js';
 

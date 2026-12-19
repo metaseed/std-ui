@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { tag, UIElement, t } from '@std-ui-kit/core';
+import { tag, UIElement, t } from '@stdui-kit/core';
 import { store } from '../reactive/store/index.js';
 
 interface ParentState {

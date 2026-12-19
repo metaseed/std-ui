@@ -4,9 +4,9 @@
 //   Email      check.validators.enabled                    validated only while "Notify me" is on
 //   Address    formUi.disabled                  a disabled input is not validated
 // All three are configured in one call with `form.check.fields({...})`.
-import { t, tag, UIElement } from '@std-ui-kit/core';
-import { store } from '@std-ui-kit/ext';
-import { check, formBind, formUi, minLength, pattern, required, when } from '@std-ui-kit/ext';
+import { t, tag, UIElement } from '@stdui-kit/core';
+import { store } from '@stdui-kit/ext';
+import { check, formBind, formUi, minLength, pattern, required, when } from '@stdui-kit/ext';
 
 const form = store({ vat: '', email: '', address: '' }).with(check).with(formUi);
 const isCompany = store(false);

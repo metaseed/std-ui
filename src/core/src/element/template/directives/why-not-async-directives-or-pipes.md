@@ -28,7 +28,7 @@ Create the bridge **once** (field initializer, module scope, or `connect()`), no
 **Promise** (e.g. load user on connect):
 
 ```ts
-import { tag, t, UIElement, toSignal } from '@std-ui-kit/core';
+import { tag, t, UIElement, toSignal } from '@stdui-kit/core';
 
 @tag('demo-profile')
 class DemoProfile extends UIElement {
@@ -50,7 +50,7 @@ class DemoProfile extends UIElement {
 **Observable-like** sources (e.g. RxJS `interval` in the app — std-ui only needs `subscribe`):
 
 ```ts
-import { tag, t, UIElement, toSignal } from '@std-ui-kit/core';
+import { tag, t, UIElement, toSignal } from '@stdui-kit/core';
 import { interval } from 'rxjs';
 
 @tag('live-clock')
@@ -70,7 +70,7 @@ Until the first emission, use `initialValue` (or accept `undefined` on read). Af
 When the URL, filter, or id comes from component state, use a **params function** so the previous subscription is torn down when deps change:
 
 ```ts
-import { tag, t, UIElement, store, toSignal } from '@std-ui-kit/core';
+import { tag, t, UIElement, store, toSignal } from '@stdui-kit/core';
 
 @tag('demo-user-by-id')
 class DemoUserById extends UIElement {

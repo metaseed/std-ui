@@ -4,7 +4,7 @@ Light / dark switching on top of the [design tokens](../styles/README.md). The t
 `light-dark()`; this module sets `data-theme` on `<html>` so `color-scheme` follows the user's choice, and remembers it.
 
 ```ts
-import { initTheme, setTheme, toggleTheme, theme, themeChoice } from '@std-ui-kit/components/theme';
+import { initTheme, setTheme, toggleTheme, theme, themeChoice } from '@stdui-kit/components/theme';
 
 initTheme();              // once at startup: restore the saved choice, keep data-theme in sync
 setTheme('dark');         // 'light' | 'dark' | 'system'

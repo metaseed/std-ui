@@ -1,5 +1,5 @@
 // Body of the virtualize demo: each section wrapped in `<code-preview>`.
-import { t, tag, UIElement } from '@std-ui-kit/core';
+import { t, tag, UIElement } from '@stdui-kit/core';
 import '../../shared/code-preview.js';
 import vertical from './sections/vertical-section.ts?raw';
 import headers from './sections/headers-section.ts?raw';

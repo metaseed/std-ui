@@ -1,9 +1,9 @@
 // --- `@event.modifier=${fn}`: event modifiers. ---------------------------------------------------
 //
-// Importing `@std-ui-kit/ext` registers this (see `../register.ts`) over std-ui's default `@` binding, which ignores modifiers.
+// Importing `@stdui-kit/ext` registers this (see `../register.ts`) over std-ui's default `@` binding, which ignores modifiers.
 // Option/filter modifier parsing lives in `./event-modifiers.ts`, shared with the `@event()` decorator.
 
-import { EventPart, WILDCARD, type CustomAttribute } from '@std-ui-kit/core';
+import { EventPart, WILDCARD, type CustomAttribute } from '@stdui-kit/core';
 
 import { DEV } from '../../../../dev/flag.js';
 import { applyEventFilters, extractEventModifiers, warnOnce, type EventFilters } from './event-modifiers.js';

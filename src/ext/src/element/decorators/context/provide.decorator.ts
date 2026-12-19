@@ -1,5 +1,5 @@
 // `@provide(key)` field decorator (optional sugar): exposes a `store(...)` field of a
-// `UIElement` subclass (see `@std-ui-kit/core`) to descendants that `@consume(key)` - the
+// `UIElement` subclass (see `@stdui-kit/core`) to descendants that `@consume(key)` - the
 // "provide" half of this codebase's context protocol. The decorator-free equivalent is
 // `defineContext(Class, { provide: { field: key } })`, which feeds the same registry.
 //
@@ -8,7 +8,7 @@
 // back off the instance (`this[name]`) and answers matching `context-request` events with it (see
 // `./wire-provide.ts`).
 
-import { addClassHooks } from '@std-ui-kit/core';
+import { addClassHooks } from '@stdui-kit/core';
 import { DEV } from '../../../dev/flag.js';
 import { type Store } from '../../../reactive/store/index.js';
 import { provideHooks } from './wire-provide.js';

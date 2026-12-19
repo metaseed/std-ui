@@ -1,4 +1,4 @@
-import { state } from '@std-ui-kit/core';
+import { state } from '@stdui-kit/core';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { toSignal } from '../to-signal/to-signal.js';
 import { toAsyncIterable } from './to-async-iterable.js';

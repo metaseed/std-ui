@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { computed, state } from '@std-ui-kit/core';
+import { computed, state } from '@stdui-kit/core';
 import { changes } from './features/changes/index.js';
 import { check, flags } from './features/check/index.js';
 import { formUi } from './features/form-ui/index.js';

@@ -1,7 +1,7 @@
 # `linkSignal` — writable signals linked to a source
 
 One function, three shapes. It follows Angular's `linkedSignal` for the derived form and adds a form for
-linking two signals that already exist. `import { linkSignal } from '@std-ui-kit/core'`.
+linking two signals that already exist. `import { linkSignal } from '@stdui-kit/core'`.
 
 Both forms are **one-way (source to target) by default**. Pass `twoWay: true` to also write back.
 

@@ -146,7 +146,7 @@ type BindFunction = {
 
 /**
  * Builds a bind directive that also runs `plugins` on every bound element (e.g. `formBind` in
- * `@std-ui-kit/ext`). Value sync is identical to `bind`; plugins only add element-side behavior.
+ * `@stdui-kit/ext`). Value sync is identical to `bind`; plugins only add element-side behavior.
  */
 export function createBind(plugins: readonly BindPlugin[]): BindFunction {
 	const bound = directive(defineBindDirective([...plugins]));

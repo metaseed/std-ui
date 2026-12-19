@@ -10,7 +10,7 @@
 // initializer at all (`foo!: Foo;`) is erased by the TS/esbuild toolchain as a type-only
 // declaration, taking its decorator's `addInitializer` registration down with it.
 
-import type { UIElement } from '@std-ui-kit/core';
+import type { UIElement } from '@stdui-kit/core';
 import { assertPlainField } from './assert-plain-field.js';
 import { queryElement, type QueryOptions } from './query-functions.js';
 

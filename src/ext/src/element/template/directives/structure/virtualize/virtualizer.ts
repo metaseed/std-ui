@@ -1,4 +1,4 @@
-import { CHANGES, effect, ROWS, state, subtle, type SignalLike, type RowChangeReader, type RowOp, type RowSource } from '@std-ui-kit/core';
+import { CHANGES, effect, ROWS, state, subtle, type SignalLike, type RowChangeReader, type RowOp, type RowSource } from '@stdui-kit/core';
 import { DEV } from '../../../../../dev/flag.js';
 import { computeWindow, rowCount, RowModel, scrollTarget, spacerSize, type ScrollAlign } from './model/layout.js';
 import { Axis, type Scroller } from './dom/axis.js';

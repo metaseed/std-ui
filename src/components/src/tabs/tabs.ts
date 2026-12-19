@@ -6,8 +6,8 @@
 //
 // `tabs` and `selected` are signals (`selected` is also the `selected` attribute). A `selected` that is not one of the
 // tabs counts as the first tab. `ui-tab-change` (detail = the tab id) is sent when the user picks another tab.
-import { attribute, map, state, t, tag, UIElement } from '@std-ui-kit/core';
-import { event, ListenOn, store } from '@std-ui-kit/ext';
+import { attribute, map, state, t, tag, UIElement } from '@stdui-kit/core';
+import { event, ListenOn, store } from '@stdui-kit/ext';
 
 export interface TabDef {
 	id: string;

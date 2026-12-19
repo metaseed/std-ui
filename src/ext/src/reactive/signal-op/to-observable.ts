@@ -1,4 +1,4 @@
-import type { SignalLike } from '@std-ui-kit/core';
+import type { SignalLike } from '@stdui-kit/core';
 import type { InteropObservable, PartialObserver, Subscribable, Unsubscribable } from '../to-signal/types.js';
 import { fromSignal } from './from-signal.js';
 

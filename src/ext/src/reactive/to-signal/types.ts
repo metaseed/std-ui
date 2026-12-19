@@ -1,4 +1,4 @@
-import type { Computed, SignalOptions } from '@std-ui-kit/core';
+import type { Computed, SignalOptions } from '@stdui-kit/core';
 import type { SourceCheck } from './status.js';
 
 /** Minimal observer contract (structurally compatible with RxJS `Partial<Observer<T>>`). */

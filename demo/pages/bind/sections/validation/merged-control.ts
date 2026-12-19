@@ -1,8 +1,8 @@
 // Plain `FormElement` with two bound properties and NO routing: errors of both properties are merged
 // into the host's single validity state (flags unioned, message grouped per property), anchored on
 // `validationAnchor` (an error icon after the inputs, visible once touched and invalid).
-import { css, t, tag } from '@std-ui-kit/core';
-import { FormElement } from '@std-ui-kit/ext';
+import { css, t, tag } from '@stdui-kit/core';
+import { FormElement } from '@stdui-kit/ext';
 
 type Key = 'first' | 'last';
 

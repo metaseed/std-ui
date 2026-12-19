@@ -7,7 +7,7 @@ core's `EventPart` and the [`@event.modifier` binding](../../template/custom-att
 
 | Way | Use when | Why it exists |
 | --- | --- | --- |
-| **1. Template binding with modifiers**<br>`@click.once.prevent=${this.onClick}` | The target is an element **in this template**, and the options are simple and fixed. This is the default. | The binding is the listener's lifecycle: it attaches when the element is rendered and detaches when it goes. Modifiers put the options next to the element they affect, and need no extra code. Modifiers need `@std-ui-kit/ext`; core's binding ignores them (with a DEV warning). |
+| **1. Template binding with modifiers**<br>`@click.once.prevent=${this.onClick}` | The target is an element **in this template**, and the options are simple and fixed. This is the default. | The binding is the listener's lifecycle: it attaches when the element is rendered and detaches when it goes. Modifiers put the options next to the element they affect, and need no extra code. Modifiers need `@stdui-kit/ext`; core's binding ignores them (with a DEV warning). |
 | **2a. Options carried by any handler**<br>`withEventOptions(fn, opts)` (core), bound plainly: `@click=${onClick}` | The handler is **not a class method** (a class field, a module-level function, an arrow function, `{ handleEvent }`), or you are on core without ext, and the options are more than a modifier chain should hold (`signal`, ...). | Works on **any** function or listener object. The options travel with the function, so templates stay clean and there is no per-render allocation. The cost is that they apply to **every** binding of that function (an already-tagged function with different options gets a wrapper instead). Use a function you own. It sets `AddEventListenerOptions` only; for filters use modifiers. |
 | **2b. Options carried by a method**<br>`@event(opts, filters)` (ext, template-only form), bound plainly: `@click=${this.onClick}` | The handler is a **class method** and it needs fixed options and/or filters (`prevent`, `stop`, `self`) wherever it is bound. | Same idea as 2a, declared on the method itself, and it also carries **filters**. Methods only (it is a method decorator). Nothing is attached; the template binding still decides the element and event name. |
 | **3. Attach decorator**<br>`@event(ListenOn.window, 'resize', opts)` | The target is **not in the template**: `window`, `document`, the host, or a computed element such as `host => host.parentElement`. | A template binding can only attach to an element the template renders. The decorator ties the listener to the **element's connect/disconnect** instead, so it is removed with the element, and `this` is the host. |
@@ -26,7 +26,7 @@ Prefer 1 inside re-rendering templates: modifiers are parsed once per binding, w
 The element adds the listener on every connect and removes it on disconnect.
 
 ```ts
-import { event, ListenOn } from '@std-ui-kit/ext';
+import { event, ListenOn } from '@stdui-kit/ext';
 
 class MyEl extends UIElement {
 	@event(ListenOn.window, 'resize', { passive: true })

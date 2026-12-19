@@ -4,7 +4,7 @@
 // the divider, always visible.
 //
 //   <ui-splitter><ui-splitter-collapse slot="divider-end"></ui-splitter-collapse><div slot="start">…</div><div>…</div></ui-splitter>
-import { t, tag, UIElement } from '@std-ui-kit/core';
+import { t, tag, UIElement } from '@stdui-kit/core';
 import { dividerButtonStyles } from './divider-button.js';
 import type { UiSplitter } from './splitter.js';
 

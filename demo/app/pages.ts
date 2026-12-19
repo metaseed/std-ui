@@ -68,7 +68,7 @@ export const PAGES: readonly Page[] = [
 	},
 	{
 		path: '/components', label: 'components', element: 'demo-components-page', load: () => import('../pages/components/index.js'),
-		heading: 'components', lead: '@std-ui-kit/components: themeable UI components, design tokens and light/dark switching, ready to use with std-ui.',
+		heading: 'components', lead: '@stdui-kit/components: themeable UI components, design tokens and light/dark switching, ready to use with std-ui.',
 		sections: [['theme', 'Theme'], ['buttons', 'Buttons'], ['form', 'Form'], ['dialogs', 'Dialogs'], ['snackbar', 'Snackbar'], ['navigation', 'Navigation'], ['accordion', 'Accordion'], ['menu', 'Menu'], ['layout', 'Layout'], ['fixed', 'Fixed']],
 	},
 	{

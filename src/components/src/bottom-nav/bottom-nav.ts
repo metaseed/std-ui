@@ -6,7 +6,7 @@
 //
 // `items` is a signal, so it can be set before or after connecting. The current path comes from the optional `current`
 // signal (wire it to your router); without one the element reads `location.pathname` when it renders.
-import { attribute, css, map, state, t, tag, UIElement, type SignalLike } from '@std-ui-kit/core';
+import { attribute, css, map, state, t, tag, UIElement, type SignalLike } from '@stdui-kit/core';
 import { isActive } from './is-active.js';
 
 export { isActive };

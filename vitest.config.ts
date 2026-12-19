@@ -7,9 +7,9 @@ export default defineConfig({
 	plugins: [esbuildTs()],
 	resolve: {
 		alias: {
-			'@std-ui-kit/core': fileURLToPath(new URL('./src/core/src/index.ts', import.meta.url)),
-			'@std-ui-kit/ext': fileURLToPath(new URL('./src/ext/src/index.ts', import.meta.url)),
-			'@std-ui-kit/components': fileURLToPath(new URL('./src/components/src', import.meta.url)),
+			'@stdui-kit/core': fileURLToPath(new URL('./src/core/src/index.ts', import.meta.url)),
+			'@stdui-kit/ext': fileURLToPath(new URL('./src/ext/src/index.ts', import.meta.url)),
+			'@stdui-kit/components': fileURLToPath(new URL('./src/components/src', import.meta.url)),
 		},
 	},
 	test: {

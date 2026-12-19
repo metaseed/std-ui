@@ -1,8 +1,8 @@
 // `<ui-splitter>` with its collapse and scroll-sync buttons, and `<ui-popover>` (panel under a button).
 // Scroll sync: the toggle on the divider mirrors the panes' scrolling by itself (the panes scroll: `overflow: auto`).
-import { bind, state, t, tag, UIElement } from '@std-ui-kit/core';
-import '@std-ui-kit/components/splitter';
-import '@std-ui-kit/components/popover';
+import { bind, state, t, tag, UIElement } from '@stdui-kit/core';
+import '@stdui-kit/components/splitter';
+import '@stdui-kit/components/popover';
 
 /** `n` numbered lines, enough to make a pane scroll. */
 const lines = (n: number) => Array.from({ length: n }, (_, i) => t`<p>Line ${i + 1}</p>`);

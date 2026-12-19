@@ -1,6 +1,6 @@
 // Buttons and small surfaces from `base.css` (plain classes on native elements), plus `<ui-icon-button>`.
-import { t, tag, UIElement } from '@std-ui-kit/core';
-import '@std-ui-kit/components/icon-button';
+import { t, tag, UIElement } from '@stdui-kit/core';
+import '@stdui-kit/components/icon-button';
 
 @tag('demo-components-buttons-section')
 export class DemoComponentsButtonsSection extends UIElement {

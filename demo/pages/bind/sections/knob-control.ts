@@ -1,5 +1,5 @@
 // Toy control for the bind demo: exposes `.level` and emits `level-change` on user edits only.
-import { tag } from '@std-ui-kit/core';
+import { tag } from '@stdui-kit/core';
 
 @tag('demo-bind-knob')
 export class DemoBindKnob extends HTMLElement {

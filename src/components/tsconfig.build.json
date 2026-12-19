@@ -1,4 +1,4 @@
-// Standalone build for publishing `@std-ui-kit/components`; resolves `@std-ui-kit/core` and `@std-ui-kit/ext` from node_modules (build std-ui first).
+// Standalone build for publishing `@stdui-kit/components`; resolves `@stdui-kit/core` and `@stdui-kit/ext` from node_modules (build std-ui first).
 {
 	"compilerOptions": {
 		"target": "ES2022",

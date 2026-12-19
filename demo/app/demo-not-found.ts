@@ -1,4 +1,4 @@
-import { t, tag, UIElement } from '@std-ui-kit/core';
+import { t, tag, UIElement } from '@stdui-kit/core';
 
 @tag('demo-not-found')
 export class DemoNotFound extends UIElement {

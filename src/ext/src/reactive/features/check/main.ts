@@ -3,7 +3,7 @@
 // later) and returns the same tree typed with `check` on each node. Nothing is built until a
 // node's `check` is first read: it is a lazy getter, so nodes nobody validates cost nothing.
 
-import { computed, state, type SignalLike, type State } from '@std-ui-kit/core';
+import { computed, state, type SignalLike, type State } from '@stdui-kit/core';
 import { childEntries, extendTree, isTreeNode, readValue, trackStructure, type ItemNode } from '../../store/node.js';
 import { sameErrors, toValidationError, type PathError, type ValidationError } from '../../validation/errors.js';
 import type { CheckTracking, Validator, WithCheck } from './interface.js';

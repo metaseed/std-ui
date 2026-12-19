@@ -1,4 +1,4 @@
-import { isState, type SignalOptions, type State } from '@std-ui-kit/core';
+import { isState, type SignalOptions, type State } from '@stdui-kit/core';
 import { toSignal, type ToSignal, type ToSignalOptions, type ToSignalSource } from '../to-signal/index.js';
 import { toStateLeaf, type StateLeaf } from './leaf.js';
 

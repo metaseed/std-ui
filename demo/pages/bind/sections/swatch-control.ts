@@ -1,5 +1,5 @@
 // Toy control for the bind demo: exposes `.color` but emits a non-default `swatch-picked` event.
-import { tag } from '@std-ui-kit/core';
+import { tag } from '@stdui-kit/core';
 
 const COLORS = ['tomato', 'gold', 'seagreen', 'royalblue'];
 

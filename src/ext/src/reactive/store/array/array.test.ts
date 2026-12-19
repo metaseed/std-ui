@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { state } from '@std-ui-kit/core';
-import { effect } from '@std-ui-kit/core';
+import { state } from '@stdui-kit/core';
+import { effect } from '@stdui-kit/core';
 import { store } from '../main.js';
 import { stateArray } from './main.js';
 

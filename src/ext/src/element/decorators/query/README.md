@@ -1,6 +1,6 @@
 # `@query()` / `@queryAll()` / `@queryAsync()` — querying rendered DOM from a field
 
-Three read-only field decorators, in `@std-ui-kit/ext`, for `UIElement` (`@std-ui-kit/core`) subclasses.
+Three read-only field decorators, in `@stdui-kit/ext`, for `UIElement` (`@stdui-kit/core`) subclasses.
 Each turns a field into a live `querySelector`/
 `querySelectorAll` lookup against **`this.renderRoot`** — the host element for light-DOM components
 (default), or `shadowRoot` when the subclass sets `static shadowRootOptions`.
@@ -14,8 +14,8 @@ Each turns a field into a live `querySelector`/
   by a render/effect that's still pending at the time it's read.
 
 ```ts
-import { t, tag, UIElement } from '@std-ui-kit/core';
-import { query, queryAll, queryAsync, store } from '@std-ui-kit/ext';
+import { t, tag, UIElement } from '@stdui-kit/core';
+import { query, queryAll, queryAsync, store } from '@stdui-kit/ext';
 
 @tag('todo-list')
 class TodoList extends UIElement {

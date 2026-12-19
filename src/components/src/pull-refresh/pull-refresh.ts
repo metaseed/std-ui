@@ -11,7 +11,7 @@
 // least, 900), `size` (indicator diameter in px, 42). Example: `<ui-pull-refresh threshold="90" min-show="600">`. The element can sit in a keep-alive page: it stops listening when the page
 // is detached and starts again when it is back. Needs `overscroll-behavior-y: contain` on `html`
 // so the browser's own pull-to-reload stays out.
-import { attribute, state, t, tag, UIElement } from '@std-ui-kit/core';
+import { attribute, state, t, tag, UIElement } from '@stdui-kit/core';
 import { pullToRefresh } from './pull-to-refresh.js';
 
 export type PullRefreshEvent = CustomEvent<{ wait(work: void | Promise<unknown>): void }>;

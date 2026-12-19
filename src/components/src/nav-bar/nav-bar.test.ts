@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { state } from '@std-ui-kit/core';
+import { state } from '@stdui-kit/core';
 import './nav-bar.js';
 import { isActive } from '../bottom-nav/is-active.js';
 

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { Signal } from 'signal-polyfill';
-import { computed, state } from '@std-ui-kit/core';
+import { computed, state } from '@stdui-kit/core';
 import { changes } from './index.js';
 
 // `changes` on plain writable signals (`state()`, a raw `Signal.State`), not store nodes.

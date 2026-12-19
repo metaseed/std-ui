@@ -5,7 +5,7 @@
 // with `manual` it only holds the state and you sync yourself.
 //
 //   <ui-splitter><ui-splitter-scroll-sync slot="divider"></ui-splitter-scroll-sync><div slot="start">…</div><div>…</div></ui-splitter>
-import { attribute, css, state, t, tag, UIElement } from '@std-ui-kit/core';
+import { attribute, css, state, t, tag, UIElement } from '@stdui-kit/core';
 import { linkScroll, type LinkScrollOptions } from '../scroll-link/scroll-link.js';
 import { dividerButtonStyles } from './divider-button.js';
 

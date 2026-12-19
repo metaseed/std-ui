@@ -1,5 +1,5 @@
 {
-	"name": "@std-ui-kit/core",
+	"name": "@stdui-kit/core",
 	"version": "0.1.0",
 	"description": "Minimal UI on web standards: reactive signals, tagged HTML templates, and Custom Elements - no virtual DOM, no framework runtime.",
 	"type": "module",

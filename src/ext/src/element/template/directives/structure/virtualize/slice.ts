@@ -1,4 +1,4 @@
-import { computed, peekSignal, ROWS, rows, type SignalLike, type RowSource } from '@std-ui-kit/core';
+import { computed, peekSignal, ROWS, rows, type SignalLike, type RowSource } from '@stdui-kit/core';
 import type { ItemRange } from './virtualizer.js';
 
 /** A sliced row source; `indexOf` is the row's index in the whole source, or -1 when it is not in the slice. */

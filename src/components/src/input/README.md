@@ -3,7 +3,7 @@
 A labelled text field that works as a std-ui form control with `formBind()`, including validation messages.
 
 ```ts
-import { store, check, formUi, formBind, required } from '@std-ui-kit/ext';
+import { store, check, formUi, formBind, required } from '@stdui-kit/ext';
 
 const form = store({ title: '' }).with(check).with(formUi);
 form.title.check.validators.set([required()]);

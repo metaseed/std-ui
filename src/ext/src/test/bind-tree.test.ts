@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
-import { t, render, attribute, tag, UIElement, bind } from '@std-ui-kit/core';
+import { t, render, attribute, tag, UIElement, bind } from '@stdui-kit/core';
 import { store } from '../reactive/store/index.js';
 
 describe('bind()', () => {

@@ -270,13 +270,13 @@ Plain signals mixed into a tree have no validation and count as valid.
 
 ## Change tracking: `dirty` and `reset()`
 
-Provided by `@std-ui-kit/ext`: `store(...).with(changes)` adds `node.changes` (`dirty.get()`, `initial.get()`,
+Provided by `@stdui-kit/ext`: `store(...).with(changes)` adds `node.changes` (`dirty.get()`, `initial.get()`,
 `reset(next?)`) to every node, next to `node.check`. Not part of the data: a deep read never contains it.
 Details: [`changes`](../features/changes/README.md).
 
 ## Form UI: `touched`, `readonly`, `disabled`
 
-Provided by `@std-ui-kit/ext`: `store(...).with(formUi)` adds `node.formUi` (`touched`, `readonly`,
+Provided by `@stdui-kit/ext`: `store(...).with(formUi)` adds `node.formUi` (`touched`, `readonly`,
 `disabled` flags plus `touch()` / `touchAll()`) to every node. The state only holds the flags;
 `formBind()` shows them on the bound element. Details:
 [`formUi`](../features/form-ui/README.md).

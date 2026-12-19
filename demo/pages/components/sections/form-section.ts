@@ -1,7 +1,7 @@
 // `<ui-input>` is a labelled native input that works with `formBind()`: validation text replaces the hint once the field was left.
-import { t, tag, UIElement } from '@std-ui-kit/core';
-import { check, formBind, formUi, minLength, required, store } from '@std-ui-kit/ext';
-import '@std-ui-kit/components/input';
+import { t, tag, UIElement } from '@stdui-kit/core';
+import { check, formBind, formUi, minLength, required, store } from '@stdui-kit/ext';
+import '@stdui-kit/components/input';
 
 @tag('demo-components-form-section')
 export class DemoComponentsFormSection extends UIElement {

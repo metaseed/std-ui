@@ -1,9 +1,9 @@
 // formBind() = bind() + form UI: it mirrors a state's validator errors into the element's constraint
 // validation, and shows the state's `formUi` (touched / readonly / disabled) on the element.
 // Three targets: native controls, a plain FormElement (merged state) and a FormGroup (routed to inner controls).
-import { t, tag, UIElement } from '@std-ui-kit/core';
-import { store } from '@std-ui-kit/ext';
-import { check, flags, formBind, formUi } from '@std-ui-kit/ext';
+import { t, tag, UIElement } from '@stdui-kit/core';
+import { store } from '@stdui-kit/ext';
+import { check, flags, formBind, formUi } from '@stdui-kit/ext';
 import './range-control.js';
 import './merged-control.js';
 

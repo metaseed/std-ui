@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { render, t } from '@std-ui-kit/core';
+import { render, t } from '@stdui-kit/core';
 import '../../register.js';
 
 function mount(result: ReturnType<typeof t>) {

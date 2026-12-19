@@ -1,5 +1,5 @@
 import { DEV } from '../../../../../../dev/flag.js';
-import { assertPosition, Directive, directive, noChange, peekSignal, PartType, ROWS, type ElementPartInfo, type PartInfo, type SignalLike, type RowSource } from '@std-ui-kit/core';
+import { assertPosition, Directive, directive, noChange, peekSignal, PartType, ROWS, type ElementPartInfo, type PartInfo, type SignalLike, type RowSource } from '@stdui-kit/core';
 import type { Virtualizer } from '../virtualizer.js';
 
 const noop = () => {};

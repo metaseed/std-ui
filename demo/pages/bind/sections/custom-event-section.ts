@@ -1,6 +1,6 @@
 // bind() on a custom element whose change event is not the default: `bind(state, { event })`.
-import { bind, t, tag, UIElement } from '@std-ui-kit/core';
-import { store } from '@std-ui-kit/ext';
+import { bind, t, tag, UIElement } from '@stdui-kit/core';
+import { store } from '@stdui-kit/ext';
 import './swatch-control.js';
 
 @tag('demo-bind-custom-event-section')

@@ -13,7 +13,7 @@ shows them on the bound element.
 
 ```ts
 import { store } from '../../index.js';
-import { check, formUi } from '@std-ui-kit/ext';
+import { check, formUi } from '@stdui-kit/ext';
 
 const form = store({ account: { email: '', name: '' }, city: '' }).with(check).with(formUi);
 

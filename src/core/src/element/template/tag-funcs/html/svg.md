@@ -8,7 +8,7 @@ Which tag to use depends on what your markup contains.
 | Shapes (`<circle>`, `<path>`, ...) interpolated into an `<svg>` you wrote | `svg` |
 
 ```ts
-import { t, svg, render } from '@std-ui-kit/core';
+import { t, svg, render } from '@stdui-kit/core';
 ```
 
 ## Whole `<svg>`: use `t`

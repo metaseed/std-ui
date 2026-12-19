@@ -11,7 +11,7 @@
 // (Home/End jump to the limits); `ui-splitter-change` fires with the new value as `detail`.
 // `collapsed` (signal and reflected attribute) hides the second pane: the divider moves to the end, cannot be dragged,
 // and shows only its `divider-end` content, always visible, so the pane can be brought back.
-import { attribute, css, slot, slotted, state, t, tag, UIElement } from '@std-ui-kit/core';
+import { attribute, css, slot, slotted, state, t, tag, UIElement } from '@stdui-kit/core';
 
 const MIN = 10;
 const MAX = 90;

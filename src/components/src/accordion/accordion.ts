@@ -7,7 +7,7 @@
 //   </ui-accordion>
 //
 // Light DOM, no styles of its own (the items are styled in `base.css`).
-import { attribute, state, tag, UIElement } from '@std-ui-kit/core';
+import { attribute, state, tag, UIElement } from '@stdui-kit/core';
 import type { UiAccordionItem } from './accordion-item.js';
 
 @tag('ui-accordion')

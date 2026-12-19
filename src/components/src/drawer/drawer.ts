@@ -11,8 +11,8 @@
 // `placement` is `start` (left drawer), `end` (right drawer) or `bottom` (bottom sheet). The content is the element's
 // children. It is a native modal `<dialog>`: focus trap, Escape and the backdrop come from the browser; the page behind
 // does not scroll, and snackbars move inside it while it is open (see overlay-host). Light DOM; styles are in `base.css`.
-import { attribute, slot, slotted, state, t, tag, UIElement } from '@std-ui-kit/core';
-import { event, ListenOn, query } from '@std-ui-kit/ext';
+import { attribute, slot, slotted, state, t, tag, UIElement } from '@stdui-kit/core';
+import { event, ListenOn, query } from '@stdui-kit/ext';
 import { registerOverlayHost } from '../overlay-host/overlay-host.js';
 import { lockPageScroll, unlockPageScroll } from '../overlay-host/scroll-lock.js';
 

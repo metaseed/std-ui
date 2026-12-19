@@ -3,7 +3,7 @@
 // synchronously. Each field becomes a getter over a signal created here, so reads are reactive; the
 // signal lives only in that getter's closure.
 
-import { type UIElementHooks } from '@std-ui-kit/core';
+import { type UIElementHooks } from '@stdui-kit/core';
 import { DEV } from '../../../dev/flag.js';
 import { store } from '../../../reactive/store/index.js';
 import type { ContextKey } from './key.js';

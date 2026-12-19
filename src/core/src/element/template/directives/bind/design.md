@@ -33,7 +33,7 @@ Related: [`../../parts/property-part.ts`](../../parts/property-part.ts) (`Proper
 disabled, ...) is a `BindPlugin`: `({ element, property, source }) => disposer | void`. A plugin runs once
 per bound element (again if the element changes) and is disposed on element change and `disconnected()`.
 `source()` returns the latest first argument of `bind()`, so a plugin can read optional features of the
-state (`check`, `formUi`) structurally, without core importing them. `formBind()` in `@std-ui-kit/ext` is
+state (`check`, `formUi`) structurally, without core importing them. `formBind()` in `@stdui-kit/ext` is
 `createBind([formUiPlugin])`; it is composition, not inheritance: the directive class stays private.
 
 ## Why a property directive

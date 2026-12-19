@@ -3,7 +3,7 @@
 Toggles classes through `classList` instead of rebuilding the whole `class` attribute each render.
 
 ```ts
-import { t, classMap } from '@std-ui-kit/core';
+import { t, classMap } from '@stdui-kit/core';
 
 t`<div class="${classMap({ active: isActive, hidden: !visible })}"></div>`;
 t`<div class="${classMap(['btn', isActive ? 'active' : ''])}"></div>`;

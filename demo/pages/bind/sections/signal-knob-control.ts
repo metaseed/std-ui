@@ -1,7 +1,7 @@
 // Toy control whose `.level` property is itself a `store()` signal; `bind()` reads it by calling it
 // and writes it with `.set()`. Emits `level-change` on user edits only.
-import { t, tag, UIElement } from '@std-ui-kit/core';
-import { store } from '@std-ui-kit/ext';
+import { t, tag, UIElement } from '@stdui-kit/core';
+import { store } from '@stdui-kit/ext';
 
 @tag('demo-bind-signal-knob')
 export class DemoBindSignalKnob extends UIElement {

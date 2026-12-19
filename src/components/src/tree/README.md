@@ -15,7 +15,7 @@ the standard tree keys.
 ```
 
 ```ts
-import { treeKeys } from '@std-ui-kit/components/tree';
+import { treeKeys } from '@stdui-kit/components/tree';
 
 const stop = treeKeys(document.querySelector('ul.tree')!);   // returns a function that removes the listener
 ```

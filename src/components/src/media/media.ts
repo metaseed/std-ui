@@ -1,5 +1,5 @@
 // A CSS media query as a signal.
-import { state, type State, type ReadableSignal } from '@std-ui-kit/core';
+import { state, type State, type ReadableSignal } from '@stdui-kit/core';
 
 const cache = new Map<string, State<boolean>>();
 

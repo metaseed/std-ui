@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { effect, state, subtle } from '@std-ui-kit/core';
+import { effect, state, subtle } from '@stdui-kit/core';
 import { flushEffects } from '../../../../core/src/reactive/effect/test-helpers.js';
 import { flags } from '../validation/flags.js';
 import { toSignal } from './to-signal.js';

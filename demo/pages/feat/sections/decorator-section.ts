@@ -1,7 +1,7 @@
 // Class-level attachment: `@hotkeys()` (built on `UIFeat.attachTo`) gives every instance its own feature.
-import { css, t, tag, UIElement } from '@std-ui-kit/core';
-import { store } from '@std-ui-kit/ext';
-import { hotkeys } from '@std-ui-kit/ext';
+import { css, t, tag, UIElement } from '@stdui-kit/core';
+import { store } from '@stdui-kit/ext';
+import { hotkeys } from '@stdui-kit/ext';
 
 @tag('demo-feat-counter')
 @hotkeys({

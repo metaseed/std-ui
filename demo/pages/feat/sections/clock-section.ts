@@ -1,7 +1,7 @@
 // A custom `UIFeat` (clock with timer cleanup) composed with a ready-made one (`HotkeyFeat`) in field initializers.
-import { t, tag, UIElement, UIFeat } from '@std-ui-kit/core';
-import { store } from '@std-ui-kit/ext';
-import { HotkeyFeat } from '@std-ui-kit/ext';
+import { t, tag, UIElement, UIFeat } from '@stdui-kit/core';
+import { store } from '@stdui-kit/ext';
+import { HotkeyFeat } from '@stdui-kit/ext';
 
 class ClockFeat extends UIFeat {
 	readonly now = store(Date.now());

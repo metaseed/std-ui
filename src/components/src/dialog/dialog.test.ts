@@ -1,4 +1,4 @@
-import { t } from '@std-ui-kit/core';
+import { t } from '@stdui-kit/core';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { alert, busy, confirm, modal, panel } from './dialog.js';
 

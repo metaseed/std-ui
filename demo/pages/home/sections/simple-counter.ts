@@ -1,5 +1,5 @@
 // The whole component: no decorators, no build step.
-import { defineElement, state, t, UIElement } from '@std-ui-kit/core';
+import { defineElement, state, t, UIElement } from '@stdui-kit/core';
 
 class CounterButton extends UIElement {
 	readonly count = state(0);

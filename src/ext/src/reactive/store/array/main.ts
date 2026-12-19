@@ -13,7 +13,7 @@
 // Files: `types.ts` (the interfaces), `read-side.ts` (reads, `at`, `filter` / `toSorted` / `map`, shared with derived
 // arrays), `keyed.ts` (`byKey`, `upsert`, ... and the key checks), this file (the editable array and its mutators).
 
-import { CHANGES, markSignal, RowOpType, state, type RowChangeReader, type State } from '@std-ui-kit/core';
+import { CHANGES, markSignal, RowOpType, state, type RowChangeReader, type State } from '@stdui-kit/core';
 import { addWith, assertAcyclic, assertNotNode, inheritExtensions, type ItemNode } from '../node.js';
 import { ChangeLog } from './change-log.js';
 import { assertUnique, keyedAccess, keysKept } from './keyed.js';

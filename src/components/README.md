@@ -1,25 +1,25 @@
-# @std-ui-kit/components
+# @stdui-kit/components
 
-Ready-made, themeable UI components for [`@std-ui-kit/core`](../core/README.md): dialogs, snackbar, tabs, splitter, form
+Ready-made, themeable UI components for [`@stdui-kit/core`](../core/README.md): dialogs, snackbar, tabs, splitter, form
 input, buttons and more, plus the design tokens and light/dark switching they share. Standard Web Components, no
 framework runtime, no CSS-in-JS.
 
 ## Install
 
 ```sh
-npm install @std-ui-kit/components @std-ui-kit/core @std-ui-kit/ext
+npm install @stdui-kit/components @stdui-kit/core @stdui-kit/ext
 ```
 
-`@std-ui-kit/core` and `@std-ui-kit/ext` are peer dependencies. Components use standard decorators, so compile with esbuild or
+`@stdui-kit/core` and `@stdui-kit/ext` are peer dependencies. Components use standard decorators, so compile with esbuild or
 TypeScript (`target: ES2022`) like the rest of std-ui.
 
 ## Set up (once)
 
 ```ts
-import '@std-ui-kit/components/tokens.css';   // design tokens (--ui-*)
-import '@std-ui-kit/components/base.css';     // native element styles, scoped to .ui-root
-import '@std-ui-kit/components';              // registers every <ui-*> element (or import single components, below)
-import { initTheme } from '@std-ui-kit/components/theme';
+import '@stdui-kit/components/tokens.css';   // design tokens (--ui-*)
+import '@stdui-kit/components/base.css';     // native element styles, scoped to .ui-root
+import '@stdui-kit/components';              // registers every <ui-*> element (or import single components, below)
+import { initTheme } from '@stdui-kit/components/theme';
 
 initTheme();                              // light/dark, remembered
 ```
@@ -31,8 +31,8 @@ initTheme();                              // light/dark, remembered
 Then use them:
 
 ```ts
-import { confirm } from '@std-ui-kit/components/dialog';
-import { snackbar } from '@std-ui-kit/components/snackbar';
+import { confirm } from '@stdui-kit/components/dialog';
+import { snackbar } from '@stdui-kit/components/snackbar';
 
 if (await confirm('Delete it?', { variant: 'danger' })) snackbar('Deleted', { variant: 'success' });
 ```
@@ -73,9 +73,9 @@ Each has its own README with attributes, events, CSS properties and examples.
 
 | Import | Gives you |
 | --- | --- |
-| `@std-ui-kit/components` | Everything; registers all elements |
-| `@std-ui-kit/components/<name>` | One component (`dialog`, `snackbar`, `tabs`, `splitter`, `theme`, ...); registers only its elements |
-| `@std-ui-kit/components/tokens.css`, `base.css` | The stylesheets |
+| `@stdui-kit/components` | Everything; registers all elements |
+| `@stdui-kit/components/<name>` | One component (`dialog`, `snackbar`, `tabs`, `splitter`, `theme`, ...); registers only its elements |
+| `@stdui-kit/components/tokens.css`, `base.css` | The stylesheets |
 
 ## Conventions
 
@@ -97,6 +97,6 @@ The std-ui demo app has a **components** page with every component live next to 
 ## Develop
 
 ```sh
-npm test -w @std-ui-kit/components       # vitest (jsdom)
-npm run build -w @std-ui-kit/components  # tsc + copy css to dist
+npm test -w @stdui-kit/components       # vitest (jsdom)
+npm run build -w @stdui-kit/components  # tsc + copy css to dist
 ```

@@ -1,4 +1,4 @@
-// Standalone build for publishing `@std-ui-kit/router`; resolves `@std-ui-kit/core` from node_modules (build core first).
+// Standalone build for publishing `@stdui-kit/router`; resolves `@stdui-kit/core` from node_modules (build core first).
 {
 	"compilerOptions": {
 		"target": "ES2022",

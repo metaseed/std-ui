@@ -1,4 +1,4 @@
-import { t, tag, UIElement } from '@std-ui-kit/core';
+import { t, tag, UIElement } from '@stdui-kit/core';
 import { browserBundleTree } from '../bundle-tree.js';
 import { SIZE_DATA } from '../data.js';
 import '../treemap-map.js';

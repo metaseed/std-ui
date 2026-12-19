@@ -1,7 +1,7 @@
 // Demonstrates: the `math` tag — composing MathML from small reusable *fragments* (no `<math>` ancestor in
 // each template string): fractions, roots, superscripts, sums, integrals and matrices, driven by live state.
-import { tag, t, math, UIElement } from '@std-ui-kit/core';
-import { store } from '@std-ui-kit/ext';
+import { tag, t, math, UIElement } from '@stdui-kit/core';
+import { store } from '@stdui-kit/ext';
 
 // --- Reusable MathML fragments (each is parsed in the MathML namespace) -----------------------------
 const mi = (x: string) => math`<mi>${x}</mi>`;

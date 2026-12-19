@@ -3,7 +3,7 @@
  * Run: npm test -- doc/signal-drives-html.example.test.ts
  */
 import { describe, expect, it, vi } from 'vitest';
-import { tag, UIElement, computed, effect, t, render } from '@std-ui-kit/core';
+import { tag, UIElement, computed, effect, t, render } from '@stdui-kit/core';
 import { store } from '../reactive/store/index.js';
 
 describe('doc: signals drive html render', () => {

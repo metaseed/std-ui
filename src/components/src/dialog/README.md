@@ -4,7 +4,7 @@ Dialogs on the native `<dialog>` element: focus trap, Escape and the backdrop co
 creates the element, shows it and removes it when it closes. Needs `base.css`.
 
 ```ts
-import { confirm, alert, panel, modal, busy } from '@std-ui-kit/components/dialog';
+import { confirm, alert, panel, modal, busy } from '@stdui-kit/components/dialog';
 
 if (await confirm('Delete this item?', { title: 'Delete', ok: 'Delete', variant: 'danger' })) remove();
 await alert('Saved.');
@@ -20,7 +20,7 @@ done();
 A template as content: events and properties are bound in it, and the dialog closes itself from a handler.
 
 ```ts
-import { t } from '@std-ui-kit/core';
+import { t } from '@stdui-kit/core';
 
 const sheet = modal(
   t`<my-picker .items=${items} @pick=${(e: CustomEvent<Item>) => { choose(e.detail); sheet.close(); }}></my-picker>`,

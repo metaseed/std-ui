@@ -1,4 +1,4 @@
-import type { AttributeInfo } from '@std-ui-kit/core';
+import type { AttributeInfo } from '@stdui-kit/core';
 
 /** May return a dispose function, run on the next event or when the part is disposed. */
 export type EventHandler = (event: Event) => void | (() => void);

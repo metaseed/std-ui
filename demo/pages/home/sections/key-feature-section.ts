@@ -1,7 +1,7 @@
 // "A taste" (from the README): signals, an HTML attribute mirrored to state, and context passed down the tree.
-import { attribute, css, t, tag, UIElement } from '@std-ui-kit/core';
-import { store } from '@std-ui-kit/ext';
-import { consume, createContextKey, provide } from '@std-ui-kit/ext';
+import { attribute, css, t, tag, UIElement } from '@stdui-kit/core';
+import { store } from '@stdui-kit/ext';
+import { consume, createContextKey, provide } from '@stdui-kit/ext';
 
 interface Theme { mode: 'light' | 'dark'; }
 const ThemeKey = createContextKey<Theme>('home-theme');

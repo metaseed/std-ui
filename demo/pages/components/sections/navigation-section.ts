@@ -1,7 +1,7 @@
 // `<ui-tabs>` (tab strip) and `treeKeys` (keyboard support for a tree of nested <details>).
-import { state, t, tag, UIElement } from '@std-ui-kit/core';
-import { treeKeys } from '@std-ui-kit/components/tree';
-import '@std-ui-kit/components/tabs';
+import { state, t, tag, UIElement } from '@stdui-kit/core';
+import { treeKeys } from '@stdui-kit/components/tree';
+import '@stdui-kit/components/tabs';
 
 const TABS = [
 	{ id: 'one', label: 'One' },

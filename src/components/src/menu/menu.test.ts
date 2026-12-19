@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it } from 'vitest';
-import { state } from '@std-ui-kit/core';
+import { state } from '@stdui-kit/core';
 import './menu.js';
 import type { MenuItem, MenuSelectDetail } from './menu.js';
 

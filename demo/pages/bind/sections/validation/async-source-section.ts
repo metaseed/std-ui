@@ -5,8 +5,8 @@
 //   Load free / Load expired   the source emits; the validator on `plan` runs on the value
 //   Fail                       the source errors: no throw, one customError, `valid` stays false (terminal)
 //   Start over                 builds a fresh source
-import { state, subtle, t, tag, UIElement } from '@std-ui-kit/core';
-import { check, flags, formBind, required, store, toStore } from '@std-ui-kit/ext';
+import { state, subtle, t, tag, UIElement } from '@stdui-kit/core';
+import { check, flags, formBind, required, store, toStore } from '@stdui-kit/ext';
 
 interface Observer { next?(value: string): void; error?(error: unknown): void }
 

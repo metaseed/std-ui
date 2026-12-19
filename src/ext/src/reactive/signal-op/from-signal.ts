@@ -1,4 +1,4 @@
-import { effect, readSignal, subtle, type DepthOptions, type SignalLike } from '@std-ui-kit/core';
+import { effect, readSignal, subtle, type DepthOptions, type SignalLike } from '@stdui-kit/core';
 import { toSignal } from '../to-signal/to-signal.js';
 import type { Subscribable, ToSignal, ToSignalOptions } from '../to-signal/types.js';
 

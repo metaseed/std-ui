@@ -1,5 +1,5 @@
-// Copies the stylesheets next to the compiled JS (`tsc` only emits .js/.d.ts), so `@std-ui-kit/components/tokens.css` and
-// `@std-ui-kit/components/base.css` resolve in dist.
+// Copies the stylesheets next to the compiled JS (`tsc` only emits .js/.d.ts), so `@stdui-kit/components/tokens.css` and
+// `@stdui-kit/components/base.css` resolve in dist.
 import fs from 'node:fs';
 import path from 'node:path';
 

@@ -12,7 +12,7 @@ selected one is built. For a static value use a plain expression (`? :`, `switch
 | `map(source, row, options?)` | a list; keyed rows for a `stateArray` | [`map/README.md`](./map/README.md) |
 
 ```ts
-import { t, ifElse, switchCase, match } from '@std-ui-kit/core';
+import { t, ifElse, switchCase, match } from '@stdui-kit/core';
 
 t`${ifElse(this.loggedIn, () => t`<x-home></x-home>`, () => t`<x-login></x-login>`)}`;
 

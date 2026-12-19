@@ -1,4 +1,4 @@
-import type { Computed, SignalLike, State } from '@std-ui-kit/core';
+import type { Computed, SignalLike, State } from '@stdui-kit/core';
 import type { WithFeature } from '../feature.js';
 
 /**

@@ -1,7 +1,7 @@
-import { computed, state, type SignalLike } from '@std-ui-kit/core';
+import { computed, state, type SignalLike } from '@stdui-kit/core';
 import { describe, expect, expectTypeOf, it } from 'vitest';
 import { debounced } from './debounced.js';
-import { pipe } from '@std-ui-kit/core';
+import { pipe } from '@stdui-kit/core';
 import { previous } from './previous.js';
 import { scan } from './scan.js';
 import { toSignal } from '../to-signal/to-signal.js';

@@ -1,6 +1,6 @@
 // Two-way bind on native form controls: .value, .checked, programmatic reset, re-render while typing.
-import { bind, t, tag, UIElement } from '@std-ui-kit/core';
-import { store } from '@std-ui-kit/ext';
+import { bind, t, tag, UIElement } from '@stdui-kit/core';
+import { store } from '@stdui-kit/ext';
 
 @tag('demo-bind-form-section')
 export class DemoBindFormSection extends UIElement {

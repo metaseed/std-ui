@@ -13,8 +13,8 @@
 // `ignore`, a press on the opener would close the panel first and its click would then open it again.
 // When it opens, the element marked `autofocus` gets the focus, else the first input inside. Place it with `--ui-popover-top` and `--ui-popover-right`
 // (default: the top right corner) and `--ui-popover-width`. Light DOM, styled here; the colours come from the `styles/tokens.css` variables.
-import { attribute, css, state, tag, UIElement } from '@std-ui-kit/core';
-import { event, ListenOn, query } from '@std-ui-kit/ext';
+import { attribute, css, state, tag, UIElement } from '@stdui-kit/core';
+import { event, ListenOn, query } from '@stdui-kit/ext';
 import { isHandset } from '../media/media.js';
 
 @tag('ui-popover')

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { CHANGES, map, render, RowOpType, t, type RowChangeReader } from '@std-ui-kit/core';
+import { CHANGES, map, render, RowOpType, t, type RowChangeReader } from '@stdui-kit/core';
 import { flushEffects as whenFlushed } from '../../../../../core/src/reactive/effect/test-helpers.js';
 import type { ItemNode as ItemNodeLike } from '../node.js';
 import { store } from '../main.js';

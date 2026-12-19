@@ -1,4 +1,4 @@
-// How far a tracked read of a signal tree reaches. Core only passes the options on: the store (`@std-ui-kit/ext`) gives its
+// How far a tracked read of a signal tree reaches. Core only passes the options on: the store (`@stdui-kit/ext`) gives its
 // nodes the meaning, so core has no dependency on it.
 
 /**

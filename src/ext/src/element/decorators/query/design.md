@@ -12,8 +12,8 @@ For usage and API, see [`README.md`](./README.md).
 | [`query.decorator.ts`](./query.decorator.ts) | `@query(selector, cache?)`. |
 | [`query-all.decorator.ts`](./query-all.decorator.ts) | `@queryAll(selector)`. |
 | [`query-async.decorator.ts`](./query-async.decorator.ts) | `@queryAsync(selector)`. |
-| [`index.ts`](./index.ts) | Public re-exports, re-exported from `../index.ts` and the `@std-ui-kit/ext` entry. |
-| [`query.test.ts`](./query.test.ts) | Behavior tests, through `UIElement`/`tag()` from `@std-ui-kit/core`. |
+| [`index.ts`](./index.ts) | Public re-exports, re-exported from `../index.ts` and the `@stdui-kit/ext` entry. |
+| [`query.test.ts`](./query.test.ts) | Behavior tests, through `UIElement`/`tag()` from `@stdui-kit/core`. |
 
 Each decorator is its own file because there is no shared *storage* mechanics to extract - only the
 `context.kind` check is common, and that is small enough to be one function. The decorators contain no
@@ -111,7 +111,7 @@ branches, when to `await`), see [`README.md`](./README.md#why-queryasync-exists)
 `@queryAsync()` is the one of the three that can't just run its query immediately - the whole
 point is to wait until any render/effect re-run *currently pending* (from a signal write made just
 before reading the field) has actually applied to the DOM. That wait is `UIElement.updateComplete`
-([`ui-element.ts`](../../../../../core/src/element/ui-element.ts), in `@std-ui-kit/core`):
+([`ui-element.ts`](../../../../../core/src/element/ui-element.ts), in `@stdui-kit/core`):
 
 ```ts
 public get updateComplete(): Promise<true> {

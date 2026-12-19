@@ -1,4 +1,4 @@
-# @std-ui-kit/router — design
+# @stdui-kit/router — design
 
 Client-side router for std-ui. Standards-first: **Navigation API**, signals, custom elements.
 
@@ -37,12 +37,12 @@ Everything else is a helper for one step: `RouteTable` (what routes exist), `Bas
 
 | Area | Decision | Why |
 |---|---|---|
-| Package | Separate `@std-ui-kit/router`; peer `@std-ui-kit/core` | Apps without routing pay nothing. `ext` stays small. |
+| Package | Separate `@stdui-kit/router`; peer `@stdui-kit/core` | Apps without routing pay nothing. `ext` stays small. |
 | Navigation | **Navigation API required** (`window.navigation`). No History API fallback. `new Router()` throws without it. | One code path. The `navigate` event replaces link interception, popstate bookkeeping and scroll/focus code. |
 | SSR | Out of scope | Keeps the matcher and elements DOM-only. |
 | Route sources | Config table (`createRouter({ routes })`), `<std-route>` markup, or both | Markup suits the no-compiler browser bundle. Config suits typed apps. Both compile to the same `RouteDef` tree. |
 | Matching | Own matcher (`match/matcher.ts`) | `URLPattern` is not in jsdom and not universal. A native-`URLPattern` backend is a possible later swap behind `matchRoutes`. |
-| Context | Elements find the router by DOM ancestry (`findAncestor`, crossing shadow roots) | No `@std-ui-kit/ext` dependency. A context-based lookup can replace it later without API change. |
+| Context | Elements find the router by DOM ancestry (`findAncestor`, crossing shadow roots) | No `@stdui-kit/ext` dependency. A context-based lookup can replace it later without API change. |
 
 ## What the Navigation API gives us
 
@@ -67,7 +67,7 @@ Still inside the Navigation API, not a History fallback. Delete the shim when Sa
 
 ### `beforeLeave(hook)`
 
-`router.beforeLeave(({ from, to, signal }) => boolean | void | Promise<...>)` returns an unregister function. `false` blocks. Hooks run before route guards, only for router-handled navigations (not the initial resolve or re-resolves after route registration), and once per user navigation even if a guard redirects. The router has no dependency on `@std-ui-kit/ext`; a dirty-form guard is one line against ext's change tracking:
+`router.beforeLeave(({ from, to, signal }) => boolean | void | Promise<...>)` returns an unregister function. `false` blocks. Hooks run before route guards, only for router-handled navigations (not the initial resolve or re-resolves after route registration), and once per user navigation even if a guard redirects. The router has no dependency on `@stdui-kit/ext`; a dirty-form guard is one line against ext's change tracking:
 
 ```ts
 const form = changes(store({ name: '' }));
@@ -160,7 +160,7 @@ Matching lives in `match/`, the Navigation API type view in `navigation/`, the `
 
 ## Testing
 
-jsdom has no Navigation API. `createMemoryNavigation()` implements the subset in `navigation/types.ts` (commit-before-handler, abort on supersede, `traverseTo`) and is passed as `navigation` to `createRouter` / `<std-router>`. All test-support code lives in `src/dev/`; its `index.ts` is the `@std-ui-kit/router/testing` entry and is never re-exported from the main entry. It approximates the spec, so revert/abort behaviour is unverified in a real engine (see roadmap).
+jsdom has no Navigation API. `createMemoryNavigation()` implements the subset in `navigation/types.ts` (commit-before-handler, abort on supersede, `traverseTo`) and is passed as `navigation` to `createRouter` / `<std-router>`. All test-support code lives in `src/dev/`; its `index.ts` is the `@stdui-kit/router/testing` entry and is never re-exported from the main entry. It approximates the spec, so revert/abort behaviour is unverified in a real engine (see roadmap).
 
 ## Roadmap
 

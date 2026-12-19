@@ -1,4 +1,4 @@
-// Standalone Vite dev server for the `@std-ui-kit/core` feature demo - independent from the
+// Standalone Vite dev server for the `@stdui-kit/core` feature demo - independent from the
 // fireworks app's own `vite.config.js` at the repo root. Run from `src/std-ui/demo`:
 //
 //   npx vite
@@ -27,7 +27,7 @@ const spaFallback404 = (): Plugin => ({
 
 // The aliases below point at the library *sources*, but each package.json `sideEffects` list only names its
 // published `dist/esm/**` files. Those patterns never match `src/**`, so a production build treats the libraries as
-// side-effect-free and drops `import '@std-ui-kit/router'` (and the `@tag(...)` registrations in it): the page is blank
+// side-effect-free and drops `import '@stdui-kit/router'` (and the `@tag(...)` registrations in it): the page is blank
 // because `<std-router>` is never defined. Flag the library sources as having side effects.
 const keepLibrarySideEffects = (): Plugin => ({
 	name: 'keep-library-side-effects',
@@ -44,14 +44,14 @@ export default defineConfig({
 	root: dirname,
 	resolve: {
 		alias: {
-			'@std-ui-kit/core': fileURLToPath(new URL('../src/core/src/index.ts', import.meta.url)),
-			'@std-ui-kit/ext': fileURLToPath(new URL('../src/ext/src/index.ts', import.meta.url)),
-			// A directory, so both the root entry and sub-entries (@std-ui-kit/components/theme) resolve; the css files first (first match wins).
-			'@std-ui-kit/components/tokens.css': fileURLToPath(new URL('../src/components/src/styles/tokens.css', import.meta.url)),
-			'@std-ui-kit/components/base.css': fileURLToPath(new URL('../src/components/src/styles/base.css', import.meta.url)),
-			'@std-ui-kit/components': fileURLToPath(new URL('../src/components/src', import.meta.url)),
-			'@std-ui-kit/router/testing': fileURLToPath(new URL('../src/router/src/dev/index.ts', import.meta.url)),
-			'@std-ui-kit/router': fileURLToPath(new URL('../src/router/src/index.ts', import.meta.url)),
+			'@stdui-kit/core': fileURLToPath(new URL('../src/core/src/index.ts', import.meta.url)),
+			'@stdui-kit/ext': fileURLToPath(new URL('../src/ext/src/index.ts', import.meta.url)),
+			// A directory, so both the root entry and sub-entries (@stdui-kit/components/theme) resolve; the css files first (first match wins).
+			'@stdui-kit/components/tokens.css': fileURLToPath(new URL('../src/components/src/styles/tokens.css', import.meta.url)),
+			'@stdui-kit/components/base.css': fileURLToPath(new URL('../src/components/src/styles/base.css', import.meta.url)),
+			'@stdui-kit/components': fileURLToPath(new URL('../src/components/src', import.meta.url)),
+			'@stdui-kit/router/testing': fileURLToPath(new URL('../src/router/src/dev/index.ts', import.meta.url)),
+			'@stdui-kit/router': fileURLToPath(new URL('../src/router/src/index.ts', import.meta.url)),
 		},
 	},
 	base: process.env.DEMO_BASE ?? '/', // absolute: deep links like /bind/ must still find /assets/...

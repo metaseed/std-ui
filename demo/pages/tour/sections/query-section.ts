@@ -1,7 +1,7 @@
 // Demonstrates: `@query()`/`@queryAll()` (light-DOM selector accessors) and `firstUpdated()` +
 // `this.effect()` for imperatively patching a node outside the template's own re-render.
-import { tag, t, UIElement } from '@std-ui-kit/core';
-import { query, queryAll, store } from '@std-ui-kit/ext';
+import { tag, t, UIElement } from '@stdui-kit/core';
+import { query, queryAll, store } from '@stdui-kit/ext';
 
 @tag('demo-query-section')
 export class DemoQuerySection extends UIElement {

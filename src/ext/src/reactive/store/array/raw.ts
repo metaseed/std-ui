@@ -17,7 +17,7 @@ import {
 	type DepthOptions,
 	type RowChangeReader,
 	type State,
-} from '@std-ui-kit/core';
+} from '@stdui-kit/core';
 import { DEV } from '../../../dev/flag.js';
 import { addWith, assertNotNode, depthRead, markTreeNode, RAW, type Extendable } from '../node.js';
 import { ChangeLog } from './change-log.js';

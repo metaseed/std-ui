@@ -1,5 +1,5 @@
 // Body of the bind demo: each section wrapped in `<code-preview>` (section source + helper components as tabs).
-import { t, tag, UIElement } from '@std-ui-kit/core';
+import { t, tag, UIElement } from '@stdui-kit/core';
 import '../../shared/code-preview.js';
 import form from './sections/form-section.ts?raw';
 import custom from './sections/custom-section.ts?raw';

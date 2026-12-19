@@ -1,6 +1,6 @@
 // Demonstrates: the `svg` tag — embedding SVG *fragments* (no `<svg>` ancestor in the template string).
-import { tag, t, svg, UIElement } from '@std-ui-kit/core';
-import { store } from '@std-ui-kit/ext';
+import { tag, t, svg, UIElement } from '@stdui-kit/core';
+import { store } from '@stdui-kit/ext';
 
 const xs = [40, 120, 200];
 

@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { tag, UIElement } from '@std-ui-kit/core';
+import { tag, UIElement } from '@stdui-kit/core';
 import { createMemoryNavigation } from '../dev/index.js';
 import type { RouteDef } from '../types.js';
 import './index.js';

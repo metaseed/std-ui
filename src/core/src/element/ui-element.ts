@@ -150,7 +150,7 @@ export abstract class UIElement extends HTMLElement {
 	 * Resolves once every render/effect re-run pending after the call - including re-runs that
 	 * those cause in turn (an effect writing a signal another effect reads) - has run, i.e. the DOM
 	 * reflects every signal write made so far. Resolves also for an element that isn't connected.
-	 * Used by `@queryAsync()` (in `@std-ui-kit/ext`, `query-async.decorator.ts`) so a query issued right after
+	 * Used by `@queryAsync()` (in `@stdui-kit/ext`, `query-async.decorator.ts`) so a query issued right after
 	 * writing a signal sees the DOM that write produces, not the stale DOM from before it.
 	 */
 	public get updateComplete(): Promise<true> {

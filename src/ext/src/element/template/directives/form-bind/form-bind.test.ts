@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { render, t } from '@std-ui-kit/core';
+import { render, t } from '@stdui-kit/core';
 import { store } from '../../../../reactive/store/index.js';
 import { asyncValidator, check, flags, required } from '../../../../reactive/features/check/index.js';
 import { changes } from '../../../../reactive/features/changes/index.js';

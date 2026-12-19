@@ -1,6 +1,6 @@
 // Light-DOM slots: `@slotted()` + `slot()` directive, and `@querySlotted` reading the same content.
-import { t, tag, UIElement, querySlotted, slot, slotted } from '@std-ui-kit/core';
-import { store } from '@std-ui-kit/ext';
+import { t, tag, UIElement, querySlotted, slot, slotted } from '@stdui-kit/core';
+import { store } from '@stdui-kit/ext';
 
 @tag('demo-light-card')
 @slotted()

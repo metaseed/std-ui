@@ -59,7 +59,7 @@ ${this.count.get() && t`<p>...</p>`}                          // count = 0 -> sh
 **If / else** — same pattern, swap `null` for another `` t`...` ``:
 
 ```ts
-import { tag, t, UIElement, store } from '@std-ui-kit/core';
+import { tag, t, UIElement, store } from '@stdui-kit/core';
 
 @tag('demo-greeting')
 class DemoGreeting extends UIElement {
@@ -84,7 +84,7 @@ class DemoGreeting extends UIElement {
 nesting reads like `if` / `else if` / `else`:
 
 ```ts
-import { tag, t, UIElement, store } from '@std-ui-kit/core';
+import { tag, t, UIElement, store } from '@stdui-kit/core';
 
 type Role = 'admin' | 'member' | 'guest';
 
@@ -119,8 +119,8 @@ rows by identity.
 A static list stays plain JavaScript. Row markup stays inline in the main template:
 
 ```ts
-import { tag, t, map, UIElement } from '@std-ui-kit/core';
-import { store } from '@std-ui-kit/ext';
+import { tag, t, map, UIElement } from '@stdui-kit/core';
+import { store } from '@stdui-kit/ext';
 
 type Todo = { id: number; text: string; done: boolean };
 
@@ -159,7 +159,7 @@ small ternary chain in `${...}`. Express every case inside the main `` t`...` ``
 `` t`...` `` per case):
 
 ```ts
-import { tag, t, UIElement, store } from '@std-ui-kit/core';
+import { tag, t, UIElement, store } from '@stdui-kit/core';
 
 type LoadState = 'idle' | 'loading' | 'error';
 type Tab = 'home' | 'settings';

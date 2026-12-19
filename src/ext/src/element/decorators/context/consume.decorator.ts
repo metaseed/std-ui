@@ -7,7 +7,7 @@
 // property on the instance as a getter over a signal it owns.
 
 import type { ContextKey } from './key.js';
-import { addClassHooks } from '@std-ui-kit/core';
+import { addClassHooks } from '@stdui-kit/core';
 import { DEV } from '../../../dev/flag.js';
 import { consumedContexts } from './metadata.js';
 import { consumeHooks } from './wire-consume.js';

@@ -1,5 +1,5 @@
-import { computed, css, state, styleMap, t, tag, UIElement } from '@std-ui-kit/core';
-import { store } from '@std-ui-kit/ext';
+import { computed, css, state, styleMap, t, tag, UIElement } from '@stdui-kit/core';
+import { store } from '@stdui-kit/ext';
 import { formatKb, type SizeNode } from './data.js';
 import { displayName, groupHue, labelPath, layoutTree, type LayoutBox } from './treemap-layout.js';
 

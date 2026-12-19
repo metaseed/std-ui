@@ -1,7 +1,7 @@
 # `@event.modifier` binding
 
 Replaces core's default `@` binding (which ignores modifiers) with `ModifierEventPart`, a subclass
-of core's `EventPart`. Importing `@std-ui-kit/ext` registers it.
+of core's `EventPart`. Importing `@stdui-kit/ext` registers it.
 
 ```ts
 t`<button @click.prevent.stop=${onClick}>Go</button>`;

@@ -3,9 +3,9 @@
 //   - `bind()` / `formBind()`   → two-way search box; form fields with validation + touched mirrored onto the inputs
 //   - `virtualizer()` + `virtualize()` → the (filtered) list stays windowed however many people exist
 //   - `state` + `UIElement`/`t` → the list itself and re-rendering
-import { bind, t, tag, UIElement } from '@std-ui-kit/core';
-import { store } from '@std-ui-kit/ext';
-import { check, flags, formBind, formUi, virtualize, virtualizer } from '@std-ui-kit/ext';
+import { bind, t, tag, UIElement } from '@stdui-kit/core';
+import { store } from '@stdui-kit/ext';
+import { check, flags, formBind, formUi, virtualize, virtualizer } from '@stdui-kit/ext';
 import { virtualizeListStyles } from '../../../shared/virtualize-list-styles.js';
 
 type Person = { id: number; name: string; age: number };

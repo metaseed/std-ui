@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { map, ref, render, t } from '@std-ui-kit/core';
+import { map, ref, render, t } from '@stdui-kit/core';
 import { store } from '../../../../../reactive/store/index.js';
 import { measure } from './directive/measure.directive.js';
 import { virtualizer } from './virtualizer.js';

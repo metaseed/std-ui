@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { state } from '@std-ui-kit/core';
+import { state } from '@stdui-kit/core';
 import { store } from '../../../../store/index.js';
 import { flags } from '../../../../validation/flags.js';
 import { check } from '../../main.js';

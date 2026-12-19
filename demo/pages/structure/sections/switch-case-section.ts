@@ -1,5 +1,5 @@
 // switchCase caches branches by default: leaving a tab keeps its DOM, so typed text survives a round trip.
-import { state, switchCase, t, tag, UIElement } from '@std-ui-kit/core';
+import { state, switchCase, t, tag, UIElement } from '@stdui-kit/core';
 
 type Tab = 'a' | 'b' | 'c';
 

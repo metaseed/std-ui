@@ -1,4 +1,4 @@
-# @std-ui-kit/router
+# @stdui-kit/router
 
 Client-side router for std-ui on the **Navigation API** (required; no History fallback, no SSR). Design and mental model: [design.md](./design.md).
 
@@ -53,8 +53,8 @@ Add `keep-alive` (or `keepAlive: true` in a config route) to keep a route's elem
 ## Config / code
 
 ```ts
-import '@std-ui-kit/router';
-import { createRouter } from '@std-ui-kit/router';
+import '@stdui-kit/router';
+import { createRouter } from '@stdui-kit/router';
 
 const router = createRouter({ routes: [{ path: 'users/:id', element: 'user-page' }] });
 await router.start();
@@ -69,7 +69,7 @@ Matching: static > `:param` > `*`; an exact (ended) path beats a param or splat.
 Any element inside `<std-router>` can bind a path param or query param to a read-only, reactive field:
 
 ```ts
-import { routeParam, searchParam } from '@std-ui-kit/router';
+import { routeParam, searchParam } from '@stdui-kit/router';
 
 @tag('user-page')
 class UserPage extends UIElement {
@@ -99,4 +99,4 @@ Needs the Navigation API. `precommitHandler` is native in Chrome/Edge 146+ and F
 
 ## Tests
 
-jsdom has no Navigation API: `import { createMemoryNavigation } from '@std-ui-kit/router/testing'` and pass it as `navigation`.
+jsdom has no Navigation API: `import { createMemoryNavigation } from '@stdui-kit/router/testing'` and pass it as `navigation`.

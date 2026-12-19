@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { tag, UIElement } from '@std-ui-kit/core';
+import { tag, UIElement } from '@stdui-kit/core';
 import { HotkeyFeat, hotkeys } from './hotkey-feat.js';
 
 describe('hotkey feats', () => {

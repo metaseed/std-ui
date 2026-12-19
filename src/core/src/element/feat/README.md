@@ -2,7 +2,7 @@
 
 A feature is a small object attached to **one element instance**. It gets the element's lifecycle, owns its
 own signals and cleanup, and can be reused across components or used to split a large component into aspects.
-Internals: [`design.md`](./design.md). Ready-made features: [`@std-ui-kit/ext` feats](../../../../ext/src/element/feats/README.md).
+Internals: [`design.md`](./design.md). Ready-made features: [`@stdui-kit/ext` feats](../../../../ext/src/element/feats/README.md).
 
 ```ts
 class Clock extends UIFeat {

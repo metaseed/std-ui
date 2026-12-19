@@ -3,7 +3,7 @@
 // fields and `defineElement({ provide })` entries. `stopPropagation()` on a match gives
 // nearest-provider-wins — see `./request-event.ts`.
 
-import { effect as createEffect, readSignal, type UIElementHooks } from '@std-ui-kit/core';
+import { effect as createEffect, readSignal, type UIElementHooks } from '@stdui-kit/core';
 import { providedContexts } from './metadata.js';
 import { CONTEXT_REQUEST_EVENT, ContextRequestEvent } from './request-event.js';
 

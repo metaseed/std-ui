@@ -1,6 +1,6 @@
 // Linking signals, two ways in: the `link()` directive (source signal -> the signal held by an element property) and
 // the `linkSignal()` function (derived signal, or two existing signals). The function is what the directive calls.
-import { link, linkSignal, state, t, tag, UIElement } from '@std-ui-kit/core';
+import { link, linkSignal, state, t, tag, UIElement } from '@stdui-kit/core';
 
 @tag('demo-feat-link-field')
 export class DemoFeatLinkField extends UIElement {

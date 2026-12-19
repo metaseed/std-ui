@@ -6,7 +6,7 @@
 //
 // For in-page anchors use `#hash` hrefs and a `current` signal of the current hash: they match exactly and are marked
 // `aria-current="location"` (path links use `aria-current="page"`).
-import { attribute, css, map, state, t, tag, UIElement, type SignalLike } from '@std-ui-kit/core';
+import { attribute, css, map, state, t, tag, UIElement, type SignalLike } from '@stdui-kit/core';
 import { isActive } from '../bottom-nav/is-active.js';
 
 export interface NavBarItem {

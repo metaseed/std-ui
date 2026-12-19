@@ -1,6 +1,6 @@
 // Types of stateArray (see main.ts): the read side every array has, the editable StateArray, the keyed variant and
 // the options.
-import type { Computed, DepthAware, DepthOptions, RowSource } from '@std-ui-kit/core';
+import type { Computed, DepthAware, DepthOptions, RowSource } from '@stdui-kit/core';
 import type { Extendable, ItemNode } from '../node.js';
 /** What a read-only array needs from each node: a value to read. */
 export interface ReadNode<T> {

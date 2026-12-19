@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { state, t, tag, UIElement } from '@std-ui-kit/core';
+import { state, t, tag, UIElement } from '@stdui-kit/core';
 import { query, queryAll, queryAsync, queryElement, queryElementAsync, queryElements } from './index.js';
 
 describe('@query()', () => {

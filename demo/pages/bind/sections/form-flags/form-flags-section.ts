@@ -5,9 +5,9 @@
 //   - invalid   `check.errors`       → aria-invalid, and the text of the element named by aria-errormessage
 //   - required  a `required()` validator (its `flag` is `flags.valueMissing`) → aria-required
 // The table reads the attributes straight off the inputs, so it shows what is really on the element.
-import { css, state, t, tag, UIElement } from '@std-ui-kit/core';
-import { store } from '@std-ui-kit/ext';
-import { asyncValidator, changes, check, email, flags, formBind, formUi, minLength, required } from '@std-ui-kit/ext';
+import { css, state, t, tag, UIElement } from '@stdui-kit/core';
+import { store } from '@stdui-kit/ext';
+import { asyncValidator, changes, check, email, flags, formBind, formUi, minLength, required } from '@stdui-kit/ext';
 
 const form = store({ name: 'Ada', email: 'ada@example.com' }).with(check).with(changes).with(formUi);
 

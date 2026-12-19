@@ -1,6 +1,6 @@
 # std-ui demos
 
-One routed app (`app/`) with one folder per page under [`pages/`](./pages/): `tour`, `bind`, `slot`, `virtualize`, `structure`, `router` (one feature per page, nothing mixed), `components` (the `@std-ui-kit/components` lab: tokens, theme, buttons, form, dialogs, snackbar, tabs, tree, splitter, popover) and `integration` (several features working together, e.g. the people directory: `bind()` + validation + `virtualizer()`). Each page folder has `index.ts` (imports its sections), `page.ts` (the `<code-preview>` layout) and `sections/`.
+One routed app (`app/`) with one folder per page under [`pages/`](./pages/): `tour`, `bind`, `slot`, `virtualize`, `structure`, `router` (one feature per page, nothing mixed), `components` (the `@stdui-kit/components` lab: tokens, theme, buttons, form, dialogs, snackbar, tabs, tree, splitter, popover) and `integration` (several features working together, e.g. the people directory: `bind()` + validation + `virtualizer()`). Each page folder has `index.ts` (imports its sections), `page.ts` (the `<code-preview>` layout) and `sections/`.
 
 Shared styles (`std-theme.css`, `demo-components.css`) live in [`styles/`](./styles/); `index.html` is the single entry: `app/` (`main.ts`, `pages.ts`) routes `/tour`, `/bind`, `/virtualize`, `/slot`, `/structure`, `/router` and `/integration` with `<std-router>`, loading each page on demand.
 
@@ -21,7 +21,7 @@ From the **`src/std-ui`** package directory (where [`package.json`](../package.j
 npm run demo
 ```
 
-That starts Vite with [`vite.config.ts`](./vite.config.ts) (default port **5174**; the browser should open automatically). No separate `npm install` is required in `demo/` if dependencies are already installed for the fireworks repo / `@std-ui-kit/core` package.
+That starts Vite with [`vite.config.ts`](./vite.config.ts) (default port **5174**; the browser should open automatically). No separate `npm install` is required in `demo/` if dependencies are already installed for the fireworks repo / `@stdui-kit/core` package.
 
 From **`demo/`** directly:
 

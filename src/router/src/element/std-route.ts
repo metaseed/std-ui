@@ -1,4 +1,4 @@
-import { tag, UIElement } from '@std-ui-kit/core';
+import { tag, UIElement } from '@stdui-kit/core';
 import { findAncestor, findSignalBackedRouter } from './dom.js';
 import type { Router } from '../router/router.js';
 import type { GuardResult, RouteContext, RouteDef } from '../types.js';

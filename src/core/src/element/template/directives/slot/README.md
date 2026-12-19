@@ -5,7 +5,7 @@ shadow DOM's `static shadowRootOptions` + `<slot>`: declare on the class that it
 place them in the template (`slot()`, in a child position):
 
 ```ts
-import { t, slot, slotted, UIElement, tag } from '@std-ui-kit/core';
+import { t, slot, slotted, UIElement, tag } from '@stdui-kit/core';
 
 @tag('x-card')
 @slotted()

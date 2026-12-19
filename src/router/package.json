@@ -1,5 +1,5 @@
 {
-	"name": "@std-ui-kit/router",
+	"name": "@stdui-kit/router",
 	"version": "0.1.0",
 	"description": "Client-side router for std-ui: History API, signals, <std-router>/<std-route>/<std-outlet>.",
 	"type": "module",
@@ -54,7 +54,7 @@
 		"typecheck": "tsc --noEmit -p ../../tsconfig.json"
 	},
 	"peerDependencies": {
-		"@std-ui-kit/core": "^0.1.0"
+		"@stdui-kit/core": "^0.1.0"
 	},
 	"devDependencies": {
 		"typescript": "^7.0.2",

@@ -1,8 +1,8 @@
-// @std-ui-kit/components: ready-made, themeable UI components built on @std-ui-kit/core.
+// @stdui-kit/components: ready-made, themeable UI components built on @stdui-kit/core.
 //
 // Importing this entry registers every custom element (`<ui-dialog>`, `<ui-tabs>`, ...). To pay only for what you use,
-// import one component instead, e.g. `@std-ui-kit/components/dialog`.
-// Styles are separate: import `@std-ui-kit/components/tokens.css` and `@std-ui-kit/components/base.css` once, and put the
+// import one component instead, e.g. `@stdui-kit/components/dialog`.
+// Styles are separate: import `@stdui-kit/components/tokens.css` and `@stdui-kit/components/base.css` once, and put the
 // `ui-root` class on your app element. See README.md.
 
 export * from './icons/index.js';

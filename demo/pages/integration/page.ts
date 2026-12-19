@@ -1,6 +1,6 @@
 // Page body of the integration demo: each section wrapped in `<code-preview>`, with its sources passed in
 // through a one-way `.files` property binding.
-import { t, tag, UIElement } from '@std-ui-kit/core';
+import { t, tag, UIElement } from '@stdui-kit/core';
 import '../../shared/code-preview.js';
 import './sections/signup-form-section.js';
 import './sections/directory-section.js';

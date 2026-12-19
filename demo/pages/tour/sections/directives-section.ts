@@ -1,7 +1,7 @@
 // Demonstrates: `classMap` / `styleMap` attribute directives, and `unsafeHtml`.
-import { tag, t, UIElement, unsafeHtml } from '@std-ui-kit/core';
-import { store } from '@std-ui-kit/ext';
-import { classMap, styleMap } from '@std-ui-kit/core';
+import { tag, t, UIElement, unsafeHtml } from '@stdui-kit/core';
+import { store } from '@stdui-kit/ext';
+import { classMap, styleMap } from '@stdui-kit/core';
 
 @tag('demo-directives-section')
 export class DemoDirectivesSection extends UIElement {

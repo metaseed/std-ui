@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { RowOpType, type RowOp } from '@std-ui-kit/core';
+import { RowOpType, type RowOp } from '@stdui-kit/core';
 import { RowModel } from './layout.js';
 import { ListStructure } from './structure.js';
 

@@ -3,8 +3,8 @@
 A list that follows its source on its own: when the list changes only the list region is updated, and `template()` and the other `${...}` expressions are not re-run. The source is a **signal**, never a plain array. For a list that never changes, use `items.map(...)` in the template. Design and decisions: [`plan.md`](../plan.md) and [`plan.md`](./plan.md).
 
 ```ts
-import { map, t } from '@std-ui-kit/core';
-import { store } from '@std-ui-kit/ext';
+import { map, t } from '@stdui-kit/core';
+import { store } from '@stdui-kit/ext';
 
 readonly todos = store(initial, { key: (todo: Todo) => todo.id });
 

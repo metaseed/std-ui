@@ -8,7 +8,7 @@
 // Plain objects (`{ ... }` / `Object.create(null)`) become `StateObject`s; arrays `StateArray`s;
 // everything else (primitives, class instances, null, undefined, functions, ...) is a leaf `State`.
 
-import type { Computed, DepthAware, DepthOptions, State, SignalOptions } from '@std-ui-kit/core';
+import type { Computed, DepthAware, DepthOptions, State, SignalOptions } from '@stdui-kit/core';
 
 import { DEV } from '../../dev/flag.js';
 import { rawArray, stateArray, type KeyedStateArray, type RawArray, type StateArray } from './array/index.js';

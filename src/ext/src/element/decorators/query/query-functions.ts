@@ -9,7 +9,7 @@
 //
 //   get input() { return queryElement<HTMLInputElement>(this, '#input'); }   // el.input
 
-import type { UIElement } from '@std-ui-kit/core';
+import type { UIElement } from '@stdui-kit/core';
 
 /**
  * Where to look, evaluated at each read (so a root created or replaced later still works). Default: `host.renderRoot`.

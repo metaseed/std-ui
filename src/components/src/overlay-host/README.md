@@ -7,7 +7,7 @@ the page behind it could not be clicked. A modal registers an element of its own
 asks for the topmost host and renders there.
 
 ```ts
-import { registerOverlayHost, topOverlayHost, onOverlayHostChange } from '@std-ui-kit/components/overlay-host';
+import { registerOverlayHost, topOverlayHost, onOverlayHostChange } from '@stdui-kit/components/overlay-host';
 
 const unregister = registerOverlayHost(myDialogElement);   // call unregister() when the modal closes
 (topOverlayHost() ?? document.body).append(message);

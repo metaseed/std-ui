@@ -1,4 +1,4 @@
-import { assertChildPart, Directive, directive, map, noChange, ROWS, type DirectivePart, type DirectiveResult, type PartInfo, type SignalLike, type RowSource } from '@std-ui-kit/core';
+import { assertChildPart, Directive, directive, map, noChange, ROWS, type DirectivePart, type DirectiveResult, type PartInfo, type SignalLike, type RowSource } from '@stdui-kit/core';
 import type { SlicedRows } from '../slice.js';
 import { Spacers } from './spacers.js';
 import type { Virtualizer } from '../virtualizer.js';

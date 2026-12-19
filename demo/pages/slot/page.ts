@@ -1,5 +1,5 @@
 // Body of the slot demo: each section wrapped in `<code-preview>`.
-import { t, tag, UIElement } from '@std-ui-kit/core';
+import { t, tag, UIElement } from '@stdui-kit/core';
 import '../../shared/code-preview.js';
 import light from './sections/light-section.ts?raw';
 import shadow from './sections/shadow-section.ts?raw';

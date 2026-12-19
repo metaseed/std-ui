@@ -1,5 +1,5 @@
 // Default landing page: pitch (from the root README), design goals, and a key feature demo with code preview.
-import { css, t, tag, UIElement } from '@std-ui-kit/core';
+import { css, t, tag, UIElement } from '@stdui-kit/core';
 import '../../shared/code-preview.js';
 import keyFeature from './sections/key-feature-section.ts?raw';
 import simpleCounter from './sections/simple-counter.ts?raw';
@@ -20,7 +20,7 @@ const goals: readonly (readonly [string, string])[] = [
 	['No compiler, no runtime', 'Load one <code>&lt;script&gt;</code> and build. Decorators are optional; <code>defineElement</code> needs no compiler.'],
 	['Reactive stores', 'Wrap objects and arrays in <code>store(...)</code> for deeply reactive, typed stores.'],
 	['Type-safe by design', 'Fields are the store itself, so there are no decorator type lies and IntelliSense just works.'],
-	['Fully extensible', 'Hooks, registries and tree extensions. <code>@std-ui-kit/ext</code> (context, forms, change tracking) is built only on them.'],
+	['Fully extensible', 'Hooks, registries and tree extensions. <code>@stdui-kit/ext</code> (context, forms, change tracking) is built only on them.'],
 ];
 
 @tag('demo-home-page')

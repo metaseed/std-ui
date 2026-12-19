@@ -1,5 +1,5 @@
-import { css, t, tag, UIElement } from '@std-ui-kit/core';
-import '@std-ui-kit/components/theme-toggle';
+import { css, t, tag, UIElement } from '@stdui-kit/core';
+import '@stdui-kit/components/theme-toggle';
 import { pageOf } from './pages.js';
 import { routerOf } from './router-of.js';
 

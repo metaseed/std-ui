@@ -1,5 +1,5 @@
 {
-	"name": "@std-ui-kit/ext",
+	"name": "@stdui-kit/ext",
 	"version": "0.1.0",
 	"description": "Optional extensions for std-ui. First extension: context (@provide / @consume).",
 	"type": "module",
@@ -51,7 +51,7 @@
 		"typecheck": "tsc --noEmit -p ../../tsconfig.json"
 	},
 	"peerDependencies": {
-		"@std-ui-kit/core": "^0.1.0"
+		"@stdui-kit/core": "^0.1.0"
 	},
 	"devDependencies": {
 		"signal-polyfill": "^0.2.3",

@@ -8,8 +8,8 @@ The look of every component. Two stylesheets, both plain CSS:
 | `base.css` | Styles for native elements and a few helper classes, scoped to `.ui-root`. Layer `ui-base`. |
 
 ```ts
-import '@std-ui-kit/components/tokens.css';
-import '@std-ui-kit/components/base.css';
+import '@stdui-kit/components/tokens.css';
+import '@stdui-kit/components/base.css';
 ```
 
 ```html

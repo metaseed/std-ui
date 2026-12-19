@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { render, state, t } from '@std-ui-kit/core';
+import { render, state, t } from '@stdui-kit/core';
 import { whenFlushed } from '../../../../../../core/src/reactive/effect/scheduler.js';
 import '../register.js';
 

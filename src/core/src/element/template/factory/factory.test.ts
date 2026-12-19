@@ -50,7 +50,7 @@ describe('getTemplate/instantiate', () => {
 		});
 	});
 
-	it('leaves event modifiers to `@std-ui-kit/ext`: core ignores `.once`/`.prevent`/`.stop`', () => {
+	it('leaves event modifiers to `@stdui-kit/ext`: core ignores `.once`/`.prevent`/`.stop`', () => {
 		const handler = vi.fn();
 		const { strings, values } = t`<form @submit.prevent.stop.once="${handler}"></form>`;
 		const { fragment, parts } = instantiate(getTemplate(strings));

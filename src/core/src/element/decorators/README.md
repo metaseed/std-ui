@@ -57,9 +57,9 @@ Registrations are inherited: a subclass sees its base class's `@attribute` field
 ## Related reading
 
 - [`./attribute/README.md`](./attribute/README.md) — attributes, converters, reflection.
-- [`@std-ui-kit/ext` context](../../../../ext/src/decorators/context/README.md) - `@provide` / `@consume` (add-on package).
+- [`@stdui-kit/ext` context](../../../../ext/src/decorators/context/README.md) - `@provide` / `@consume` (add-on package).
 - [`./tag/README.md`](./tag/README.md) - `@tag` / `defineElement`.
-- [`@std-ui-kit/ext` queries](../../../../ext/src/element/decorators/query/README.md) - `@query` / `@queryAll` / `@queryAsync` (add-on package).
+- [`@stdui-kit/ext` queries](../../../../ext/src/element/decorators/query/README.md) - `@query` / `@queryAll` / `@queryAsync` (add-on package).
 - [`./store/README.md`](./store/README.md) — reactive store fields.
 - [`./design.md`](./design.md) - how registration works internally (shared registry, metadata, inheritance).
 - [`../../reactive/store/README.md`](../../reactive/store/README.md) — `store()`.

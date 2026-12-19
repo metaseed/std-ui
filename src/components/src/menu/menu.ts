@@ -18,8 +18,8 @@
 // `menuitem` (or `menuitemcheckbox` when an item has `checked`), for popups. Items with `href` render as `<a>`, others
 // as `<button>`. Choosing an item runs its `go()`, then fires `ui-select` (bubbles, composed, `detail.item`). A disabled
 // item is skipped by the keys and does nothing. An item with children is a submenu that expands inline (Right/Left). Shadow DOM; colours come from the `styles/tokens.css` variables.
-import { attribute, css, state, t, tag, unsafeHtml, UIElement, type SignalLike } from '@std-ui-kit/core';
-import { event, ListenOn } from '@std-ui-kit/ext';
+import { attribute, css, state, t, tag, unsafeHtml, UIElement, type SignalLike } from '@stdui-kit/core';
+import { event, ListenOn } from '@stdui-kit/ext';
 import { isActive } from '../bottom-nav/is-active.js';
 import { svgIcon } from '../icons/icons.js';
 

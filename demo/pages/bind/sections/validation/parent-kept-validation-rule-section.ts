@@ -3,9 +3,9 @@
 //   check.fields({...})    rules per member key, in one call
 // Existing and later-added members get them; each member reports its own errors and the parent's
 // `valid` includes them.
-import { t, tag, UIElement } from '@std-ui-kit/core';
-import { store } from '@std-ui-kit/ext';
-import { check, flags, formBind, minLength, required } from '@std-ui-kit/ext';
+import { t, tag, UIElement } from '@stdui-kit/core';
+import { store } from '@stdui-kit/ext';
+import { check, flags, formBind, minLength, required } from '@stdui-kit/ext';
 
 const form = store({
 	tags: ['ab'] as string[],

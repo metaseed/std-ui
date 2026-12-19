@@ -1,4 +1,4 @@
-import { attribute, tag, UIElement } from '@std-ui-kit/core';
+import { attribute, tag, UIElement } from '@stdui-kit/core';
 import { countAncestors, findAncestor, findSignalBackedRouter } from './dom.js';
 import type { StdRouter } from './std-router.js';
 import type { RouteDef, RouteMatch } from '../types.js';

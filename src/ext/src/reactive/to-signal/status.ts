@@ -1,4 +1,4 @@
-import { computed, type Computed } from '@std-ui-kit/core';
+import { computed, type Computed } from '@stdui-kit/core';
 import { sameErrors, toValidationError, type ValidationError } from '../validation/errors.js';
 
 /**

@@ -49,7 +49,7 @@ onCleanup(s.dispose);
 - `s.stages[i].dispose()` on a middle stage stops that stage only; it keeps its last value and later stages keep theirs.
 - If an operator throws while the chain is built, the stages already made are disposed before the error propagates.
 - Needs at least one operator. Stage types are tracked up to 8; 9 or more compile, but `.stages` and the result are `any`.
-- `pipe` lives in `@std-ui-kit/core` (re-exported here). `State` and `Computed`, so every `ToSignal` too, have `.pipe(...ops)`, which is `pipe(thatSignal, ...ops)` with the same overloads. It starts a separate chain: its `dispose()` covers only the new stages, not the upstream ones. A `store()` node has no method; use the function.
+- `pipe` lives in `@stdui-kit/core` (re-exported here). `State` and `Computed`, so every `ToSignal` too, have `.pipe(...ops)`, which is `pipe(thatSignal, ...ops)` with the same overloads. It starts a separate chain: its `dispose()` covers only the new stages, not the upstream ones. A `store()` node has no method; use the function.
 - An operator is any `(previousStage) => stage`, where a stage is readable and has `dispose()`. Stage types are the operators' own return types, so `.stages[i].check` stays typed.
   ```ts
   const s = pipe(query, debounced(300));

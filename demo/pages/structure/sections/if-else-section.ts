@@ -1,6 +1,6 @@
 // ifElse on a signal: the directive owns one effect. A change that keeps the same branch skips everything, and a
 // signal bound inside a branch updates only that text node.
-import { ifElse, state, t, tag, UIElement } from '@std-ui-kit/core';
+import { ifElse, state, t, tag, UIElement } from '@stdui-kit/core';
 
 @tag('demo-structure-if-else')
 export class DemoStructureIfElse extends UIElement {
