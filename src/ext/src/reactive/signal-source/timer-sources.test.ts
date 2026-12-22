@@ -67,4 +67,11 @@ describe('fromMediaQuery', () => {
 		expect(s.get()).toBe(true);
 		s.dispose();
 	});
+
+	it('is false without matchMedia', () => {
+		vi.stubGlobal('matchMedia', undefined);
+		const s = fromMediaQuery('(min-width: 1px)');
+		expect(s.get()).toBe(false);
+		s.dispose();
+	});
 });

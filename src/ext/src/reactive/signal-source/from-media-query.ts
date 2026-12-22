@@ -1,9 +1,11 @@
 import type { ToSignal } from '../to-signal/types.js';
 import { fromEvent, type FromEventReadOptions } from './from-event.js';
 
+/** Stand-in where `matchMedia` is missing (SSR, tests): never matches, never fires. */
+const NEVER: Pick<MediaQueryList, 'matches'> & EventTarget = Object.assign(new EventTarget(), { matches: false });
+
 /**
- * Signal of a media query's `matches`, live. Calls `matchMedia` at creation, so create it
- * where `matchMedia` exists (not at module scope under SSR).
+ * Signal of a media query's `matches`, live. Where `matchMedia` is missing (SSR, tests) it is `false` and never changes.
  *
  * @example
  * const dark = fromMediaQuery('(prefers-color-scheme: dark)');
@@ -13,5 +15,6 @@ export function fromMediaQuery(
 	query: string,
 	options: Omit<FromEventReadOptions<MediaQueryList, boolean>, 'read'> = {},
 ): ToSignal<boolean> {
-	return fromEvent(matchMedia(query), 'change', { ...options, read: list => list.matches });
+	const list = typeof matchMedia === 'function' ? matchMedia(query) : (NEVER as MediaQueryList);
+	return fromEvent(list, 'change', { ...options, read: l => l.matches });
 }

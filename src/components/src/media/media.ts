@@ -1,18 +1,16 @@
 // A CSS media query as a signal.
-import { state, type State, type ReadableSignal } from '@stdui-kit/core';
+import type { ReadableSignal } from '@stdui-kit/core';
+import { fromMediaQuery } from '@stdui-kit/ext';
 
-const cache = new Map<string, State<boolean>>();
+const cache = new Map<string, ReadableSignal<boolean>>();
 
-/** `true` while `query` matches; reactive. One shared listener per distinct query. */
+/**
+ * `true` while `query` matches; reactive. One shared signal (and listener) per distinct query, never disposed.
+ * Where `matchMedia` is missing (tests) it never matches.
+ */
 export function mediaQuery(query: string): ReadableSignal<boolean> {
 	let s = cache.get(query);
-	if (!s) {
-		const mql = typeof window.matchMedia === 'function' ? window.matchMedia(query) : undefined; // no matchMedia (tests): never matches
-		s = state(mql?.matches ?? false);
-		const sig = s;
-		mql?.addEventListener('change', (e) => sig.set(e.matches));
-		cache.set(query, s);
-	}
+	if (!s) cache.set(query, (s = fromMediaQuery(query)));
 	return s;
 }
 

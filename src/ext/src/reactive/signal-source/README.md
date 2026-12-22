@@ -20,7 +20,7 @@ const dark = fromMediaQuery('(prefers-color-scheme: dark)');
 - Same call rules as `toSignal`: create once, never in a reactive context, `dispose()` or `onCleanup` removes the listener or timer.
 - None completes or errors.
 - `options.listener` is `AddEventListenerOptions`; the same object is used to remove the listener.
-- `fromMediaQuery` calls `matchMedia` at creation, so it is not safe at module scope under SSR.
+- `fromMediaQuery` is `false` and never changes where `matchMedia` is missing (SSR, tests). It owns its listener: for an app-wide shared signal use `mediaQuery` / `isHandset` from `@stdui-kit/components/media`.
 - Raw `Subscribable` factories (`eventSource`, `eventStateSource` in [`from-event.ts`](./from-event.ts)) are internal; feed them to `toSignal` if needed.
 
 ## Files
